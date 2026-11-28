@@ -209,18 +209,34 @@ A Tabela 9 documenta a execução das atividades de verificação e validação 
 | Auditoria e Relatório de Autoavaliação Completa das Entregas 1 a 8 e Plano de Retrabalho (`grupo08.md`) | 18/11 - 19/11 | Realizado (19/11) | Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho | 19/11 | Vinicius Silva Araruna |
 | Execução do Retrabalho (*Rework*): Saneamento de `entrega1.md`, `entrega2.md`, `entrega3.md`, `caracteristicas-da-plataforma.md` e `principios-gerais-de-projeto.md` | 18/11 - 19/11 | Realizado (19/11) | Gustavo Antonio Rodrigues e Silva | 19/11 | Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho |
 | Reunião de Inspeção da Etapa 8, Registro da Ata 8 (`ata8.md`) e Consolidação da Página `entrega8.md` | 19/11 | Realizado (19/11) | Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho | 19/11 | Vinicius Silva Araruna |
-| Gravação da Apresentação Oficial da Entrega 8 (Verificação dos Artefatos) | 20/11 - 21/11 | Programado (20/11 - 21/11) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | 21/11 | Vinicius Silva Araruna |
-| Inspeção Formal da Etapa 8 do Grupo +1 — Grupo 01 | 23/11 | Programado (23/11) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | 23/11 | Vinicius Silva Araruna |
+| Expansão do Catálogo de 15 Listas de Verificação por Artefato (`docs/verificacao/listas/`, +21 critérios e 73 coautorias) | 20/11 - 22/11 | Realizado (22/11) | Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva | 22/11 | Edvaldo Soares Brasileiro Filho |
+| Gravação da Apresentação Oficial da Entrega 8 (Verificação dos Artefatos) | 20/11 - 22/11 | Pendente de link | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | 22/11 | Vinicius Silva Araruna |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
+## Fechamento — Entrega Final do Projeto (14 Tópicos e Banca)
+
+A Tabela 10 documenta a execução das atividades de consolidação da Entrega Final da disciplina (*Sales, 2026, p. 7*).
+
+**Tabela 10** — Cronograma executado do Fechamento e Entrega Final do Projeto
+
+| Atividade / Artefato | Período Previsto | Realizado / Status | Autores | Período de Revisão | Revisores |
+| :--- | :---: | :---: | :--- | :---: | :--- |
+| Consolidação dos 14 Tópicos do Projeto Final e Tabela 1 Quantitativa (`entrega-final.md`) | 26/11 - 28/11 | Realizado (28/11) | Gustavo Antonio Rodrigues e Silva | 29/11 | Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho |
+| Saneamento de Fontes Nominais nos Artefatos de Autoria de Gustavo Antonio e Integração no `mkdocs.yml` / `index.md` | 28/11 | Realizado (28/11) | Gustavo Antonio Rodrigues e Silva | 29/11 | Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho |
+| Preenchimento dos Relatos Individuais (Tópico 13) e Gravação da Apresentação Executiva Final (20–30 min) | 29/11 - 30/11 | Em andamento (até 30/11) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | 30/11 | Revisão Circular 360º |
+
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
+
+---
+
 ## Histórico de Versão
 
-A Tabela 10 documenta o histórico de versões deste artefato.
+A Tabela 11 documenta o histórico de versões deste artefato.
 
-**Tabela 10** — Histórico de versão do documento
+**Tabela 11** — Histórico de versão do documento
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
@@ -232,6 +248,7 @@ A Tabela 10 documenta o histórico de versões deste artefato.
 | `1.5` | 22/10/2026 | Atualização do cronograma executado da Entrega 5 com teste-piloto (22/10), storyboard (23/10), avaliação (23/10) e gravação do vídeo (23/10) para Gustavo Antonio (#104) | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.6` | 29/10/2026 | Desmembramento e consolidação integral dos cronogramas executados das Entregas 3, 4 e 5, inclusão do acompanhamento da Entrega 6 e expurgo de inativos pós-Ata 4 (#130) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.7` | 19/11/2026 | Consolidação final do cronograma executado da Entrega 6, adição das Tabelas 8 (Entrega 7) e 9 (Entrega 8 — Verificação Global) e padronização de fontes nominais explícitas. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.8` | 28/11/2026 | Atualização da Tabela 9 (Catálogo de 15 Listas da Entrega 8) e inclusão da Tabela 10 (Fechamento e Entrega Final do Projeto — 30/11/2026). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
