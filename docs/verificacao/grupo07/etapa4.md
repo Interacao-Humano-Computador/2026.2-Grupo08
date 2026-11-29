@@ -18,6 +18,14 @@ No ciclo de vida da Engenharia de Usabilidade de Deborah Mayhew (1999) adotado n
 
 Conforme preceitua a literatura canônica (Barbosa et al., 2021; Preece et al., 2002), o planejamento deve preceder a execução da avaliação e fundamentar-se no framework **DECIDE**, garantindo que questões práticas, éticas, metodológicas e critérios de severidade estejam previamente definidos, prevenindo a acomodação ou viés retrospectivo dos dados. A inspeção adotou o método formal de Inspeção por Lista de Verificação (*Checklist* Normativo) baseado em Fagan (1976), confrontando as exigências do Plano de Ensino da disciplina (*Sales, 2026*) com os artefatos publicados pelo Grupo 07.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes no vídeo de inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E)):
+
+    - **Storyboard (`Lista 01`)**: [08:42](https://youtu.be/bZ7z7KnKq4E?t=8m42s)
+    - **Planejamento DECIDE (`Lista 04`)**: [27:11](https://youtu.be/bZ7z7KnKq4E?t=27m11s)
+    - **Planejamento e Relato (`Lista 06`)**: [32:01](https://youtu.be/bZ7z7KnKq4E?t=32m01s)
+    - **Métodos de Avaliação (`Lista 07`)**: [33:31](https://youtu.be/bZ7z7KnKq4E?t=33m31s)
+
 ---
 
 ## Identificação do Projeto Avaliado

@@ -20,6 +20,12 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 A **Entrega 2** inaugura a **Fase 1 (Análise de Requisitos)** do Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999) sobre o **Fórum Diolinux Plus**. O foco desta etapa consiste em compreender empiricamente quem são os usuários da comunidade (por meio de questionário e entrevistas), estabelecer as salvaguardas bioéticas e legais da pesquisa envolvendo seres humanos (Resolução CNS nº 510/2016, LGPD e TCLE), modelar o elenco de personas e cenários de interação e decompor formalmente as tarefas centrais utilizando **HTA (Análise Hierárquica de Tarefas)**, **CMN-GOMS** e **CTT (Árvores de Tarefas Concorrentes)**.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [18:02](https://youtu.be/bTO_ZKRyQnY?t=18m02s), [23:49](https://youtu.be/bTO_ZKRyQnY?t=23m49s), [35:27](https://youtu.be/bTO_ZKRyQnY?t=35m27s), [37:05](https://youtu.be/bTO_ZKRyQnY?t=37m05s).
+    - **Inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Cenários (`Lista 02`: [15:31](https://youtu.be/bZ7z7KnKq4E?t=15m31s)), Perfil/Coleta/Ética (`Lista 03`: [21:12](https://youtu.be/bZ7z7KnKq4E?t=21m12s)), Elenco/Personas (`Listas 08 e 09`: [35:28](https://youtu.be/bZ7z7KnKq4E?t=35m28s), [36:30](https://youtu.be/bZ7z7KnKq4E?t=36m30s)) e HTA/CTT (`Listas 10 e 11`: [38:11](https://youtu.be/bZ7z7KnKq4E?t=38m11s), [39:37](https://youtu.be/bZ7z7KnKq4E?t=39m37s)).
+
 ---
 
 ## 2. Matriz de Rastreabilidade dos Artefatos da Entrega 2

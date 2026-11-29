@@ -34,6 +34,17 @@ A inspeção abrange **134 critérios totais** distribuídos ao longo do semestr
 
 Em consonância com **Michael E. Fagan (1976)**, este relatório registra a **Detecção de Defeitos**, o **Retrabalho (*Rework*) executado sobre todos os artefatos sob responsabilidade de Gustavo Antonio Rodrigues e Silva**, e a **Lista Transparente de Pendências Abertas** para fechamento pelos demais integrantes antes do Projeto Final (`30/11/2026`).
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre todas as entregas do Grupo 08. Consulte a [Auditoria Global](auditoria-414-itens.md), o detalhamento em [Tarefa 1](tarefa-1-vinicius.md) e os trechos exatos no vídeo da Fase 4 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY)):
+
+    - **E1**: [00:42](https://youtu.be/bTO_ZKRyQnY?t=0m42s)
+    - **E2**: [18:02](https://youtu.be/bTO_ZKRyQnY?t=18m02s), [23:49](https://youtu.be/bTO_ZKRyQnY?t=23m49s), [35:27](https://youtu.be/bTO_ZKRyQnY?t=35m27s), [37:05](https://youtu.be/bTO_ZKRyQnY?t=37m05s)
+    - **E3**: [38:37](https://youtu.be/bTO_ZKRyQnY?t=38m37s)
+    - **E4**: [12:04](https://youtu.be/bTO_ZKRyQnY?t=12m04s), [32:22](https://youtu.be/bTO_ZKRyQnY?t=32m22s)
+    - **E5**: [34:32](https://youtu.be/bTO_ZKRyQnY?t=34m32s), [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s)
+    - **E6 e E7**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s)
+    - **E8**: [41:46](https://youtu.be/bTO_ZKRyQnY?t=41m46s)
+
 ---
 
 ## 1. Verificação da Entrega 1 — Planejamento do Projeto
@@ -584,7 +595,7 @@ A **Tabela 17** documenta o histórico de versões deste artefato.
 | `5.0` | 19/11/2026 | Consolidação global da Entrega 8 e inclusão inicial das Entregas 6 a 8 (`RW-01` a `RW-07`) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `5.1` | 19/11/2026 | Reavaliação rigorosa e realista dos 87 arquivos (134 critérios no padrão do Plano de Ensino), substituindo 100% artificial pela aferição factual pré/pós-retrabalho (`70,1%` → `84,3%`), separação da Tabela 14A (retrabalhos executados `RW-01` a `RW-12`) e Tabela 14B (defeitos abertos `DEF-01` a `DEF-06`) e inclusão da matriz consolidada de IA (Seção 11). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `5.2` | 20/11/2026 | Integração com o Catálogo de Listas de Verificação por Artefato (`listas/index.md`) e adição da autovalidação pela lista de governança `DG-01` a `DG-11` (Seção 11.1, Tabela 16). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
-| `6.0` | 22/11/2026 | Incorporação da Auditoria Multi-Escopo pelas 16 Listas de Verificação por Artefato (`v1.0` a `v2.2`, Catálogo `v1.2/v1.3` @ commit `a4d176d` — 414 itens), avaliando separadamente o Bloco Geral (`92,8%` / `96,2%`), Tarefa 1 — Vinicius (`93,1%` / `96,4%`), Tarefa 2 — Gustavo (`92,2%` / `96,0%`) e Tarefa 3 — Edvaldo (`89,2%` / `93,9%`), e publicação do PDF oficial `Grupo08VerificacaoArtefatosEtapa8DiolinuxPlus.pdf`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `6.0` | 22/11/2026 | Incorporação da Auditoria Multi-Escopo pelas 16 Listas de Verificação por Artefato (`v1.0` a `v2.2`, Catálogo `v1.2/v1.3` (commit `a4d176d`) — 414 itens), avaliando separadamente o Bloco Geral (`92,8%` / `96,2%`), Tarefa 1 — Vinicius (`93,1%` / `96,4%`), Tarefa 2 — Gustavo (`92,2%` / `96,0%`) e Tarefa 3 — Edvaldo (`89,2%` / `93,9%`), e publicação do PDF oficial `Grupo08VerificacaoArtefatosEtapa8DiolinuxPlus.pdf`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `7.0` | 24/11/2026 | Modularização da autoavaliação por entregas (`E1–E8`, `RW-01..12` e `DEF-01..06`) em página dedicada, integrando o Hub `docs/verificacao/grupo08/index.md`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._  

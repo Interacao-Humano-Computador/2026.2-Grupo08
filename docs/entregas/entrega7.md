@@ -29,6 +29,12 @@ No **Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999)**, a En
 3. **Direcionamento do Reprojeto Final:**  
    Catalogação das oportunidades de melhoria segundo a Escala de Severidade de Jakob Nielsen (1994), preparando a interface do [Fórum Diolinux Plus](https://plus.diolinux.com.br) para a consolidação final do projeto na Etapa 8.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s).
+    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Protótipo de Alta Fidelidade (`Lista 14`: [43:02](https://youtu.be/AnF4fOPFRJw?t=43m02s)).
+
 ---
 
 ## 2. Matriz de Rastreabilidade dos Artefatos de Nível 3

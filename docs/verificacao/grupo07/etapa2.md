@@ -15,6 +15,14 @@ Este documento consolida o **relatório formal de avaliação técnica e acadêm
 
 A sistemática de avaliação entre grupos da disciplina determina que a equipe audite os artefatos produzidos pelo grupo precedente (Grupo N − 1), aplicando os critérios oficiais contidos no Plano de Ensino da disciplina (*Sales, 2026*) e os fundamentos consolidados na literatura canônica de IHC (*Barbosa & Silva, 2021; Cooper, 1999; Carroll, 2000; Annett & Duncan, 1967; Paternò, 1999*). O objetivo desta auditoria é assegurar a qualidade científica, apontar inconsistências de forma construtiva e fornecer recomendações práticas para subsidiar os ajustes pós-feedback da equipe auditada.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes no vídeo de inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E)):
+
+    - **Cenários (`Lista 02`)**: [15:31](https://youtu.be/bZ7z7KnKq4E?t=15m31s)
+    - **Perfil de Usuário, Coleta e Aspectos Éticos (`Lista 03`)**: [21:12](https://youtu.be/bZ7z7KnKq4E?t=21m12s)
+    - **Elenco e Personas (`Listas 08 e 09`)**: [35:28](https://youtu.be/bZ7z7KnKq4E?t=35m28s) e [36:30](https://youtu.be/bZ7z7KnKq4E?t=36m30s)
+    - **HTA e CTT (`Listas 10 e 11`)**: [38:11](https://youtu.be/bZ7z7KnKq4E?t=38m11s) e [39:37](https://youtu.be/bZ7z7KnKq4E?t=39m37s)
+
 ---
 
 ## Identificação do Projeto Avaliado

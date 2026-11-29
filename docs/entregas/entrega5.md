@@ -25,6 +25,12 @@ Conforme estabelecido pelo **Ciclo de Vida de Deborah Mayhew (1999)** e pelo Pla
 1. **Conclusão Formativa do Nível 1 (Modelagem Conceitual e Baixa Fidelidade):** Consolidação dos dados empíricos colhidos nas sessões presenciais com discentes voluntários, formalizados no **Relato dos Resultados da Avaliação do Storyboard** e no **Relato dos Resultados da Avaliação da Análise de Tarefas**, com mapeamento minucioso dos problemas encontrados classificados pela escala de severidade de Nielsen (0 a 4);
 2. **Projeção e Planejamento do Nível 2 (Padrões de Design e Prototipação em Papel):** Formulação completa do **Planejamento da Avaliação do Protótipo de Papel** e do **Planejamento do Relato dos seus Resultados**, preparando a esteira de testes formativos para validar componentes, navegação e modais antes do desenvolvimento de protótipos de alta fidelidade.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [34:32](https://youtu.be/bTO_ZKRyQnY?t=34m32s), [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s).
+    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Storyboard (`Lista 01`: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)), Planejamento/Relato (`Lista 06`: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)) e Protótipo de Papel (`Lista 12`: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)).
+
 ---
 
 ## 2. Artefatos Metodológicos Produzidos na Entrega 5

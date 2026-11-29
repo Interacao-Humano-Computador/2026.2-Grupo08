@@ -31,6 +31,13 @@ O objetivo desta auditoria é apontar vulnerabilidades e inconsistências de for
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_  
 *(Fundamentação teórica de inspeção formal em Fagan, 1976, Barbosa & Silva, 2021 e Mayhew, 1999).*
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes no vídeo de inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw)):
+
+    - **Storyboard (`Lista 01`)**: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)
+    - **Planejamento e Relato (`Lista 06`)**: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)
+    - **Protótipo de Papel (`Lista 12`)**: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)
+
 ---
 
 ## 2. Identificação do Projeto Avaliado

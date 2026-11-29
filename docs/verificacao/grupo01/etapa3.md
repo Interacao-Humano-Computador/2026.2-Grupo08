@@ -25,6 +25,11 @@ A dinâmica de avaliação entre grupos da disciplina estabelece que a equipe au
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_
 *(Fundamentação teórica de inspeção formal em Fagan, 1976 e Barbosa et al., 2021).*
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e o trecho correspondente no vídeo de inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw)):
+
+    - **Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`)**: [36:51](https://youtu.be/AnF4fOPFRJw?t=36m51s)
+
 ---
 
 ## Identificação do Projeto Avaliado
