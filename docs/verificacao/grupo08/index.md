@@ -87,9 +87,9 @@ A **Tabela 3** indexa as subpáginas que compõem a autoavaliação modular do G
 | :--- | :--- | :---: |
 | **Entregas 1 a 8 e Retrabalhos** | Auditoria histórica dos `134` critérios do Plano de Ensino, registro dos retrabalhos `RW-01..12`, defeitos `DEF-01..06`, gráficos por entrega (`70,1% → 84,3%`) e Matriz de IA | [:material-file-document-outline: Acessar Entregas 1–8](entregas-1-a-8.md) |
 | **Auditoria Global (414 Itens)** | Aplicação exaustiva das 16 Listas de Verificação (`00` a `15`) na branch `main` (`a4d176d`) comparando `Geral × T1 × T2 × T3` + autovalidação `DG-01..11` | [:material-format-list-checks: Acessar 414 Itens](auditoria-414-itens.md) |
-| **Tarefa 1: Vinicius (`CF01` + Geral)** | Visão dedicada à Tarefa 1 (*Tópico Markdown, Tags e IA*) e Bloco Geral (`93,1%` / `96,4%`), defeitos abertos para retrabalho e registro audiovisual | [:material-account-check: Acessar Tarefa 1](tarefa-1-vinicius.md) |
-| **Tarefa 2: Gustavo (`CF02`)** | Visão dedicada à Tarefa 2 (*Eventos Presenciais*, `92,2%` / `96,0%`), retrabalhos `RW-01..12`, lacunas remanescentes e registro audiovisual | [:material-account-check: Acessar Tarefa 2](tarefa-2-gustavo.md) |
-| **Tarefa 3: Edvaldo (`CF03`)** | Visão dedicada à Tarefa 3 (*Grade de Agendamento*, `89,2%` / `93,9%`), defeitos abertos (`DEF-02`, imagens N2, resíduos N1) e registro audiovisual | [:material-account-check: Acessar Tarefa 3](tarefa-3-edvaldo.md) |
+| **Tarefa 1: Vinicius (`CF01` + Geral)** | Visão dedicada à Tarefa 1 (*Tópico Markdown, Tags e IA*) e Bloco Geral (`93,3%` / `96,7%`), defeitos abertos para retrabalho e registro audiovisual | [:material-account-check: Acessar Tarefa 1](tarefa-1-vinicius.md) |
+| **Tarefa 2: Gustavo (`CF02`)** | Visão dedicada à Tarefa 2 (*Eventos Presenciais*, `92,5%` / `96,2%`), retrabalhos `RW-01..12`, lacunas remanescentes e registro audiovisual | [:material-account-check: Acessar Tarefa 2](tarefa-2-gustavo.md) |
+| **Tarefa 3: Edvaldo (`CF03`)** | Visão dedicada à Tarefa 3 (*Grade de Agendamento*, `89,5%` / `94,1%`), defeitos abertos (`DEF-02`, imagens N2, resíduos N1) e registro audiovisual | [:material-account-check: Acessar Tarefa 3](tarefa-3-edvaldo.md) |
 
 _Legenda de siglas: `RW` (Rework / Retrabalho), `DEF` (Defeito Aberto), `IA` (Inteligência Artificial), `T1–T3` (Tarefas 1 a 3), `DG` (Desenvolvimento e Governança Geral), `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03), `N1` (Nível 1 de Mayhew) e `N2` (Nível 2 de Mayhew)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -100,14 +100,14 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 A **Tabela 4** consolida as métricas globais da auditoria na branch `main` (`commit a4d176d`), enquanto a **Tabela 5** discrimina o desempenho e a versão semântica de cada uma das **16 Listas de Verificação por Artefato** aplicadas (`Catálogo v1.2/v1.3`).
 
-**Tabela 4:** Síntese estatística por escopo auditado no Grupo 08 (`main` @ `a4d176d`)
+**Tabela 4:** Síntese estatística por escopo auditado no Grupo 08 (commit `a4d176d`)
 
-| Escopo Auditado (`Grupo 08` @ `a4d176d`) | Total de Itens | Aplicáveis | ✅ Conforme | ⚠️ Incompleto | ❌ Não Conforme | ➖ N/A | Taxa Estrita (`Sim / Aplic.`) | Taxa Ponderada (`(Sim + 0,5×Inc) / Aplic.`) |
+| Escopo Auditado (Grupo 08, commit `a4d176d`) | Total de Itens | Aplicáveis | ✅ Conforme | ⚠️ Incompleto | ❌ Não Conforme | ➖ N/A | Taxa Estrita (`Sim / Aplic.`) | Taxa Ponderada (`(Sim + 0,5×Inc) / Aplic.`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bloco Geral / Coletivo do Repositório** | 414 | 400 | **371** | 28 | 1 | 14 | 92.8% | **96.2%** |
-| **[Tarefa 01 (`CF01`: Vinicius Silva Araruna)](tarefa-1-vinicius.md)** | 414 | 390 | **363** | 26 | 1 | 24 | 93.1% | **96.4%** |
-| **[Tarefa 02 (`CF02`: Gustavo Antonio Rodrigues e Silva)](tarefa-2-gustavo.md)** | 414 | 400 | **369** | 30 | 1 | 14 | 92.2% | **96.0%** |
-| **[Tarefa 03 (`CF03`: Edvaldo Soares Brasileiro Filho)](tarefa-3-edvaldo.md)** | 414 | 400 | **357** | 37 | 6 | 14 | 89.2% | **93.9%** |
+| **Bloco Geral / Coletivo do Repositório** | 414 | 400 | **372** | 28 | 0 | 14 | 93.0% | **96.5%** |
+| **[Tarefa 01 (`CF01`: Vinicius Silva Araruna)](tarefa-1-vinicius.md)** | 414 | 390 | **364** | 26 | 0 | 24 | 93.3% | **96.7%** |
+| **[Tarefa 02 (`CF02`: Gustavo Antonio Rodrigues e Silva)](tarefa-2-gustavo.md)** | 414 | 400 | **370** | 30 | 0 | 14 | 92.5% | **96.2%** |
+| **[Tarefa 03 (`CF03`: Edvaldo Soares Brasileiro Filho)](tarefa-3-edvaldo.md)** | 414 | 400 | **358** | 37 | 5 | 14 | 89.5% | **94.1%** |
 
 _Legenda de siglas: `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03), `N/A` (Não Aplicável), `Aplic.` (Total de Itens Aplicáveis) e `Inc` (Incompleto)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -129,12 +129,47 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 | **[Lista 10](../listas/10-hta.md)** (`10-hta.md`, **`v2.1`**) | 13 | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) |
 | **[Lista 11](../listas/11-ctt.md)** (`11-ctt.md`, **`v2.0`**) | 10 | 10/10 (100.0% / **100.0%**) | 0/0 (100.0% / **100.0%**) | 10/10 (100.0% / **100.0%**) | 10/10 (100.0% / **100.0%**) |
 | **[Lista 12](../listas/12-prototipo-papel.md)** (`12-prototipo-papel.md`, **`v2.2`**) | 32 | 30/32 (93.8% / **96.9%**) | 30/32 (93.8% / **96.9%**) | 30/32 (93.8% / **96.9%**) | 29/32 (90.6% / **95.3%**) |
-| **[Lista 13](../listas/13-requisitos-plataforma-guia.md)** (`13-requisitos-plataforma-guia.md`, **`v2.0`**) | 41 | 38/41 (92.7% / **95.1%**) | 38/41 (92.7% / **95.1%**) | 38/41 (92.7% / **95.1%**) | 38/41 (92.7% / **95.1%**) |
+| **[Lista 13](../listas/13-requisitos-plataforma-guia.md)** (`13-requisitos-plataforma-guia.md`, **`v2.0`**) | 41 | 39/41 (95.1% / **97.6%**) | 39/41 (95.1% / **97.6%**) | 39/41 (95.1% / **97.6%**) | 39/41 (95.1% / **97.6%**) |
 | **[Lista 14](../listas/14-alta-fidelidade.md)** (`14-alta-fidelidade.md`, **`v2.0`**) | 22 | 21/22 (95.5% / **97.7%**) | 22/22 (100.0% / **100.0%**) | 22/22 (100.0% / **100.0%**) | 19/22 (86.4% / **88.6%**) |
 | **[Lista 15](../listas/15-fundamentos-vv-fagan.md)** (`15-fundamentos-vv-fagan.md`, **`v1.0`**) | 13 | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) | 13/13 (100.0% / **100.0%**) |
-| **TOTAL (16 LISTAS, Catálogo `v1.2/v1.3`)** | **414** | **371/400 (92.8% / 96.2%)** | **363/390 (93.1% / 96.4%)** | **369/400 (92.2% / 96.0%)** | **357/400 (89.2% / 93.9%)** |
+| **TOTAL (16 LISTAS, Catálogo `v1.2/v1.3`)** | **414** | **372/400 (93.0% / 96.5%)** | **364/390 (93.3% / 96.7%)** | **370/400 (92.5% / 96.2%)** | **358/400 (89.5% / 94.1%)** |
 
 _Legenda de siglas: `Pond.` (Taxa Ponderada), `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03), `SWEBOK` (Software Engineering Body of Knowledge), `DECIDE` (Determinar objetivos, Explorar perguntas, Conhecer métodos, Identificar questões práticas, Decidir questões éticas, Avaliar/interpretar dados), `IHC` (Interação Humano-Computador), `HTA` (Hierarchical Task Analysis / Análise Hierárquica de Tarefas), `CTT` (ConcurTaskTrees / Árvores de Tarefas Concorrentes) e `V&V` (Verificação e Validação)._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
+
+
+### 4.1 Inventário e Versão dos Artefatos Inspecionados do Grupo 08
+
+**Tabela 5A:** Versões semânticas e links diretos no GitHub Pages dos principais artefatos do Grupo 08 (Pré-Rework)
+
+| Artefato Inspecionado | Versão | Data da Versão | Link Direto (GitHub Pages) |
+| :--- | :---: | :---: | :--- |
+| `planejamento/equipe.md` | `v1.4` | 26/09/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/equipe/) |
+| `planejamento/cronograma-planejado.md` | `v1.6` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/cronograma-planejado/) |
+| `planejamento/cronograma-executado.md` | `v1.8` | 22/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/cronograma-executado/) |
+| `planejamento/processo-de-design.md` | `v1.1` | 06/09/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/processo-de-design/) |
+| `planejamento/sites-avaliados.md` | `v1.3` | 18/09/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/sites-avaliados/) |
+| `planejamento/site-selecionado.md` | `v1.6` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/site-selecionado/) |
+| `atas/ata3.md` | `v1.1` | 18/09/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/atas/ata3/) |
+| `analise-requisitos/aspectos-eticos.md` | `v1.2` | 11/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/aspectos-eticos/) |
+| `analise-requisitos/perfil-usuario.md` | `v2.2` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/perfil-usuario/) |
+| `analise-requisitos/personas.md` | `v1.3` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/personas/) |
+| `analise-requisitos/cenarios.md` | `v1.3` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/cenarios/) |
+| `analise-requisitos/analise-tarefas.md` | `v1.7` | 29/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/analise-tarefas/) |
+| `analise-requisitos/caracteristicas-da-plataforma.md` | `v2.1` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/caracteristicas-da-plataforma/) |
+| `analise-requisitos/principios-gerais-de-projeto.md` | `v2.2` | 19/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/principios-gerais-de-projeto/) |
+| `analise-requisitos/metas-de-usabilidade.md` | `v1.0` | 05/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/metas-de-usabilidade/) |
+| `analise-requisitos/guia-de-estilo.md` | `v2.2` | 29/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/guia-de-estilo/) |
+| `design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao.md` | `v1.3` | 22/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao/) |
+| `design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown.md` | `v1.2` | 29/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown/) |
+| `design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao.md` | `v1.2` | 22/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao/) |
+| `design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1.md` | `v1.0` | 30/10/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1/) |
+| `design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados.md` | `v1.1` | 03/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados/) |
+| `design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade.md` | `v1.2` | 12/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade/) |
+| `design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md` | `v2.0` | 12/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/relato-resultados/) |
+| `entregas/entrega8.md` | `v2.2` | 22/11/2026 | [Abrir página no GitPages](https://interacao-humano-computador.github.io/2026.2-Grupo08/entregas/entrega8/) |
+
+_Legenda de siglas: `N/D` (Não disponível / sem tabela de histórico no artefato original)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
@@ -147,7 +182,7 @@ A **Tabela 6** centraliza os registros audiovisuais das sessões de autoinspeç�
 
 | Integrante / Inspetor | Escopo da Inspeção no G08 | Data / Horário | Status | Link do Vídeo (YouTube Não Listado) |
 | :--- | :--- | :---: | :---: | :--- |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (`CF01`: Tópico Markdown, Tags e IA) | *A gravar (Fase 4)* | 🔄 **Em preparação** | *A vincular após gravação da Fase 4* |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (`CF01`: Tópico Markdown, Tags e IA) | 27/11/2026 (42:08) | ✅ **Gravado** | [:material-youtube: Assistir no YouTube (bTO_ZKRyQnY)](https://youtu.be/bTO_ZKRyQnY) · [Capítulos (Listas 00–15)](tarefa-1-vinicius.md#4-registro-audiovisual-da-autoinspecao-fase-4-de-fagan) |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (`CF02`: Eventos Presenciais) | *A gravar (Fase 4)* | 🔄 **Em preparação** | *A vincular após gravação da Fase 4* |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (`CF03`: Grade de Disponibilidade e Agendamento) | *A gravar (Fase 4)* | 🔄 **Em preparação** | *A vincular após gravação da Fase 4* |
 
@@ -166,8 +201,9 @@ A **Tabela 7** documenta o histórico evolutivo deste Hub Central de Autoavalia�
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0`–`6.0` | 13/09–22/11/2026 | Evolução histórica consolidada em `grupo08.md` (Entregas 1 a 8, retrabalhos `RW-01..12` e Auditoria Global de 414 itens em `a4d176d`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | Revisão Circular 360º |
 | `7.0` | 24/11/2026 | Modularização da autoavaliação em `docs/verificacao/grupo08/`, separando Entregas 1–8, Auditoria de 414 Itens e páginas individuais por tarefa (`CF01`–`CF03`), e formalização da Matriz de Papéis e das 6 Fases de Fagan (1976). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `7.1` | 28/11/2026 | Adição da tabela de inventário de artefatos (`Tabela 5A`), atualização das métricas calibradas (`GE-G10`) e registro do vídeo de autoinspeção da Fase 4 de Vinicius Silva Araruna (`bTO_ZKRyQnY`, duração `42:08`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Legenda de siglas: `RW` (Rework / Retrabalho) e `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03)._  
+_Legenda de siglas: `RW` (Rework / Retrabalho), `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03) e `GE` (Guia de Estilo)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---

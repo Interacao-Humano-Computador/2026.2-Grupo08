@@ -20,6 +20,12 @@ O foco da avaliação recai sobre duas técnicas essenciais de IHC aplicadas ao 
 1. **Storyboards:** Narrativas visuais em quadrinhos que contextualizam o ambiente, as motivações, as sequências de uso e a satisfação do usuário ao utilizar as funcionalidades da plataforma (*Klemmer, 2012; Aziz, 2010; Barbosa & Silva, 2021*);
 2. **Análise de Tarefas (HTA e CTT):** Decomposição estruturada dos objetivos, subobjetivos, planos de ação e interações concorrentes dos usuários (*Barbosa & Silva, 2021; Paternò, 2000*).
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [12:04](https://youtu.be/bTO_ZKRyQnY?t=12m04s), [32:22](https://youtu.be/bTO_ZKRyQnY?t=32m22s).
+    - **Inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Storyboard (`Lista 01`: [08:42](https://youtu.be/bZ7z7KnKq4E?t=8m42s)), Planejamento DECIDE (`Lista 04`: [27:11](https://youtu.be/bZ7z7KnKq4E?t=27m11s)), Planejamento/Relato (`Lista 06`: [32:01](https://youtu.be/bZ7z7KnKq4E?t=32m01s)) e Métodos (`Lista 07`: [33:31](https://youtu.be/bZ7z7KnKq4E?t=33m31s)).
+
 ---
 
 ## Artefatos Metodológicos Produzidos na Entrega 4

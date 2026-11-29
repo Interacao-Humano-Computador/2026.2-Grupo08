@@ -16,6 +16,12 @@ Esta página consolida os resultados obtidos pelo **Grupo 08** na **Entrega 3** 
 
 A Entrega 3 corresponde à conclusão da fase de **Análise de Requisitos** do Ciclo de Vida de Mayhew (1999), tendo como objeto de estudo empírico o **Fórum Diolinux Plus**. O propósito desta fase é sintetizar as restrições tecnológicas da plataforma, auditar os princípios gerais de design violados ou atendidos, formular metas mensuráveis de usabilidade e experiência do usuário (UX) e catalogar o guia de estilo visual, estabelecendo a base normativa para as futuras etapas de prototipação e avaliação.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [38:37](https://youtu.be/bTO_ZKRyQnY?t=38m37s).
+    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`: [36:51](https://youtu.be/AnF4fOPFRJw?t=36m51s)).
+
 ---
 
 ## Artefatos Produzidos na Etapa 3

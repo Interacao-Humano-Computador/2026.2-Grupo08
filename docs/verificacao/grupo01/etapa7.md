@@ -32,6 +32,11 @@ O propósito desta auditoria é apontar defeitos documentais, metodológicos e d
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_  
 *(Fundamentação teórica de inspeção formal e teste de usabilidade em Fagan, 1976; Mayhew, 1999; Rubin & Chisnell, 2008; Barbosa & Silva, 2021).*
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e o trecho correspondente no vídeo de inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw)):
+
+    - **Protótipo de Alta Fidelidade (`Lista 14`)**: [43:02](https://youtu.be/AnF4fOPFRJw?t=43m02s)
+
 ---
 
 ## 2. Identificação do Projeto Avaliado

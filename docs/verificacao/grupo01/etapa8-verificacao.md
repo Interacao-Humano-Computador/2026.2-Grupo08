@@ -18,7 +18,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 ## 1. Introdução e Contextualização Metodológica
 
-Este documento registra a **inspeção formal da Etapa 8 (Verificação dos Artefatos)** realizada pelo **Grupo 08** sobre o trabalho de verificação que o **Grupo +1 (Grupo 01 — Microsoft Teams)** publicou dentro de seu próprio repositório oficial (`Interacao-Humano-Computador/2026.2-Grupo01`, branch `main` @ `d5da014`).
+Este documento registra a **inspeção formal da Etapa 8 (Verificação dos Artefatos)** realizada pelo **Grupo 08** sobre o trabalho de verificação que o **Grupo +1 (Grupo 01 — Microsoft Teams)** publicou dentro de seu próprio repositório oficial (`Interacao-Humano-Computador/2026.2-Grupo01`, branch commit `d5da014`).
 
 Diferentemente da [Auditoria Global dos 414 Itens](etapa8.md) (que avaliou todo o projeto do Grupo 01 no commit `1d3c8f7`), o foco desta inspeção é **auditar especificamente a entrega de Verificação dos Artefatos do Grupo 01**, verificando:
 
@@ -73,13 +73,13 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 ---
 
-## 3. Quadro-Síntese Comparativo e Diagnóstico Executivo (`main` @ `d5da014`)
+## 3. Quadro-Síntese Comparativo e Diagnóstico Executivo (commit `d5da014`)
 
 A **Tabela 3** consolida os resultados objetivos obtidos pela inspeção nos três escopos avaliados (`26` critérios totais: `E8-01..12`, `VVR-01..13` e `PG-01`).
 
 **Tabela 3** — Síntese estatística da inspeção sobre a Verificação dos Artefatos do Grupo 01 (`d5da014`)
 
-| Escopo Auditado (`Grupo 01` @ `d5da014`) | Total | Aplicáveis | ✅ Conforme | ⚠️ Incompleto | ❌ Não Conforme | ➖ N/A | Taxa Estrita (`Sim / Aplic.`) | Taxa Ponderada (`(Sim + 0,5×Inc) / Aplic.`) |
+| Escopo Auditado (Grupo 01, commit `d5da014`) | Total | Aplicáveis | ✅ Conforme | ⚠️ Incompleto | ❌ Não Conforme | ➖ N/A | Taxa Estrita (`Sim / Aplic.`) | Taxa Ponderada (`(Sim + 0,5×Inc) / Aplic.`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bloco A — Autoinspeção e Checklists do Próprio Grupo 01** | 26 | 24 | **0** | 12 | 12 | 2 | **0,0%** | **25,0%** |
 | **Bloco B — Inspeção do Grupo +1 deles (Grupo 02 — NoFluxo)** | 26 | 14 | **0** | 10 | 4 | 12 | **0,0%** | **35,7%** |
@@ -103,7 +103,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 ## 4. Matriz Detalhada de Inspeção — Checklist Entrega 8 (`E8-01` a `E8-12` + `PG-01`)
 
-A **Tabela 4** avalia cada critério da Seção 11 de [`lista-verificacao.md`](../lista-verificacao.md) (`v3.1`) e o critério `PG-01` (`Lista 00 v1.0`) sobre os artefatos de verificação do Grupo 01 (`main` @ `d5da014`).
+A **Tabela 4** avalia cada critério da Seção 11 de [`lista-verificacao.md`](../lista-verificacao.md) (`v3.1`) e o critério `PG-01` (`Lista 00 v1.0`) sobre os artefatos de verificação do Grupo 01 (commit `d5da014`).
 
 **Tabela 4** — Avaliação detalhada pelos critérios `E8-01` a `E8-12` e `PG-01`
 
@@ -178,7 +178,7 @@ Para sanar os defeitos antes da entrega do Projeto Final (`30/11/2026`), recomen
 
 | Versão | Data | Descrição Detalhada da Modificação | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :--- | :--- |
-| `1.0` | 23/11/2026 | Elaboração da inspeção específica sobre a Verificação dos Artefatos (Etapa 8) do Grupo 01 (`main` @ `d5da014`), aplicando `E8-01..12`, `VVR-01..13` e `PG-01` sobre os blocos G01, G02 (+1 deles) e G08 (-1 deles). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.0` | 23/11/2026 | Elaboração da inspeção específica sobre a Verificação dos Artefatos (Etapa 8) do Grupo 01 (commit `d5da014`), aplicando `E8-01..12`, `VVR-01..13` e `PG-01` sobre os blocos G01, G02 (+1 deles) e G08 (-1 deles). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

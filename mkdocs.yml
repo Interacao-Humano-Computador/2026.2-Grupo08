@@ -54,6 +54,9 @@ theme:
 extra_css:
   - assets/css/extra.css
 
+extra_javascript:
+  - assets/js/audit-toggle.js
+
 markdown_extensions:
   - tables
   - attr_list

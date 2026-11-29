@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - master
+      - develop
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

@@ -29,6 +29,12 @@ No **Ciclo de Vida de Deborah Mayhew (1999)**, a Entrega 6 cumpre um papel de tr
 
 O foco das intervenções permanece ancorado no [Fórum Diolinux Plus](https://plus.diolinux.com.br), priorizando a persona primária **Lucas Mendonça (Estudante / Usuário Aprendiz em Linux)**.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s).
+    - **Inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Protótipo de Papel (`Lista 12`: [40:24](https://youtu.be/bZ7z7KnKq4E?t=40m24s)) e Protótipo de Alta Fidelidade (`Lista 14`: [48:04](https://youtu.be/bZ7z7KnKq4E?t=48m04s)).
+
 ---
 
 ## 2. Matriz de Rastreabilidade dos Artefatos Metodológicos

@@ -8,7 +8,7 @@ A **Tabela 0** registra as responsabilidades autorais e o uso supervisionado de 
 
 | Integrante | Contribuição no Artefato | Data | Horário | Ferramenta de IA e Propósito de Uso | Hiperligação |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Estruturação do recorte da Tarefa 1 (`CF01`) e Bloco Geral, consolidação das métricas pré-rework (`93,1%` / `96,4%`), mapeamento de artefatos e levantamento de defeitos para as Fases 4 e 5 | 24/11/2026 | 17:30 - 18:30 | Google Gemini (LLM): apoio na estruturação tabular e formatação Markdown sob supervisão autoral. | [Seção 3](#3-diagnostico-fatico-pre-rework-e-defeitos-abertos) |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Estruturação do recorte da Tarefa 1 (`CF01`) e Bloco Geral, consolidação das métricas pré-rework (`93,3%` / `96,7%`), mapeamento de artefatos e levantamento de defeitos para as Fases 4 e 5 | 24/11/2026 | 17:30 - 18:30 | Google Gemini (LLM): apoio na estruturação tabular e formatação Markdown sob supervisão autoral. | [Seção 3](#3-diagnostico-fatico-pre-rework-e-defeitos-abertos) |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Revisão cruzada de consistência e verificação de métricas da `main` (`a4d176d`) | 24/11/2026 | 18:30 - 19:00 | Nenhuma | [Hub Grupo 08](index.md) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Conferência estrutural e alinhamento com o Plano de Ensino (*Sales, 2026*) | 24/11/2026 | 19:00 - 19:30 | Nenhuma | [Histórico de Versão](#6-historico-de-versao) |
 
@@ -23,28 +23,28 @@ Esta página isola o escopo auditado sob responsabilidade de **Vinicius Silva Ar
 
 - **Autor, Moderador, Leitor e Inspetor (Fagan, 1976):** [Vinicius Silva Araruna](https://github.com/ViniciusA05) *(conforme Nota Metodológica de Autoinspeção Estruturada no [Hub Grupo 08](index.md#21-matriz-de-papeis-de-fagan-autoinspecao-individual-por-tarefa))*.
 - **Escopo Funcional (`CF01`):** *Criação e Publicação de Tópico de Dúvida Técnica com Formatação Markdown, Categorização, Tags e Integração de IA Semântica Pré-Envio* (Persona Primária: Lucas Mendonça) + **Bloco Geral / Governança Coletiva**.
-- **Desempenho Atual (Pré-Rework na `main` @ `a4d176d`):**
-  - **Tarefa 1 (`CF01`):** `363` Conformes, `26` Incompletos, `1` Não Conforme e `24` N/A em `390` aplicáveis (**`93,1%` estrita / `96,4%` ponderada**);
-  - **Bloco Geral:** `371` Conformes, `28` Incompletos, `1` Não Conforme e `14` N/A em `400` aplicáveis (**`92,8%` estrita / `96,2%` ponderada**).
+- **Desempenho Atual (Pré-Rework na commit `a4d176d`):**
+  - **Tarefa 1 (`CF01`):** `364` Conformes, `26` Incompletos, `0` Não Conformes e `24` N/A em `390` aplicáveis (**`93,3%` estrita / `96,7%` ponderada**);
+  - **Bloco Geral:** `372` Conformes, `28` Incompletos, `0` Não Conformes e `14` N/A em `400` aplicáveis (**`93,0%` estrita / `96,5%` ponderada**).
 
 ---
 
 ## 2. Mapa de Artefatos Auditados (Bloco Geral e Tarefa 1)
 
-A **Tabela 1** reúne os artefatos principais do Bloco Geral e da Tarefa 1 (`CF01`) percorridos durante a inspeção. *(Na próxima etapa de detalhamento das inspeções, esta tabela receberá a coluna com a versão semântica exata de cada artefato e os links diretos do GitHub Pages.)*
+A **Tabela 1** reúne os artefatos principais do Bloco Geral e da Tarefa 1 (`CF01`) percorridos durante a inspeção.
 
 **Tabela 1:** Artefatos principais do Bloco Geral e da Tarefa 1 (`CF01`) no Grupo 08
 
-| Etapa / Nível | Artefato | Escopo | Acesso no Portal |
+| Etapa / Nível | Artefato | Escopo | Versões Semânticas e Links Diretos (GitHub Pages) |
 | :--- | :--- | :---: | :--- |
-| **E1: Planejamento** | Equipe, Cronogramas, Sites Avaliados e Processo de Design | Geral / T1 | [Equipe](../../planejamento/equipe.md) · [Cronograma Planejado](../../planejamento/cronograma-planejado.md) · [Cronograma Executado](../../planejamento/cronograma-executado.md) · [Sites Avaliados](../../planejamento/sites-avaliados.md) · [Processo de Design](../../planejamento/processo-de-design.md) |
-| **E1–E8: Atas** | Índice de Atas e Atas 1 a 8 | Geral | [Índice de Atas](../../atas/index.md) · [Ata 3](../../atas/ata3.md) · [Ata 4](../../atas/ata4.md) · [Ata 8](../../atas/ata8.md) |
-| **E2: Requisitos** | Aspectos Éticos e TCLE, Perfil 1, Persona 1, Cenário 1 e HTA/GOMS T1 | T1 / Geral | [Aspectos Éticos](../../analise-requisitos/aspectos-eticos.md) · [Perfil](../../analise-requisitos/perfil-usuario.md) · [Personas](../../analise-requisitos/personas.md) · [Cenários](../../analise-requisitos/cenarios.md) · [Análise de Tarefas](../../analise-requisitos/analise-tarefas.md) |
-| **E3: Requisitos** | Metas de Usabilidade e Guia de Estilo | T1 / Geral | [Metas de Usabilidade](../../analise-requisitos/metas-de-usabilidade.md) · [Guia de Estilo](../../analise-requisitos/guia-de-estilo.md) |
-| **E4–E5: Nível 1** | Planejamentos DECIDE, Storyboard 1, Piloto N1 e Relatos T1 | T1 | [Plan. Storyboard](../../design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao.md) · [Storyboard T1](../../design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown.md) · [Plan. Tarefas](../../design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao.md) · [Piloto N1](../../design-avaliacao-desenvolvimento/nivel-1/teste-piloto.md) · [Relato Storyboard](../../design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados.md) · [Relato Tarefas](../../design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/relato-resultados.md) |
-| **E5–E6: Nível 2** | Planejamento Papel, Piloto N2, Bancada Física T1 e Relato Papel T1 | T1 | [Plan. Papel](../../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao.md) · [Piloto N2](../../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/teste-piloto.md) · [Bancada T1](../../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1.md) · [Relato Papel T1](../../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados.md) |
-| **E6–E7: Nível 3** | Planejamento AF, Protótipo Claude Design T1, Piloto N3 e Relato AF T1 | T1 | [Plan. N3](../../design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao.md) · [Protótipo AF T1](../../design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade.md) · [Piloto N3](../../design-avaliacao-desenvolvimento/nivel-3/teste-piloto.md) · [Relato AF T1](../../design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md) |
-| **E8: Verificação** | Catálogo de 16 Listas e Checklists Normativos | Geral / T1 | [Catálogo 16 Listas](../listas/index.md) · [Checklists](../lista-verificacao.md) · [Entrega 8](../../entregas/entrega8.md) |
+| **E1: Planejamento** | Equipe, Cronogramas, Sites Avaliados e Processo de Design | Geral / T1 | [Equipe (`v1.4`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/equipe/) · [Cronograma Planejado (`v1.6`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/cronograma-planejado/) · [Cronograma Executado (`v1.8`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/cronograma-executado/) · [Sites Avaliados (`v1.3`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/sites-avaliados/) · [Processo de Design (`v1.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/planejamento/processo-de-design/) |
+| **E1–E8: Atas** | Índice de Atas e Atas 1 a 8 | Geral | [Índice de Atas (`v1.8`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/atas/) · [Ata 3 (`v1.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/atas/ata3/) · [Ata 4 (`v1.0`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/atas/ata4/) · [Ata 8 (`v1.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/atas/ata8/) |
+| **E2: Requisitos** | Aspectos Éticos e TCLE, Perfil 1, Persona 1, Cenário 1 e HTA/GOMS T1 | T1 / Geral | [Aspectos Éticos (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/aspectos-eticos/) · [Perfil (`v2.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/perfil-usuario/) · [Personas (`v1.3`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/personas/) · [Cenários (`v1.3`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/cenarios/) · [Análise de Tarefas (`v1.7`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/analise-tarefas/) |
+| **E3: Requisitos** | Metas de Usabilidade e Guia de Estilo | T1 / Geral | [Metas de Usabilidade (`v1.0`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/metas-de-usabilidade/) · [Guia de Estilo (`v2.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/guia-de-estilo/) |
+| **E4–E5: Nível 1** | Planejamentos DECIDE, Storyboard 1, Piloto N1 e Relatos T1 | T1 | [Plan. Storyboard (`v1.3`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao/) · [Storyboard T1 (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown/) · [Plan. Tarefas (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao/) · [Piloto N1 (`v1.5`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/teste-piloto/) · [Relato Storyboard (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados/) · [Relato Tarefas (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/relato-resultados/) |
+| **E5–E6: Nível 2** | Planejamento Papel, Piloto N2, Bancada Física T1 e Relato Papel T1 | T1 | [Plan. Papel (`v2.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao/) · [Piloto N2 (`v1.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/teste-piloto/) · [Bancada T1 (`v1.0`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1/) · [Relato Papel T1 (`v1.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados/) |
+| **E6–E7: Nível 3** | Planejamento AF, Protótipo Claude Design T1, Piloto N3 e Relato AF T1 | T1 | [Plan. N3 (`v1.0`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao/) · [Protótipo AF T1 (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade/) · [Piloto N3 (`v1.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/teste-piloto/) · [Relato AF T1 (`v2.0`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/relato-resultados/) |
+| **E8: Verificação** | Catálogo de 16 Listas e Checklists Normativos | Geral / T1 | [Catálogo 16 Listas (`v1.3`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/verificacao/listas/) · [Checklists (`v3.1`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/verificacao/lista-verificacao/) · [Entrega 8 (`v2.2`)](https://interacao-humano-computador.github.io/2026.2-Grupo08/entregas/entrega8/) |
 
 _Legenda de siglas: `E1–E8` (Etapas/Entregas 1 a 8), `T1` (Tarefa 1), `CF01` (Caso/Fluxo Funcional 01), `TCLE` (Termo de Consentimento Livre e Esclarecido), `HTA` (Hierarchical Task Analysis / Análise Hierárquica de Tarefas), `GOMS` (Goals, Operators, Methods, and Selection Rules), `DECIDE` (Determinar objetivos, Explorar perguntas, Conhecer métodos, Identificar questões práticas, Decidir questões éticas, Avaliar/interpretar dados), `N1–N3` (Níveis 1 a 3 do Ciclo de Mayhew), `AF` (Alta Fidelidade) e `Plan.` (Planejamento)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -80,15 +80,51 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 ## 4. Registro Audiovisual da Autoinspeção (Fase 4 de Fagan)
 
-A **Tabela 3** registra a sessão gravada da Fase 4 de Fagan para a Tarefa 1 e o Bloco Geral.
+A **Tabela 3** registra a sessão gravada da Fase 4 de Fagan para a Tarefa 1 e o Bloco Geral, seguida pelo player incorporado e pelo índice de capítulos da **Tabela 3A**.
 
 **Tabela 3:** Registro audiovisual da autoinspeção da Tarefa 1 (`CF01`) e Bloco Geral
 
 | Inspetor | Escopo | Data / Horário | Status | Link do Vídeo (YouTube Não Listado) | Marcações de Tempo |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (`CF01`) | *A preencher pós-gravação* | 🔄 **Em preparação (Fase 4)** | *A vincular após gravação da Fase 4* | *A preencher pós-gravação* |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (`CF01`) | 27/11/2026 (42:08) | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (bTO_ZKRyQnY)](https://youtu.be/bTO_ZKRyQnY) | 16 capítulos (Listas 00 a 15) abaixo |
 
 _Legenda de siglas: `CF01` (Caso/Fluxo Funcional 01)._  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5rem 0;">
+  <iframe
+    src="https://www.youtube.com/embed/bTO_ZKRyQnY"
+    title="Autoinspeção Fase 4 de Fagan: Bloco Geral e Tarefa 1 (CF01) — Vinicius Silva Araruna"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px;">
+  </iframe>
+</div>
+
+**Tabela 3A:** Índice de capítulos e hiperlinks diretos por lista de verificação (`00` a `15`)
+
+| Capítulo / Lista | Escopo Auditado no Trecho | Minutagem | Link Direto no YouTube |
+| :--- | :--- | :---: | :--- |
+| **Abertura** | Abertura e Contextualização | `00:00` | [:material-play-circle-outline: Ir para `00:00`](https://youtu.be/bTO_ZKRyQnY?t=0m00s) |
+| **Lista 00** | Plano de Ensino, Governança Geral e Entrega 1 | `00:42` | [:material-play-circle-outline: Ir para `00:42`](https://youtu.be/bTO_ZKRyQnY?t=0m42s) |
+| **Lista 01** | Storyboard (Nível 1) | `12:04` | [:material-play-circle-outline: Ir para `12:04`](https://youtu.be/bTO_ZKRyQnY?t=12m04s) |
+| **Lista 02** | Cenários de Interação | `18:02` | [:material-play-circle-outline: Ir para `18:02`](https://youtu.be/bTO_ZKRyQnY?t=18m02s) |
+| **Lista 03** | Perfil do Usuário, Coleta de Dados e Aspectos Éticos | `23:49` | [:material-play-circle-outline: Ir para `23:49`](https://youtu.be/bTO_ZKRyQnY?t=23m49s) |
+| **Lista 04** | Planejamento da Avaliação (Framework DECIDE e 20 Questões) | `32:22` | [:material-play-circle-outline: Ir para `32:22`](https://youtu.be/bTO_ZKRyQnY?t=32m22s) |
+| **Lista 05** | Fundamentos de Teste e Qualidade (SWEBOK v4 Cap. 04) | `34:04` | [:material-play-circle-outline: Ir para `34:04`](https://youtu.be/bTO_ZKRyQnY?t=34m04s) |
+| **Lista 06** | Planejamento e Relato dos Resultados da Avaliação | `34:32` | [:material-play-circle-outline: Ir para `34:32`](https://youtu.be/bTO_ZKRyQnY?t=34m32s) |
+| **Lista 07** | Métodos de Avaliação de IHC | `35:15` | [:material-play-circle-outline: Ir para `35:15`](https://youtu.be/bTO_ZKRyQnY?t=35m15s) |
+| **Lista 08** | Elenco de Personas | `35:27` | [:material-play-circle-outline: Ir para `35:27`](https://youtu.be/bTO_ZKRyQnY?t=35m27s) |
+| **Lista 09** | Personas (Construção e Atributos) | `36:06` | [:material-play-circle-outline: Ir para `36:06`](https://youtu.be/bTO_ZKRyQnY?t=36m06s) |
+| **Lista 10** | Análise Hierárquica de Tarefas (HTA) | `37:05` | [:material-play-circle-outline: Ir para `37:05`](https://youtu.be/bTO_ZKRyQnY?t=37m05s) |
+| **Lista 11** | Árvores de Tarefas Concorrentes (CTT: N/A na Tarefa 1) | `37:33` | [:material-play-circle-outline: Ir para `37:33`](https://youtu.be/bTO_ZKRyQnY?t=37m33s) |
+| **Lista 12** | Protótipo de Papel (Nível 2) | `37:40` | [:material-play-circle-outline: Ir para `37:40`](https://youtu.be/bTO_ZKRyQnY?t=37m40s) |
+| **Lista 13** | Requisitos, Plataforma, Princípios, Metas e Guia de Estilo | `38:37` | [:material-play-circle-outline: Ir para `38:37`](https://youtu.be/bTO_ZKRyQnY?t=38m37s) |
+| **Lista 14** | Protótipo de Alta Fidelidade (Nível 3) | `40:07` | [:material-play-circle-outline: Ir para `40:07`](https://youtu.be/bTO_ZKRyQnY?t=40m07s) |
+| **Lista 15** | Verificação, Validação e Inspeção Formal de Fagan | `41:46` | [:material-play-circle-outline: Ir para `41:46`](https://youtu.be/bTO_ZKRyQnY?t=41m46s) |
+
+_Legenda de siglas: `DECIDE` (Determinar objetivos, Explorar perguntas, Conhecer métodos, Identificar questões práticas, Decidir questões éticas, Avaliar/interpretar dados), `SWEBOK` (Software Engineering Body of Knowledge), `IHC` (Interação Humano-Computador), `HTA` (Hierarchical Task Analysis / Análise Hierárquica de Tarefas), `CTT` (ConcurTaskTrees / Árvores de Tarefas Concorrentes) e `N/A` (Não Aplicável)._  
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
@@ -108,6 +144,7 @@ A **Tabela 4** documenta o histórico de versões desta página modular.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 24/11/2026 | Criação da página modular dedicada à autoinspeção da Tarefa 1 (`CF01`) e Bloco Geral, estruturando papéis de Fagan, artefatos auditados e defeitos pré-rework. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.1` | 28/11/2026 | Registro do vídeo oficial da Fase 4 de Fagan (`bTO_ZKRyQnY`, 27/11/2026, `42:08`), inclusão do player incorporado e da tabela de capítulos com hiperlinks diretos para as 16 listas (`Tabela 3A`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
 _Legenda de siglas: `CF01` (Caso/Fluxo Funcional 01)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._

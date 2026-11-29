@@ -43,6 +43,13 @@ A **Tabela 2** consolida os resultados quantitativos reais obtidos no [Relatóri
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base em Grupo 08 (2026) e Sales (2026), 2026._
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Os registros audiovisuais completos da Fase 4 de Fagan conduzidos na Etapa 8 estão disponíveis nos três vídeos oficiais:
+
+    - **Grupo 08 (Autoavaliação Global, [`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: trecho específico da Entrega 8 em [41:46](https://youtu.be/bTO_ZKRyQnY?t=41m46s).
+    - **Grupo 07 (Inspeção por Pares, [`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: auditoria completa das Entregas 2, 4 e 6.
+    - **Grupo 01 (Inspeção por Pares, [`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: auditoria completa das Entregas 3, 5 e 7.
+
 ---
 
 ## 3. Matriz Consolidada de Contribuição por Integrante e Etapa <a id="matriz-contribuicao-integrantes"></a>
