@@ -1112,3 +1112,111 @@ details.video-card-details[open] .video-card-toggle::after {
   padding: 1.25rem;
   background: var(--dp-card);
 }
+
+/* ---- Tabelas Compactas de Auditoria (16 Listas / 414 Itens) ---- */
+.dp-list-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.75rem 0 1.25rem 0;
+  padding: 0.6rem 0.75rem;
+  background: var(--dp-card);
+  border: 1px solid var(--dp-border);
+  border-radius: 8px;
+}
+
+.dp-list-nav a {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: var(--md-accent-fg-color--transparent);
+  text-decoration: none;
+}
+
+.dp-audit-table {
+  margin: 0.5rem 0 0.75rem 0;
+}
+
+.dp-audit-table .md-typeset__scrollwrap {
+  margin: 0.35rem 0;
+}
+
+.dp-audit-table .md-typeset__table {
+  display: block;
+  width: 100%;
+}
+
+.dp-audit-table table {
+  width: 100%;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  table-layout: auto;
+}
+
+.dp-audit-table th,
+.dp-audit-table td {
+  padding: 0.45rem 0.48rem !important;
+  vertical-align: top !important;
+}
+
+.dp-audit-table th:nth-child(1),
+.dp-audit-table td:nth-child(1) {
+  white-space: nowrap;
+  width: 76px;
+}
+
+.dp-audit-table th:nth-child(2),
+.dp-audit-table td:nth-child(2) {
+  min-width: 195px;
+  max-width: 270px;
+}
+
+.dp-audit-table th:nth-child(3),
+.dp-audit-table td:nth-child(3) {
+  min-width: 130px;
+  max-width: 180px;
+  word-break: break-word;
+}
+
+.dp-audit-table th:nth-child(n+4):not(:last-child),
+.dp-audit-table td:nth-child(n+4):not(:last-child) {
+  width: 38px;
+  min-width: 34px;
+  max-width: 50px;
+  text-align: center !important;
+  padding: 0.45rem 0.22rem !important;
+  white-space: nowrap;
+}
+
+.dp-audit-table th:last-child,
+.dp-audit-table td:last-child {
+  min-width: 330px;
+  width: 44%;
+  word-break: break-word;
+}
+
+.dp-crit-toggle {
+  display: inline-block;
+  margin-top: 0.25rem;
+  cursor: pointer;
+  color: var(--md-typeset-a-color);
+  font-size: 0.73rem;
+  font-weight: 600;
+  user-select: none;
+}
+
+.dp-crit-body {
+  display: none;
+  margin-top: 0.28rem;
+  padding-left: 0.45rem;
+  border-left: 2px solid var(--dp-border);
+  font-size: 0.73rem;
+  line-height: 1.4;
+  color: var(--dp-muted);
+}
+
+.dp-crit-body.is-open {
+  display: block;
+}
