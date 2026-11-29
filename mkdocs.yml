@@ -134,6 +134,7 @@ nav:
           - Relato dos Resultados (Tarefa 3 - Agendamento): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-agendamento.md
           - Bancada e Peças Físicas (Tarefa 1): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1.md
           - Bancada e Peças Físicas (Tarefa 2): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa2.md
+          - Bancada e Peças Físicas (Tarefa 3): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa3.md
           - Teste-Piloto de Nível 2: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/teste-piloto.md
   - Design, Avaliação e Desenvolvimento (Nível 3):
       - design-avaliacao-desenvolvimento/nivel-3/index.md
@@ -165,6 +166,7 @@ nav:
       - 0. Governança e Plano de Ensino:
         - Governança e Plano de Ensino Geral (Prof. André): verificacao/listas/00-plano-ensino-geral.md
         - Engenharia de Software e IHC (SWEBOK v3.0): verificacao/listas/05-swebok.md
+        - Fundamentos de V&V e Inspeção de Fagan (Edvaldo, 13 itens): verificacao/listas/15-fundamentos-vv-fagan.md
       - 1. Fase de Análise de Requisitos (Mayhew):
         - Perfil de Usuário (53 itens + Plano): verificacao/listas/03-perfil-usuario.md
         - Elenco de Personas (7 itens): verificacao/listas/08-elenco-personas.md
@@ -181,14 +183,23 @@ nav:
         - Nível 1 — Storyboard (22 itens + Plano): verificacao/listas/01-storyboard.md
         - Nível 2 — Protótipo de Papel (18 itens): verificacao/listas/12-prototipo-papel.md
         - Nível 3 — Protótipo de Alta Fidelidade (Rubrica + Usabilidade): verificacao/listas/14-alta-fidelidade.md
-    - Auto-Avaliação (Grupo 08): verificacao/grupo08.md
+    - Auto-Avaliação (Grupo 08):
+      - verificacao/grupo08/index.md
+      - Entregas 1 a 8 e Retrabalhos: verificacao/grupo08/entregas-1-a-8.md
+      - Auditoria Global (414 Itens): verificacao/grupo08/auditoria-414-itens.md
+      - Tarefa 1 — Vinicius (CF01 + Geral): verificacao/grupo08/tarefa-1-vinicius.md
+      - Tarefa 2 — Gustavo (CF02): verificacao/grupo08/tarefa-2-gustavo.md
+      - Tarefa 3 — Edvaldo (CF03): verificacao/grupo08/tarefa-3-edvaldo.md
     - Avaliação do Grupo -1 (Grupo 07):
       - verificacao/grupo07/index.md
+      - Etapa 8 (Auditoria Global — 16 Listas / 414 Itens): verificacao/grupo07/etapa8.md
       - Etapa 6 (Relato do Protótipo de Papel e Alta Fidelidade): verificacao/grupo07/etapa6.md
       - Etapa 4 (Planejamento de Nível 1): verificacao/grupo07/etapa4.md
       - Etapa 2 (Perfil de Usuário e Tarefas): verificacao/grupo07/etapa2.md
     - Avaliação do Grupo +1 (Grupo 01):
       - verificacao/grupo01/index.md
+      - Etapa 8 (Inspeção da Verificação dos Artefatos — V&V / Fagan): verificacao/grupo01/etapa8-verificacao.md
+      - Etapa 8 (Auditoria Global — 16 Listas / 414 Itens): verificacao/grupo01/etapa8.md
       - Etapa 7 (Relato do Protótipo de Alta Fidelidade): verificacao/grupo01/etapa7.md
       - Etapa 5 (Relatos Nível 1 e Protótipo de Papel): verificacao/grupo01/etapa5.md
       - Etapa 3 (Princípios, Metas e Guia de Estilo): verificacao/grupo01/etapa3.md
