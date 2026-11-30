@@ -9,7 +9,7 @@ A **Tabela 0** registra as responsabilidades autorais e o uso supervisionado de 
 | Integrante | Contribuição no Artefato | Data | Horário | Ferramenta de IA e Propósito de Uso | Hiperligação |
 | :--- | :--- | :---: | :---: | :--- | :---: |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Extração modular do recorte da Tarefa 2 (`CF02`), alinhamento com a Matriz de Papéis e 6 Fases de Fagan | 24/11/2026 | 17:30 - 18:30 | Google Gemini (LLM): apoio na formatação tabular Markdown sob supervisão humana. | [Seção 1](#1-papeis-de-fagan-e-escopo-da-autoinspecao) |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Autoria dos artefatos da Tarefa 2 (`CF02`), execução dos retrabalhos `RW-01` a `RW-12` e preparação da autoinspeção em vídeo | 19–24/11/2026 | 14:00 - 18:30 | Google Gemini e Antigravity: suporte na varredura sintática e prototipação web auxiliar. | [Seção 3](#3-diagnostico-fatico-retrabalhos-e-lacunas-abertas) |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Autoria dos artefatos da Tarefa 2 (`CF02`), execução dos retrabalhos `RW-01` a `RW-12` e preparação da autoinspeção em vídeo | 19–24/11/2026 | 14:00 - 18:30 | Google Gemini (LLM): suporte na varredura sintática e prototipação web auxiliar. | [Seção 3](#3-diagnostico-fatico-retrabalhos-e-lacunas-abertas) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Revisão cruzada por pares e conferência estrutural | 24/11/2026 | 19:00 - 19:30 | Nenhuma | [Histórico de Versão](#6-historico-de-versao) |
 
 _Legenda de siglas: `CF02` (Caso/Fluxo Funcional 02), `IA` (Inteligência Artificial), `LLM` (Large Language Model / Modelo de Linguagem de Grande Porte) e `RW` (Rework / Retrabalho)._  
