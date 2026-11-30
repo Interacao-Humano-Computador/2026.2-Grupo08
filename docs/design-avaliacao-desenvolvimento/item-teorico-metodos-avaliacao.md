@@ -88,7 +88,7 @@ A Tabela 2 documenta o histórico evolutivo deste artefato teórico.
 | `1.1` | 15/10/2026 | Saneamento de escopo pós-auditoria de 15/10 (#93): expurgo de menções legadas a projetos anteriores e alinhamento prático estrito com o Fórum Diolinux Plus (Discourse) e Tarefa 3 de busca avançada. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.2` | 22/10/2026 | Atualização da aplicação prática da Etapa 4 para a Tarefa 3 de Grade de Disponibilidade e Agendamento de Dúvidas / Mentorias | [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ---
 

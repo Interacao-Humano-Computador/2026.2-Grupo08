@@ -12,7 +12,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Revisão de conformidade estrutural, navegação e checagem de links | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e validação editorial |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -219,7 +219,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `1.0` | 16/11/2026 | Criação inicial do checklist normativo da Entrega 7 (`E7-01..12` em `lista-verificacao.md`) e autoinspeção da Tarefa 3 (`prototipo-alta-fidelidade-tarefa3.md`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.0` | 20/11/2026 | Organização por artefato em `14-alta-fidelidade.md`, vínculo das figuras comprobatórias, atribuição nominal de `Autor do Item`, inclusão de `Versão, Data e Hora da Avaliação` e autovalidação pela lista `DG-01..11` do Prof. André. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

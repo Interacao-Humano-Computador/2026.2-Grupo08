@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Saneamento da lista individual de 42 itens de Perfil de Usuário (saneamento de cabeçalho e alinhamento bibliográfico `Barbosa & Silva, 2010` / `Barbosa et al., 2021`), atribuição de coautoria nos `30` critérios `PU` convergentes e adição de **5 critérios inéditos** (`PU-G07` a `PU-G11`) com recortes `Figura 46` a `Figura 50` | 22/11/2026 | 15:35 - 16:00 | Google Gemini | Suporte sintático Markdown e geração dos recortes grifados em amarelo |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -622,7 +622,7 @@ A **Tabela 7** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Consolidação em `03-perfil-usuario.md`, integração dos 42 itens originais + 3 itens do Prof. André + 6 itens de Gustavo Antonio (`perfil-usuario.md`), publicação dos 42 recortes e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Saneamento dos 42 itens individuais de Gustavo Antonio (saneamento de cabeçalho e alinhamento de lacunas éticas/entrevistas/questionários), atribuição de coautoria nos 30 critérios `PU` equivalentes e adição dos 5 critérios complementares `PU-G07` a `PU-G11` com **Figuras 46–50**. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

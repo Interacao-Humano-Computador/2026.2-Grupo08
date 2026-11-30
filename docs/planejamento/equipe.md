@@ -34,7 +34,7 @@ A Tabela 1 apresenta a composição oficial dos estudantes atualmente responsáv
 | <img src="../../assets/equipe/gustavo.jpg" alt="Foto de Gustavo Antonio Rodrigues e Silva" width="120" height="120" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1;"> | Gustavo Antonio Rodrigues e Silva | [@gus-ant](https://github.com/gus-ant) |
 | <img src="../../assets/equipe/vinicius.png" alt="Foto de Vinicius Silva Araruna" width="120" height="120" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1;"> | Vinicius Silva Araruna | [@ViniciusA05](https://github.com/ViniciusA05) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 Conforme detalhado na Tabela 1, a equipe ativa é formada por três graduandos em Engenharia de Software.
 
@@ -53,7 +53,7 @@ A Tabela 2 apresenta os membros que contribuíram ativamente na Etapa 1 e que po
 | <img src="../../assets/equipe/jonathan.jpg" alt="Foto de Jonathan Lourenço Carpaneda" width="120" height="120" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1;"> | Jonathan Lourenço Carpaneda | [@Jonathan-Carpaneda](https://github.com/Jonathan-Carpaneda) | Atuação ativa na Etapa 1: elaboração do artefato de Ferramentas, padronização da documentação, estruturação das Referências Bibliográficas em padrão ABNT e participação nas Atas 1 a 3. |
 | <img src="../../assets/equipe/pedro.jpg" alt="Foto de Pedro Paulo Almeida Araujo" width="120" height="120" style="border-radius: 50%; object-fit: cover; aspect-ratio: 1/1;"> | Pedro Paulo Almeida Araujo | [@Pedrop06](https://github.com/Pedrop06) | Atuação ativa na Etapa 1: criação inicial da página da equipe com suporte à alternância de contraste de cores, elaboração do Heatmap de disponibilidade, consolidação de datas no cronograma e atuação nas Atas 1 a 3. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 Como evidenciado na Tabela 2, todas as contribuições técnicas e documentais realizadas por Jonathan Lourenço Carpaneda e Pedro Paulo Almeida Araujo permanecem registradas nos históricos de versão e nos artefatos correspondentes.
 
@@ -81,7 +81,7 @@ A Tabela 3 documenta o histórico de versões deste artefato.
 | `1.3` | 25/09/2026 | Atualização preliminar da composição ativa da equipe | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.4` | 26/09/2026 | Restauração dos registros e fotos dos membros da Etapa 1 com tabela histórica de contribuições, padronização de Referências Bibliográficas e nota de governança acadêmica | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

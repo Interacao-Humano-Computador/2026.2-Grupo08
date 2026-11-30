@@ -12,7 +12,7 @@ A Tabela 1 detalha as contribuições de cada integrante na elaboração e revis
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Participação ativa na ideação presencial, levantamento de dores de onboarding e revisão por pares | 17/09/2026 | 14:00 - 15:30 |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Mediação da dinâmica presencial, sistematização das ideias em clusters, redação do artefato e rastreabilidade | 17/09/2026 | 14:00 - 15:30 |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -72,7 +72,7 @@ A Tabela 2 apresenta as ideias e dores elicitadas, seu impacto sobre a experiên
 | **BR-08** | Busca e Recuperação | Sobrecarga de tópicos antigos (3 a 5 anos atrás) com comandos desatualizados aparecendo no topo | Risco de o estudante executar instruções obsoletas que danificam o gerenciador de pacotes do sistema | Tarefa 3 (Filtros de Categoria/Data) / Persona 3 (Pesquisador) |
 | **BR-09** | Busca e Recuperação | Desconhecimento da sintaxe de busca avançada do Discourse (operadores `in:title`, `tags:`, `order:views`) | O estudante utiliza apenas termos genéricos e abandona a busca ao não encontrar respostas imediatas | Tarefa 3 (Busca de Tópicos) / Persona 3 (Pesquisador) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 Conforme demonstrado na Tabela 2, os achados do brainstorming estabelecem a base empírica inicial para o refinamento das personas e para a identificação dos pontos críticos de interação na Análise Hierárquica de Tarefas (HTA).
 
@@ -93,7 +93,7 @@ Para assegurar a conformidade metodológica da técnica aplicada com as exigênc
 | **5** | Há rastreabilidade explícita entre as ideias elicitadas, as tarefas de IHC e o elenco de personas? | Mayhew (1999); Barbosa & Silva (2021) | **Sim** | A última coluna da Tabela 2 mapeia diretamente cada dor às Tarefas 1, 2 e 3 e às Personas 1, 2 e 3 do projeto. |
 | **6** | Todas as tabelas possuem numeração formal, legenda, fonte e chamada antecedente no corpo do texto? | Normas de Formatação da Disciplina | **Sim** | As Tabelas 1, 2 e 3 possuem chamadas textuais explícitas, títulos padronizados e indicação de fonte. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -107,7 +107,7 @@ A Tabela 4 documenta o histórico de versões deste artefato, registrando as mod
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 09/10/2026 | Elaboração inicial do documento de Brainstorming com fundamentação teórica de Osborn, metodologia de sala de aula e clusters de tarefas | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

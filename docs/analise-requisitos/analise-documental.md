@@ -12,7 +12,7 @@ A Tabela 1 apresenta a alocação de responsabilidades dos integrantes do Grupo 
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Revisão técnica por pares, conferência cruzada de tópicos de busca e validação da lista de verificação | 10/10/2026 | 18:30 - 19:30 | Nenhuma | Auditoria humana estrita dos critérios normativos e consistência de links. |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Auditoria do mapeamento de Trust Levels com a jornada de Onboarding (Tarefa 2) e revisão geral | 10/10/2026 | 19:30 - 20:00 | Nenhuma | Verificação da rastreabilidade das restrições de TL0 com o fluxo do Discobot. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -96,7 +96,7 @@ A Tabela 3 resume as categorias prioritárias identificadas na análise document
 | **Customização** | Compartilhamento de customizações visuais de desktop (*rice*), temas, extensões e ícones. | > 4.200 tópicos | `gnome`, `kde`, `temas`, `icones`, `wayland` | Foco estético de alta atratividade para o público jovem; depende intensamente de upload de imagens e capturas de tela. |
 | **Desenvolvimento** | Programação, compiladores, ambientes de desenvolvimento (VS Code, GCC, Docker) e banco de dados. | > 3.100 tópicos | `python`, `c`, `bash`, `docker`, `git`, `vscode` | Relevância direta para disciplinas da FGA/UnB; exige formatação estrita de trechos de código em Markdown com realce sintático. |
 
-_Fonte: Elaborada pelos autores com base na taxonomia oficial do Diolinux Plus, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base na taxonomia oficial do Diolinux Plus, 2026._
 
 A análise da Tabela 3 evidencia que mais de 60% do tráfego de suporte está concentrado em categorias onde a correta prestação de informações técnicas (comandos de terminal e logs de hardware) é pré-requisito mandatório para a obtenção de ajuda eficaz.
 
@@ -118,7 +118,7 @@ Contudo, sob a ótica de IHC, os níveis de confiança configuram uma **fricçã
 | **TL3** | **Regular** (*Regular*) | Presença em 50 dos últimos 100 dias, leitura de 25% dos tópicos ativos recentes, 20 curtidas dadas e 30 recebidas. | Acesso à sala restrita da comunidade; permissão para recategorizar tópicos mal classificados por novatos e renomear títulos; habilidade de silenciar usuários impróprios. | Papel desempenhado por membros experientes e entusiastas avançados que auxiliam voluntariamente na curadoria dos tópicos criados por estudantes. |
 | **TL4** | **Líder** (*Leader*) | Atribuição manual e exclusiva pelos administradores do fórum. | Acesso completo a ações de moderação: fechar, fixar, mesclar, desmembrar e arquivar discussões em qualquer categoria. | Papel administrativo e de mediação institucional da comunidade Diolinux. |
 
-_Fonte: Elaborada pelos autores com base nas especificações oficiais do Discourse Meta e nas diretrizes do Diolinux Plus, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base nas especificações oficiais do Discourse Meta e nas diretrizes do Diolinux Plus, 2026._
 
 Conforme demonstrado na Tabela 4, a passagem do nível **TL0 para TL1** é o limiar mais sensível da plataforma. É nesse ponto que o papel de Onboarding mediado pelo robô automatizado (*Discobot*, Tarefa 2) desempenha função indispensável para habilitar rapidamente o estudante a usufruir de todas as capacidades do editor.
 
@@ -138,7 +138,7 @@ A Tabela 5 apresenta a síntese diagnóstica desses três casos reais.
 | **DOC-02** | **Tarefa 2:** Cadastro e Onboarding do Novo Usuário | Estudante novato tentou criar tópico em *Iniciantes* sobre falha de inicialização gráfica após atualizar o sistema, tentando anexar duas fotografias da tela do computador. | Aplicação rígida das travas do Trust Level 0 (TL0) pelo Discourse, que impede novos usuários de submeterem mais de uma mídia e bloqueia arquivos com extensões comuns de texto/log. | O sistema exibiu modal de erro genérico sem explicar a mecânica de Trust Levels ou orientar o usuário a realizar a leitura rápida para desbloquear TL1. O estudante recorreu a links externos inseguros do Imgur, demonstrando atrito no acolhimento. |
 | **DOC-03** | **Tarefa 3:** Busca Avançada e Filtros de Categoria | Estudante com placa Wi-Fi Realtek inoperante no Linux Mint Cinnamon buscou por *"wifi sem funcionar"* e executou comandos sugeridos em uma discussão destacada no topo. | A ferramenta de busca básica não aplica pesos temporais prioritários nem destaca se o tópico possui o selo "Solução Aceita"; filtros de distribuição exigem navegação profunda em modais avançados. | O estudante seguiu um tutorial obsoleto de 2018 voltado ao Ubuntu 16.04 que quebrou seu repositório APT, forçando-o a reinstalar a distribuição. A interface falhou em orientar o reconhecimento de parâmetros compatíveis antes da execução. |
 
-_Fonte: Elaborada pelos autores com base em tópicos públicos arquivados no Diolinux Plus, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base em tópicos públicos arquivados no Diolinux Plus, 2026._
 
 Os achados da Tabela 5 comprovam empiricamente as dores que anteriormente haviam sido apenas hipotetizadas no Brainstorming, fornecendo evidências sólidas para os modelos de tarefas HTA e GOMS/KLM.
 
@@ -161,7 +161,7 @@ A partir do cruzamento entre as métricas operacionais, as regras de Trust Level
 | **REQ-DOC-07** | RNF | A interface de criação de tópico deve garantir taxa de renderização de pré-visualização (Markdown Preview) inferior a 200 ms em conexões móveis ou instáveis. | Tarefa 1 (Markdown e Tags) | **Should Have** | Metas de Usabilidade (Eficiência); Guia de Estilo. |
 | **REQ-DOC-08** | RNF | A conformidade de contraste de todos os selos de tags e Trust Levels deve obedecer rigorosamente ao padrão WCAG 2.1 nível AA (taxa de contraste ≥ 4.5:1). | Transversal (Interface Global) | **Must Have** | Guia de Estilo de Mayhew; Alto Contraste MkDocs. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Tabela 6 fecha o ciclo de engenharia ao conectar diretamente a investigação empírica documental às intervenções de design que serão materializadas nos storyboards e protótipos de baixa, média e alta fidelidade das próximas etapas.
 
@@ -184,7 +184,7 @@ Com o propósito de assegurar o controle de qualidade acadêmico e pedagógico d
 | **7** | Todas as tabelas e figuras possuem chamada formal antecedente no texto, numeração, legenda e indicação de fonte? | Padrão Editorial da Disciplina | **Sim** | As Tabelas 1 a 7 possuem identificação sequencial padronizada, fonte explícita e chamadas obrigatórias no corpo dos parágrafos. |
 | **8** | O documento respeita a diretriz de tipografia UTF-8 nativa, isento de qualquer delimitador LaTeX cru? | Guardrails do MkDocs Material | **Sim** | Todos os símbolos matemáticos e pontuações utilizam caracteres UTF-8 nativos (`≥`, `≤`, `±`, `×`, `%`, `—`, `→`). |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -198,7 +198,7 @@ A Tabela 8 documenta as iterações e a evolução técnica deste artefato.
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 10/10/2026 | Elaboração inicial completa da Análise Documental da plataforma Discourse Diolinux Plus, incluindo métricas reais de `/about`, taxonomia de categorias, Trust Levels TL0-TL4, amostragem de 3 tópicos de estudantes, matriz de requisitos DOC-01 a DOC-08 e checklist com 8 itens. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 

@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Integração cumulativa da Lista DECIDE individual (`10 itens`, AC `28/08/2026`) e dos itens de Planejamento do Protótipo de Papel (`LV-PLAJ-01` a `12`, AC `19/10/2026`): atribuição de coautoria em `12` critérios `DEC` e adição de **3 critérios operacionais inéditos** (`DEC-G01` a `DEC-G03`) com recortes `Figura 17` a `Figura 19` | 22/11/2026 | 15:30 - 16:00 | Google Gemini | Suporte sintático Markdown e extração dos recortes verificados de Barbosa et al. (2021) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -509,7 +509,7 @@ A **Tabela 8** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Consolidação por artefato em `04-planejamento-decide.md`: inclusão dos 8 itens do Prof. André (pp. 12–13), incorporação das 20 questões teóricas respondidas com recortes, paginação impressa (pp. 127–128, 248–264) e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Incremento cumulativo com a Lista DECIDE de Gustavo (`10 itens`, `AC 28/08/2026`, citações normalizadas para `Barbosa et al., 2021`) e com `LV-PLAJ-01..12` (`AC 19/10/2026`): atribuição de coautoria em `DEC-01`, `DEC-03` a `DEC-12` e `DEC-14` e inclusão de `DEC-G01` a `DEC-G03` (**Tabela 5** e **Figuras 17–19**). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

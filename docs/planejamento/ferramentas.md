@@ -44,7 +44,7 @@ A Tabela 1 apresenta a relação consolidada das ferramentas e tecnologias adota
 | <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlebard&logoColor=white" alt="Gemini"> **Google Gemini** | IA Generativa (LLM) | Apoio na estruturação sintática de tabelas Markdown, geração de rascunhos de layouts e cálculo de contrastes de cores. | Gratuito / Educacional | Otimização do tempo de formatação e suporte no alinhamento às diretrizes visuais e metodológicas de IHC. |
 | <img src="https://img.shields.io/badge/ChatGPT_OpenAI-74aa9c?style=flat&logo=openai&logoColor=white" alt="ChatGPT"> **OpenAI ChatGPT** | IA Generativa (LLM) | Auxílio em revisões gramaticais, sugestões textuais e conferência de padronização nas primeiras etapas do projeto. | Gratuito | Suporte computacional na redação e organização documental sob estrita supervisão e validação humana. |
 
-_Fonte: Elaborada pelos autores ([Vinicius Araruna](https://github.com/ViniciusA05), [Jonathan Carpaneda](https://github.com/Jonathan-Carpaneda) e [Gustavo Antonio](https://github.com/gus-ant)), 2026._
+_Fonte: Elaborada por [Vinicius Araruna](https://github.com/ViniciusA05), [Jonathan Carpaneda](https://github.com/Jonathan-Carpaneda) e [Gustavo Antonio](https://github.com/gus-ant), 2026._
 
 ---
 

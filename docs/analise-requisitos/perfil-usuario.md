@@ -8,6 +8,8 @@
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Autoria individual e detalhamento completo do Perfil 2 (Moderador / Guardião da Comunidade), consolidação da matriz comparativa e adequação pós-revisão por pares do PR #71. | 21/10/2026 | Google Gemini (LLM): apoio na formulação dos atributos de moderação e alinhamento às diretrizes do Discourse. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Autoria individual do Perfil 3 (Administrador / Gestor do Sistema) e elaboração da lista de verificação. | 09/10/2026 | LLM: apoio na síntese de atributos de infraestrutura e revisão cruzada por pares. |
 
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
+
 ---
 
 ## 1. Introdução
@@ -32,6 +34,7 @@ A consolidação destes perfis fundamentou-se em uma abordagem metodológica emp
 
 1. **Entrevistas Semiestruturadas com Estudantes Universitários:** Condução de entrevistas gravadas (via Google Meet e presenciais) com estudantes universitários de graduação, investigando rotinas de estudo, modelos mentais, dificuldades de navegação e atitudes emocionais frente a falhas de software e estratégias de busca no suporte técnico.
 2. **Análise Documental e Observação Sistemática da Plataforma:** Levantamento de métricas e dados públicos do Fórum Diolinux Plus (frequência de tópicos, badges de gamificação, níveis de confiança *Trust Levels* do Discourse, fluxos de moderação e categorização taxonômica).
+   - **Limitação Empírica Declarada (Perfis 2 e 3):** Enquanto o Perfil 1 foi validado diretamente por entrevistas semiestruturadas com estudantes universitários (P1 e P2), os **Perfis 2 (Moderador)** e **3 (Administrador)** foram caracterizados exclusivamente por meio de **Análise Documental** da plataforma Discourse, suas permissões nativas, documentação oficial de governança e observação pública do fórum — **sem entrevistas diretas com moderadores ou administradores**. Essa delimitação é assumida de forma transparente para evitar inferências não verificadas em campo.
 3. **Sessões de Brainstorming da Equipe:** Reuniões estruturadas entre os integrantes do grupo para mapear as jornadas dos usuários, papéis funcionais e hipóteses de interação no ecossistema do Discourse.
 4. **Fundamentação Demográfica com Dados Secundários (IBGE / Cetic.br):** Para situar os perfis no panorama sociodemográfico brasileiro de forma sólida e auditável, foram incorporados os dados da pesquisa **PNAD Contínua TIC Domicílios (IBGE, 2023/2024)** e do **Cetic.br (2023)** sobre o perfil de usuários de computadores e internet no Brasil:
    - A posse de microcomputadores e notebooks no Brasil concentra-se expressivamente nas faixas etárias de 18 a 34 anos (58,4% dos usuários ativos) com grau de instrução universitário completo ou em andamento (IBGE, 2023);
@@ -53,10 +56,13 @@ A **Figura 1** apresenta a fundamentação conceitual da técnica de entrevistas
 Seguindo o referencial teórico de Hackos e Redish (1998) citado e aprofundado por Barbosa e Silva (2021, p. 162), a caracterização de cada perfil de usuário estruturou-se em torno de dimensões analíticas rigorosas:
 
 - **Dados demográficos e contexto:** Faixa etária, escolaridade, ocupação, ambiente físico de uso e dispositivos utilizados;
-- **Experiência tecnológica e no domínio:** Proficiência com sistemas operacionais Linux, distribuições, terminal, arquitetura web e manipulação de fóruns;
-- **Atitudes e estratégias:** Motivação intrínseca/extrínseca, predisposição psicológica frente à tecnologia (tecnófilo ou tecnófobo), tolerância a frustrações e hábitos de resolução de problemas;
+- **Experiência tecnológica e no domínio *(Dimensão Prioritária)*:** Proficiência com sistemas operacionais Linux, distribuições, terminal e manipulação de fóruns, distinguindo explicitamente o **tempo de uso de Linux** (experiência no sistema operacional) do **tempo de uso do Fórum Diolinux Plus** (familiaridade com a comunidade e o Discourse);
+- **Conhecimento do domínio e sintaxe *(Dimensão Prioritária)*:** Domínio de Linux, regras da comunidade e familiaridade com formatação Markdown no editor;
+- **Atitudes e estratégias *(Dimensão Prioritária)*:** Motivação intrínseca/extrínseca, atitude tecnológica (tecnófilo pragmático, altruísta ou corporativo), tolerância a frustrações e hábitos de resolução de problemas;
 - **Tarefas e objetivos:** Conjunto de atividades primárias e secundárias desempenhadas no ambiente da plataforma;
 - **Necessidades de interação e pontos de dor:** Recursos essenciais de interface e gargalos de usabilidade mapeados nas tarefas do Discourse.
+
+Entre essas dimensões de Hackos e Redish (1998), o projeto define como **dimensões prioritárias** a **familiaridade com Markdown e fóruns web**, a **atitude tecnológica** e o **conhecimento do domínio Linux**, pois impactam diretamente os fluxos críticos de publicação técnica, onboarding e busca de soluções.
 
 A **Figura 2** ilustra a estrutura dos grupos de atributos que caracterizam o perfil de usuário na perspectiva ergonômica de IHC, conforme sistematizado por Barbosa e Silva (2010, p. 162).
 
@@ -70,12 +76,21 @@ A **Figura 2** ilustra a estrutura dos grupos de atributos que caracterizam o pe
 
 ## 4. Caracterização Consolidada dos Perfis Funcionais
 
+Com base na observação dos níveis de confiança (*Trust Levels*) públicos do Discourse e na dinâmica típica de fóruns técnicos abertos, estima-se a seguinte distribuição proporcional do público do Fórum Diolinux Plus:
+
+- **~85% — Perfil 1 (Estudante / Usuário Comum):** maioria expressiva composta por usuários finais (*Trust Levels* 0 a 2) que buscam suporte, tutoriais e resolução de dúvidas;
+- **~10% — Perfil 2 (Moderador):** membros veteranos assíduos (*Trust Level* 4 / *Leader* ou moderadores nomeados) dedicados à curadoria, organização e mediação;
+- **~3% — Perfil 3 (Administrador):** equipe reduzida de mantenedores e gestores de infraestrutura (*Staff / Admin*);
+- **~2% — Visitantes ocasionais fora dos 3 perfis:** leitores não cadastrados que acessam tópicos pontuais via motores de busca sem interação ativa na plataforma.
+
+Essa distribuição fundamenta a priorização do **Perfil 1** como foco principal das personas e protótipos de interação do projeto.
+
 ### 4.1 Perfil 1 — Estudante / Usuário Comum em Busca de Suporte <a id="perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos"></a>
 
 - **Autor principal:** [Vinicius Silva Araruna](https://github.com/ViniciusA05)
 - **Revisor:** [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant)
 
-O Estudante / Usuário Comum representa a maior parcela do público ativo no fórum (estimada em mais de 85% do fluxo total de visitantes e cadastrados). Seu objetivo precípuo é sanar dúvidas práticas relativas à instalação de distribuições (como Ubuntu, Fedora, Linux Mint), incompatibilidade de drivers (áudio, Wi-Fi, placas de vídeo) ou alternativas em software livre para softwares proprietários de engenharia e desenvolvimento.
+O Estudante / Usuário Comum representa a maior parcela do público ativo no fórum (estimada em ~85% do fluxo total de usuários da comunidade). Seu objetivo precípuo é sanar dúvidas práticas relativas à instalação de distribuições (como Ubuntu, Fedora, Linux Mint), incompatibilidade de drivers (áudio, Wi-Fi, placas de vídeo) ou alternativas em software livre para softwares proprietários de engenharia e desenvolvimento.
 
 A Tabela 1 detalha os atributos investigados e preenchidos para este perfil.
 
@@ -87,6 +102,7 @@ A Tabela 1 detalha os atributos investigados e preenchidos para este perfil.
 | | Escolaridade e Ocupação | Ensino Superior incompleto ou completo (Engenharias, Computação, TI, Design); estudantes de graduação e estagiários. |
 | | Contexto de Uso | Computador pessoal (desktop/notebook) em ambiente acadêmico ou domiciliar; conexão banda larga via Wi-Fi; navegadores modernos (Google Chrome, Firefox, Brave). |
 | **Experiência Tecnológica** | Tempo de uso de Linux | Iniciante a intermediário (de poucos meses a 2 anos). Utiliza distribuições com interface amigável (Ubuntu, Mint, Zorin OS, Fedora). |
+| | Tempo de uso do Fórum Diolinux Plus | Recente a ocasional (de primeiro acesso a cerca de 1 ano de conta ativa; *Trust Levels* 0 a 2). |
 | | Familiaridade com Terminal | Básica a intermediária. Executa comandos rotineiros copiados de tutoriais (`apt update`, `flatpak install`), mas receia executar comandos destrutivos sem explicação prévia. |
 | | Domínio de Fóruns Web | Conhecimento padrão de navegação web. Costuma chegar ao fórum via motores de busca (Google) ao pesquisar uma mensagem de erro literal. |
 | **Conhecimento do Domínio** | Compreensão de Software Livre | Conhece os conceitos básicos de código aberto, mas prioriza a funcionalidade imediata das ferramentas para suas entregas acadêmicas. |
@@ -125,6 +141,7 @@ A Tabela 2 apresenta a caracterização completa e minuciosa deste perfil.
 | | Escolaridade e Ocupação | Ensino Superior completo ou Pós-Graduação em Ciência da Computação, Engenharia de Software, Redes ou áreas afins; profissionais de TI, administradores de sistemas (*sysadmins*) e programadores sêniores. |
 | | Contexto de Uso | Acesso predominante via desktop/notebook com múltiplos monitores; periféricos de alta produtividade; acesso diário ou em múltiplos turnos. |
 | **Experiência Tecnológica** | Tempo de uso de Linux | Avançado a especialista (acima de 5 anos de uso contínuo de distribuições estáveis e rolling release: Debian, Arch Linux, Fedora, openSUSE). |
+| | Tempo de uso do Fórum Diolinux Plus | Veterano (acima de 2 anos de participação ativa e contínua na comunidade; *Trust Level* 4 / *Leader*). |
 | | Familiaridade com Terminal | Avançada. Amplo domínio de shell script, depuração de logs de sistema (`journalctl`, `dmesg`) e conceitos de arquitetura de SO. |
 | | Domínio do Discourse | Profundo. Conhece detalhadamente atalhos de teclado (ex: teclas `j`/`k` para navegação, `m` para mutar, `f` para favoritar), mecânicas de pontuação e permissões de tópicos. |
 | **Conhecimento do Domínio** | Normas e Código de Conduta | Conhece integralmente as diretrizes comunitárias, regras de respeito mútuo, políticas contra pirataria e taxonomia oficial de categorias do Diolinux Plus. |
@@ -142,7 +159,7 @@ A Tabela 2 apresenta a caracterização completa e minuciosa deste perfil.
 | **Dificuldades e Pontos de Dor** | Sobrecarga de Notificações | Excesso de denúncias repetidas em horários de pico, demandando filtragem manual exaustiva na fila de moderação. |
 | | Falta de Contexto em Denúncias | Dificuldade em julgar mensagens denunciadas isoladamente que requerem a leitura prévia de dezenas de mensagens anteriores de uma discussão acalorada. |
 
-_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026. Baseada nas dinâmicas operacionais do Discourse e dados comunitários._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026. Baseada exclusivamente em análise documental das dinâmicas operacionais do Discourse e dados públicos da comunidade (sem entrevistas diretas com moderadores)._
 
 ---
 
@@ -163,6 +180,7 @@ A Tabela 3 detalha os atributos caracterizados para este perfil.
 | | Escolaridade e Ocupação | Ensino Superior completo ou Especialização em Engenharia de Redes, Infraestrutura Cloud, DevOps ou Ciência da Computação; mantenedores oficiais e gestores de infraestrutura do Diolinux. |
 | | Contexto de Uso | Estações de trabalho profissionais com conexões redundantes e seguras (VPNs, chaves SSH, autenticação multifator obrigatória). |
 | **Experiência Tecnológica** | Tempo de uso de Linux | Especialista (mais de 8 anos). Vivência corporativa em ambientes de produção com alta carga e tráfego massivo. |
+| | Tempo de uso do Fórum Diolinux Plus | Desde a fundação da plataforma (gestão contínua em nível *Admin / Staff*). |
 | | Conhecimento de Infraestrutura | Especialista em servidores Linux (Debian/Ubuntu Server), conteinerização (Docker), bancos de dados relacionais e em memória (PostgreSQL, Redis), servidores web reversos (Nginx) e entrega de conteúdo (CDN Cloudflare). |
 | | Domínio do Discourse | Arquitetural. Domínio completo das variáveis de ambiente (`app.yml`), rotinas de reconstrução de container (*launcher rebuild app*), rotas de API e webhooks. |
 | **Conhecimento do Domínio** | Governança e Negócios | Compreensão de métricas de retenção de audiência, taxas de conversão de apoiadores, integração com canais do YouTube e sustentabilidade financeira do projeto. |
@@ -180,7 +198,7 @@ A Tabela 3 detalha os atributos caracterizados para este perfil.
 | **Dificuldades e Pontos de Dor** | Densidade Cognitiva Extrema | O painel nativo do Discourse exibe centenas de campos de formulário e parâmetros técnicos em telas longas, elevando a carga cognitiva e o tempo de busca por configurações específicas. |
 | | Quebra de Compatibilidade de Plugins | Dificuldade em identificar visualmente quais plugins de terceiros tornaram-se incompatíveis ou obsoletos após uma grande atualização de versão do core do sistema. |
 
-_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, 2026. Fundamentada na arquitetura técnica do Discourse e práticas DevOps._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, 2026. Fundamentada exclusivamente em análise documental da arquitetura técnica do Discourse e práticas DevOps (sem entrevistas diretas com administradores)._
 
 ---
 
@@ -237,8 +255,11 @@ A Tabela 6 registra as versões deste artefato e o histórico de evolução ao l
 | `2.0` | 09/10/2026 | **Refatoração estrutural completa (Issue #34)**: Reestruturação dos 3 perfis por papéis funcionais (Estudante/Usuário Comum, Moderador, Administrador); preenchimento integral de todos os atributos tabulares; incorporação de dados secundários do IBGE/Cetic.br; consolidação da matriz comparativa detalhada e checklist da técnica. | [Gustavo Antonio](https://github.com/gus-ant), [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `2.1` | 21/10/2026 | Desacoplamento metodológico de questionário em consonância com a recomendação docente e parecer de revisão do PR #71; explicitação da tríade empírica auditável (entrevistas, análise documental, brainstorming e dados secundários IBGE/Cetic.br); inserção das linhas de autoria teórica nas Seções 1, 2 e 3 e amarração textual com chamada da Figura 2 (#34). | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `2.2` | 19/11/2026 | Sanitização documental da Entrega 8: correção do cabeçalho de 5 colunas da Tabela 5 e substituição das fontes genéricas pelos nomes completos dos autores. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `2.3` | 29/11/2026 | Explicitação da limitação empírica dos Perfis 2 e 3 (análise documental sem entrevistas diretas), justificativa da distribuição estimada (~85% / ~10% / ~3% / ~2% visitantes ocasionais), destaque das dimensões prioritárias de Hackos & Redish (1998) e distinção entre tempo de uso de Linux e tempo de uso do Fórum Diolinux Plus. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
+
+_Legenda de siglas:_ CDN — *Content Delivery Network*; FGA — Faculdade UnB Gama; IBGE — Instituto Brasileiro de Geografia e Estatística; IHC — Interação Humano-Computador; LGPD — Lei Geral de Proteção de Dados Pessoais; LLM — *Large Language Model*; PNAD — Pesquisa Nacional por Amostra de Domicílios; PR — *Pull Request*; SO — Sistema Operacional; UnB — Universidade de Brasília.
 
 ---
 
@@ -254,7 +275,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 [5] COURAGE, Catherine; BAXTER, Kathy. *Understanding your users: A practical guide to user requirements methods, tools, and techniques*. San Francisco: Morgan Kaufmann Publishers, 2005.
 
-[6] HACKOS, JoAnn T.; REDISH, Janice C. *User and task analysis for interface design*. New York: John Wiley & Sons, 1998.
+[6] HACKOS, JoAnn T.; REDISH, Janice C. *User and Task Analysis for Interface Design*. New York: John Wiley & Sons, 1998.
 
 [7] IBGE. Instituto Brasileiro de Geografia e Estatística. *Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua) - Acesso à Internet e à Televisão e Posse de Telefone Móvel Celular para Uso Pessoal 2023/2024*. Rio de Janeiro: IBGE, 2024.
 

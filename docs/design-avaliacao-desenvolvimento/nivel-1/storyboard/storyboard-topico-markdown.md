@@ -11,7 +11,7 @@ A Tabela 1 documenta a participação dos integrantes da equipe na elaboração 
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Concepção dos roteiros narrativos, confecção manual dos quadros em papel (Opção B), digitalização e elaboração integral da documentação e matriz de rastreabilidade | 24/10/2026 | Google Gemini (LLM) | Apoio na estruturação sintática de tabelas Markdown e alinhamento da matriz de rastreabilidade HTA. |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Revisão técnica por pares, conferência de rastreabilidade com a persona Lucas Mendonça e verificação de critérios de legibilidade | 24/10/2026 | — | Revisão e validação crítica conjunta. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -51,9 +51,10 @@ Em conformidade com as diretrizes pedagógicas da disciplina, a equipe adotou a 
 
 ## Rastreabilidade com a Persona Primária (Lucas Mendonça)
 
-A narrativa do storyboard materializa diretamente as características e motivações da **Persona 1: Lucas Mendonça**, definida no artefato de Personas (`docs/analise-requisitos/personas.md`):
+A narrativa do storyboard materializa diretamente as características e motivações da **Persona 1: Lucas Mendonça**, definida no artefato de [Personas](../../../analise-requisitos/personas.md#persona-1-lucas-o-entusiasta-devops-persona-primaria), bem como o fluxo descrito em [Cenários de Interação (Cenário 1)](../../../analise-requisitos/cenarios.md):
 
-- **Identidade e Papel:** Lucas Mendonça tem 23 anos, é graduando de Engenharia de Software e estagiário DevOps, atuando como usuário aprendiz e intermediário em distribuições Linux (Fedora);
+- **Identidade e Papel:** Lucas Mendonça tem 23 anos, é graduando de Engenharia de Software e estagiário DevOps, atuando como usuário intermediário em distribuições Linux (1 a 2 anos de uso, alinhado ao Perfil 1);
+- **Rastreabilidade com Cenário:** O fluxo visual deriva diretamente do [Cenários de Interação (Cenário 1)](../../../analise-requisitos/cenarios.md), detalhando a postagem de dúvida técnica com formatação Markdown e seleção de tags;
 - **Ponto de Dor Principal:** Dificuldade com ferramentas que quebram a formatação de comandos de terminal e logs de depuração, gerando tópicos truncados e poluição visual na comunidade;
 - **Meta Operacional:** Publicar uma dúvida técnica sobre falha de permissão no terminal Linux, estruturando título, tags e descrição contextual, destacando logs em blocos Markdown com pré-visualização lado a lado (`.md | PREVIEW`), avaliando as alternativas de tópicos similares apresentadas pela IA semântica integrada antes do envio e concluindo com sucesso a publicação do tópico.
 
@@ -187,8 +188,11 @@ A Tabela 6 documenta o ciclo evolutivo deste artefato.
 | `1.0` | 24/10/2026 | Elaboração inicial do Storyboard da Tarefa 1: Criação e Publicação de Tópico de Dúvida com Tags e Formatação Markdown com Integração de IA Semântica (Opção B - Desenho Manual em Papel A4), contendo prancha fotográfica tratada, roteiro detalhado dos 8 quadros, matriz de rastreabilidade HTA, lista de verificação de 8 itens e fundamentação teórica. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.1` | 25/10/2026 | Incorporação dos registros em vídeo do Teste-Piloto (e4annKBJd3I) e da Avaliação Oficial (_4nQ50nN7b8) com o participante J.V.S (estudante de Ciência da Computação / CIC), com inserção de tabela de metadados e players audiovisuais. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.2` | 29/10/2026 | Sincronização cênica 1:1 das Tabelas 2, 3 e 4 com os 8 quadros desenhados na prancha física manuscrita (`storyboard_Vinicius_Araruna.jpeg`) e com os nós da árvore HTA canônica (#132). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
+| `1.3` | 29/11/2026 | Inclusão de rastreabilidade explícita para [Cenários de Interação (Cenário 1)](../../../analise-requisitos/cenarios.md), padronização nominal das fontes das tabelas e alinhamento com a Persona 1. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+_Legenda de siglas:_ DPI — *Dots Per Inch* (Pontos por Polegada); FGA — Faculdade UnB Gama; HTA — *Hierarchical Task Analysis* (Análise Hierárquica de Tarefas); IA — Inteligência Artificial; IHC — Interação Humano-Computador; LLM — *Large Language Model*; TCLE — Termo de Consentimento Livre e Esclarecido; UnB — Universidade de Brasília.
 
 ---
 

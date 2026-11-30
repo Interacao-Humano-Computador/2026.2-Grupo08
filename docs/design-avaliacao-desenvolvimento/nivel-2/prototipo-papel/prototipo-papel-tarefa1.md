@@ -12,7 +12,7 @@ A Tabela 1 documenta a matriz de responsabilidade autoral e técnica na especifi
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Revisor Designado**: Auditoria de consistência das dimensões físicas, legibilidade dos wireframes de baixa fidelidade e aderência à literatura de Carolyn Snyder. | 30/10/2026 | — | Revisão humana por pares. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Revisor Metodológico**: Checagem de rastreabilidade com a Análise de Tarefas (HTA/GOMS) e conformidade com o Fórum Diolinux Plus. | 30/10/2026 | — | Revisão humana por pares. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -60,7 +60,7 @@ Para viabilizar a simulação ergonômica da Tarefa 1, a equipe estabeleceu os p
 | **Lápis Grafite Escuro e Caneta** | Instrumento de Desenho | Traçado à mão livre dos contornos de botões, caixas de código, ícones e rótulos textuais. | Contraste legível e estética autêntica de baixa fidelidade na filmagem a 45 graus. |
 | **Suporte / Tripé a 45 Graus** | Registro Audiovisual | Posicionamento do smartphone focado nas pranchas e nas mãos sobre a mesa. | Captura integral dos toques sem filmar o rosto do voluntário (LGPD). |
 
-_Fonte: Elaborada pelos autores com base em Snyder (2003), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base em Snyder (2003), 2026._
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TD
     P_MOV3 -->|Toque em 'Aplicar Sugestões e Enviar'| P_BASE3
 ```
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -104,7 +104,7 @@ A `Folha 1` representa a página inicial da comunidade Diolinux Plus no navegado
 | **Botão de Call-to-Action** | Abaixo do header (dir.) | Botão retangular destacado: `[ + Novo Tópico ]`. | **Toque principal com o dedo:** aciona o Computador Humano para substituir pela `Folha 2`. |
 | **Listagem de Tópicos** | Corpo central | 1. `📌 [Iniciantes] Guia de Sobrevivência no terminal Linux (142 respostas) - há 2h`<br>2. `💬 [Hardware] Como instalar drivers nvidia no UBUNTU 24.04 LTS (38 respostas) - há 4h`<br>3. `💬 [Dúvidas Gerais] Atualização do Kernel 6.8 travando inicialização (19 respostas) - há 6h` | Contextualização realista do ecossistema colaborativo Linux. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Figura 2 apresenta o registro fotográfico da `Folha 1` confeccionada fisicamente para a bancada de testes.
 
@@ -132,7 +132,7 @@ A `Folha 2` materializa o formulário de criação de tópicos do Discourse, est
 | **Pré-Visualização Renderizada** | Metade direita | Cabeçalho `Pré-Visualização Renderizada` exibindo o parágrafo e **duas caixas retangulares destacadas (blocos de código)**:<br>Caixa 1: `[ sudo apt update && sudo apt upgrade ]`<br>Caixa 2: `[ E: Could not get lock /var/lib/dpkg/lock-frontend ]` | Permite ao usuário verificar em tempo real que seus comandos ficaram destacados em blocos de código. |
 | **Barra de Ações Inferior** | Rodapé | Botões `[ Criar tópico ]`, `[ Salvar Rascunho ]` e `[ 🗑️ Cancelar ]` | Toque em `[ Criar tópico ]` engatilha a sobreposição da **Peça Móvel 3 (Modal da IA)**. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Figura 3 apresenta a fotografia da `Folha 2` confeccionada à mão com a divisão *split-view* entre o editor Markdown e a pré-visualização renderizada.
 
@@ -155,7 +155,7 @@ As Peças Móveis 1 e 2 são cartões recortados independentes mantidos ao lado 
 | **Peça Móvel 1 (Menu de Categorias)** | Abaixo de `Categoria: [Selecione uma Categoria ▼]` na `Folha 2` | • `○ Iniciantes`<br>• `○ Dúvidas Gerais`<br>• `○ Customização`<br>• `○ Hardware e Drivers`<br>• `⋮` | Participante toca em `○ Iniciantes`. O Computador Humano recolhe o menu suspenso. |
 | **Peça Móvel 2 (Menu de Tags)** | Abaixo de `Tags: [Adicionar tags (max: 5)... ▼]` na `Folha 2` | Cabeçalho `Tags`:<br>• `terminal` • `apt` • `dpkg`<br>• `ubuntu` • `sudo` • `new`<br>• `lock-frontend` | Participante seleciona as tags pertinentes ao problema de bloqueio de pacotes e o Computador Humano recolhe o recorte. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Figura 4 ilustra o momento exato da simulação em que as Peças Móveis 1 e 2 encontram-se sobrepostas aos campos de Categoria e Tags da `Folha 2`.
 
@@ -180,7 +180,7 @@ A Peça Móvel 3 materializa a intervenção assistiva de Inteligência Artifici
 | **Recomendação e Ação de 1 Toque em Tags** | *"Tags recomendadas pela IA com base no seu código:"*<br>`[+apt] [+dpkg] [+terminal] [+permissões]`<br>Botão de ação direta: `[ Preencher tags automaticamente ]` | Materialização direta da **sugestão empírica do Participante P1 no Nível 1**, reduzindo o esforço motor de classificação para um único toque. |
 | **Botões de Decisão Final** | Botão 1 (esq.): `[ Aplicar Sugestões e Enviar ]`<br>Botão 2 (dir.): `[ Publicar como está! (Prosseguir) ]` | Preservar a liberdade e controle do usuário (Heurística 3 de Nielsen, 1994), permitindo aceitar o enriquecimento da IA ou publicar o texto original. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Figura 5 apresenta o registro fotográfico da Peça Móvel 3 (`IA Diolinux - Verificação Pré-envio`) posicionada sobre a `Folha 2` após o acionamento do botão `Criar tópico`.
 
@@ -206,7 +206,7 @@ Após o participante tocar em `[ Aplicar Sugestões e Enviar ]` no modal da IA, 
 | **Autoria e Corpo Renderizado** | Avatar + `Lucas Mendonça (@LucasMendonça) • há 1 minuto`<br>Texto introdutório e **duas caixas monoespaçadas de código**:<br>1. `[ sudo apt upgrade && sudo apt update ]`<br>2. `[ E: Could not get lock /var/lib/dpkg/lock-frontend ]` | Verificação da visibilidade do estado do sistema (Heurística 1 de Nielsen) e legibilidade do código. |
 | **Barra de Ações da Comunidade** | Botões inferiores: `[ ♡ Curtir ]` `[ 🔗 Compartilhar ]` `[ 🔖 Favoritar ]` `[ ↩ Responder ]` | Encerramento completo do fluxo da Tarefa 1. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Figura 6 exibe a fotografia da `Folha 3` representando o estado final do tópico publicado na comunidade.
 
@@ -267,7 +267,7 @@ A Tabela 9 documenta o histórico de versões deste artefato.
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 30/10/2026 | Elaboração inicial da especificação dos artefatos físicos do Protótipo de Papel da Tarefa 1 (Markdown e IA Semântica), detalhando as 3 pranchas base A4 (`Folhas 1, 2 e 3`), 3 peças móveis recortadas, registro fotográfico real da bancada (Figuras 2 a 6), modal inteligente de pré-envio com botão de preenchimento automático de tags, dinâmica de Facilitador/Computador Humano e checklist normativo de 8 itens. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 

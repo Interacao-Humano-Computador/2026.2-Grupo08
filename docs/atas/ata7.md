@@ -12,7 +12,7 @@ A Tabela 1 apresenta a matriz de responsabilidades e atribuições na elaboraç�
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Condução da sessão síncrona de apresentação da Entrega 5, apresentação dos artefatos da Tarefa 3 (Storyboard 3 e HTA/CTT) e revisão por pares desta ata | 25/10/2026 | 22:30 - 22:44 | — | Participação síncrona na gravação e revisão do registro | [Gravação no YouTube](https://youtu.be/KO4E0UjvhOw) |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Autor dos artefatos de Nível 1 e Nível 2 referenciados nesta sessão (ausência síncrona justificada na gravação) | 25/10/2026 | — | — | Contribuição prévia na confecção dos artefatos | — |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -79,7 +79,7 @@ Após o encerramento da gravação audiovisual, as responsabilidades e encaminha
 | **D04** | Geração do relatório em PDF da Entrega 5 no formato padronizado `PlajRelatoStoryBoarProtPapeldDiolinuxPlus.pdf` contendo as URLs da gravação e do GitHub Pages. | Gustavo Antonio | Edvaldo Soares | 25/10/2026 |
 | **D05** | Validação do build estrito (`mkdocs build --strict`), consolidação dos commits e deploy da versão final direto na branch `main`. | Gustavo Antonio | Edvaldo Soares | 25/10/2026 |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -105,7 +105,7 @@ A Tabela 3 documenta o histórico de modificações e revisões deste artefato.
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 25/10/2026 | Elaboração inicial da Ata 7 registrando a gravação da apresentação da Entrega 5, pauta executada, participantes presentes (Gustavo Antonio e Edvaldo Soares), tabela de deliberações e incorporação do vídeo oficial no YouTube. | [Gustavo Antonio](https://github.com/gus-ant) | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

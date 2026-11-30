@@ -148,7 +148,7 @@ A Figura 1 ilustra o fluxo de interação durante a sessão de teste de alta fid
 ```mermaid
 flowchart TD
     subgraph S["Sessão Experimental de Nível 3"]
-        P["Participante (P1 / P2)<br><i>Discente de TI / Perfil Aprendiz ou Organizador</i>"]
+        P["Participante (P1 / P2 / P3)<br><i>Discente de TI / Perfil Aprendiz ou Organizador</i>"]
         F["Protótipo Interativo Digital<br><i>Motor Automatizado (Figma / Web HTML5)</i>"]
         A["Facilitador / Observador<br><i>Vinicius Silva Araruna / Gustavo Antonio</i>"]
     end
@@ -168,6 +168,14 @@ flowchart TD
 
 Como ilustrado na Figura 1, o participante opera diretamente os periféricos (mouse e teclado) para navegar pela interface digital. Na Tarefa 1, o motor do Figma responde autonomamente; na Tarefa 2, o navegador web executa a aplicação HTML5/CSS3/JS Vanilla (`docs/design-avaliacao-desenvolvimento/nivel-3/prototipo-tarefa2/index.html`) com mapa interativo da UnB Gama e geração imediata de QR Code SVG. O avaliador atua de forma neutra, registrando métricas em planilha dedicada sem intervir nas decisões do usuário.
 
+### 5.3 Validade Externa, Confiabilidade e Limitações Metodológicas
+
+Em conformidade com **Barbosa et al. (2021, Cap. 11)**, o planejamento explicita as condições de validade e confiabilidade do estudo empírico:
+
+- **Validade Externa e Alcance da Amostra:** A amostra formativa de `n = 3` participantes representativos na Tarefa 1 (`P1`, `P2` e `P3`) não visa inferência estatística populacional, mas sim a descoberta rápida e custo-efetiva dos principais problemas de usabilidade no perfil da persona primária (*Lucas Mendonça*), restringindo a generalização a discentes de Tecnologia da Informação usuários iniciantes de Linux;
+- **Validade Interna e Confiabilidade:** Para assegurar consistência entre sessões, todos os participantes executam exatamente o mesmo cenário autêntico, sob o mesmo roteiro oral de TCLE e com registro audiovisual integral em `1080p`/`60fps`, permitindo auditoria posterior dos tempos e verbalizações. A triangulação entre métricas objetivas (tempo vs. KLM), *Think-Aloud* e escore SUS reduz vieses de interpretação isolada;
+- **Conhecimento Prévio do Avaliador:** O facilitador da Tarefa 1 é também o autor do protótipo avaliado e possui conhecimento prévio integral do fluxo e das heurísticas esperadas. Para mitigar viés de confirmação e indução, adota-se postura neutra durante a execução, registrando qualquer mediação pontual como evidência diagnóstica de descobribilidade da interface.
+
 ---
 
 ## 6. I — Identificar e Administrar as Questões Práticas
@@ -176,11 +184,12 @@ Como ilustrado na Figura 1, o participante opera diretamente os periféricos (mo
 
 O recrutamento prioriza discentes universitários que correspondam estritamente ao papel funcional **Estudante / Usuário Aprendiz em Linux** e à persona primária da Tarefa 1 (*Lucas Mendonça*), conforme caracterizado no [Perfil de Usuário](../../analise-requisitos/perfil-usuario.md).
 
-Critérios de inclusão dos participantes:
+Critérios de inclusão e controle de viés dos participantes:
 - Estar regularmente matriculado em curso de graduação da área de Tecnologia da Informação (Engenharia de Software, Ciência da Computação, Engenharia de Redes ou correlatos);
 - Utilizar distribuições Linux (como Ubuntu, Linux Mint, Debian ou Fedora) há menos de 2 anos (perfil iniciante a intermediário);
 - Já ter vivenciado dúvidas sobre comandos de terminal e gerenciadores de pacotes (`apt`, `dpkg`);
-- Não ter participado previamente da confecção das peças do protótipo do projeto.
+- Não ter participado previamente da confecção das peças do protótipo do projeto;
+- **Ausência de vínculo próximo com o avaliador:** Não possuir vínculo familiar, afetivo próximo ou de coautoria direta com o facilitador, mitigando o viés de desejabilidade social (*social desirability bias*) nas respostas do SUS e da entrevista pós-teste.
 
 #### 6.1.1 Justificativa Matemática do Tamanho da Amostra (`n` Participantes)
 
@@ -193,12 +202,12 @@ onde:
 - `L` é a proporção média de problemas identificados por um único avaliador típico (`L ≈ 31%` ou `0,31`);
 - `n` é o número de participantes recrutados para o ciclo de teste.
 
-Ao aplicar a equação assintótica:
-- Para `n = 1` participante na Tarefa 1 isolada, captura-se aproximadamente **31%** dos problemas ergonômicos mais severos daquele fluxo;
-- Para o ciclo consolidado de `n = 3` participantes (distribuídos nas 3 tarefas da equipe), a cobertura agregada alcança **67,2%** dos problemas gerais do sistema;
+Ao aplicar a equação assintótica para a Tarefa 1:
+- Para `n = 1` participante isolado, captura-se aproximadamente **31,0%** dos problemas ergonômicos mais severos;
+- Para **`n = 3` participantes representativos na Tarefa 1** (`P1`, `P2` e `P3`), a cobertura matemática atinge `1 − (1 − 0,31)³ = 1 − 0,3285 = 67,15%` (**67,2%**), convergindo com a recomendação de ciclos enxutos de **Steve Krug (2014)** de testar com 3 usuários por rodada para detectar rapidamente os gargalos mais críticos;
 - Expandindo para `n = 5` participantes em ciclos iterativos subsequentes (Nível 3 completo), atinge-se **84,9%** da totalidade das inconsistências ergonômicas da interface.
 
-Dessa forma, o recrutamento de **`n = 1` participante representativo para a Tarefa 1** (mais 1 participante para a Tarefa 2 e 1 para a Tarefa 3, totalizando `n = 3` participantes ativos no Nível 3 da equipe), acrescido de **`1` participante exclusivo para a execução do Teste-Piloto**, atende com rigor científico à otimização custo-benefício de Engenharia de Usabilidade (*Nielsen, 2000; Krug, 2014*).
+Dessa forma, o recrutamento de **`n = 3` participantes representativos para a Tarefa 1** (`P1`, `P2` e `P3`), somado aos participantes das Tarefas 2 e 3 e acrescido de **1 ensaio instrumental exclusivo de Teste-Piloto** (sem cômputo na amostra oficial), atende com rigor científico à otimização custo-benefício da Engenharia de Usabilidade (*Nielsen & Landauer, 1993; Krug, 2014*).
 
 ### 6.2 Arquitetura de Telas, Componentes e Variantes no Figma (Tarefa 1)
 
@@ -234,6 +243,14 @@ O fluxo interativo da Tarefa 3 (`CF03` — Grade de Disponibilidade e Agendament
 - **Tela 2 (`T3_F02`) — *Grade Semanal de Horários Disponíveis*:** Calendário semanal dividido em colunas diárias (Segunda a Sábado) com navegação entre semanas (*"◀ Semana Anterior / Próxima Semana ▶"*), rótulo permanente *"Horário de Brasília (GMT-3)"* (correção de `PROB-PP3-01`), barra de legenda fixa diferenciando 🟢 *Disponível*, ⬜ *Reservado* e 🔵 *Selecionado* (correção de `PROB-PP3-02`), slots disponíveis em `#1A3D2B` com borda `#2ECC71` e slots ocupados desabilitados em `#23252C` com texto `#4A4D57`;
 - **Tela 3 (`T3_F03`) — *Formulário de Motivo e Confirmação do Agendamento*:** Contempla o campo de descrição do contexto da dúvida com contador visível de até 200 caracteres e anexo opcional de link de tópico ou arquivo de log (correção de `PROB-PP3-03`), seguido pela tela de confirmação imediata com ícone de sucesso (`#2ECC71`), resumo completo da mentoria, aviso explícito de envio por notificações e e-mail (correção de `PROB-PP3-04`) e botões rápidos *"Adicionar ao Google Agenda"*, *"Copiar Link da Sala"*, *"Reagendar Horário"* e *"Cancelar Reunião"* (correção de `PROB-PP3-05`);
 - **Tela 4 (`T3_F04`) — *Lembrete da Reunião no Dia*:** Simula a notificação visual no sino do cabeçalho do fórum com indicador de não lida e apresenta o card de lembrete *"Você tem uma reunião agendada HOJE!"* com fuso de Brasília (*GMT-3*), botão primário *"🎥 Entrar na Sala Agora"* e atalhos de cópia de link ou reagendamento prévio.
+
+### 6.2.4 Escopo Excluído do Protótipo Vertical (Nível 3)
+
+Por adotar uma estratégia de **prototipação vertical** focada exclusivamente na validação dos três fluxos críticos selecionados (`CF01`, `CF02` e `CF03`), permaneceram deliberadamente fora do escopo interativo deste ciclo:
+- **Autenticação e Gestão de Conta:** fluxos reais de login/logout, cadastro, OAuth e recuperação de senha (o participante inicia a sessão já autenticado na persona);
+- **Persistência em Servidor e Banco de Dados:** gravação real de tópicos, eventos ou agendamentos em servidor Discourse (substituída por estados simulados e armazenamento local temporário);
+- **Alternância Dinâmica de Tema (Light Mode na Tarefa 1):** o protótipo da Tarefa 1 opera exclusivamente em Dark Mode, ficando a comutação para tema claro registrada como requisito de evolução;
+- **Fluxos Secundários do Fórum:** moderação administrativa, denúncia de postagens, edição avançada de perfil e busca global fora dos gatilhos previstos no roteiro.
 
 A Tabela 3 consolida as métricas objetivas de desempenho que serão coletadas durante os testes da Tarefa 1, estabelecendo a conexão direta com as [Metas de Usabilidade](../../analise-requisitos/metas-de-usabilidade.md) e com o baseline preditivo do modelo **KLM (Keystroke-Level Model)** da Etapa 2 (`135,3 segundos`).
 
@@ -291,7 +308,7 @@ A Tabela 5 apresenta o planejamento temporal detalhado para a concepção, ensai
 | **Entrega Oficial da Etapa 6 no Aprender 3 (23:59)** | `03/11/2026` | Até 23:59 | Vinicius Silva Araruna (PO) | Gustavo Antonio, Edvaldo Soares | Plataforma Aprender 3 |
 | **Desenvolvimento dos Componentes e Telas no Figma** | `04/11/2026 a 09/11/2026` | 19:00 - 22:00 | Vinicius Silva Araruna | Revisão Circular 360º | Figma for Education |
 | **Execução e Gravação do Teste-Piloto de Alta Fidelidade** | `09/11/2026 a 10/11/2026` | 14:00 - 14:45 | Vinicius Silva Araruna | Edvaldo Soares | OBS Studio + Figma |
-| **Condução dos Testes de Usabilidade com Usuário Real (P1)** | `10/11/2026 a 13/11/2026` | 14:00 - 15:00 | Vinicius Silva Araruna (Facilitador) | Participante P1 (Discente TI) | Presencial / FGA |
+| **Condução dos Testes de Usabilidade com Usuários Reais (P1, P2 e P3)** | `10/11/2026 a 13/11/2026` | 14:00 - 15:00 | Vinicius Silva Araruna (Facilitador) | Participantes P1, P2 e P3 (Discentes TI) | Presencial / FGA |
 | **Relato dos Resultados de Alta Fidelidade (DECIDE + SUS)** | `12/11/2026 a 14/11/2026` | 19:00 - 22:00 | Vinicius Silva Araruna | Gustavo Antonio, Edvaldo Soares | Repositório MkDocs |
 | **Gravação Oficial da Apresentação da Etapa 7** | `14/11/2026 a 15/11/2026` | 09:00 - 11:30 | Equipe do Grupo 08 | Vinicius Silva Araruna | YouTube (Não Listado) |
 | **Ajustes pós-feedback da Etapa 7** | `18/11/2026 a 20/11/2026` | 19:00 - 21:00 | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna | Vinicius Silva Araruna | Repositório MkDocs |
@@ -308,7 +325,7 @@ A Tabela 6 documenta a esteira de acompanhamento e o status de execução das at
 | Planejamento do Relato de Resultados e Instrumento SUS | 31/10/2026 | 21:50 - 22:30 | Vinicius Silva Araruna | 🟢 Concluído |
 | Modelagem dos Componentes e Frames Interativos no Figma | 04/11/2026 a 09/11/2026 | — | Vinicius Silva Araruna | ⚪ Planejado |
 | Ensaio de Teste-Piloto de Alta Fidelidade no Figma | 09/11/2026 | — | Vinicius Silva Araruna | ⚪ Planejado |
-| Sessão Experimental com Participante P1 e Coleta SUS | 10/11/2026 a 13/11/2026 | — | Vinicius Silva Araruna | ⚪ Planejado |
+| Sessões Experimentais com Participantes P1, P2 e P3 e Coleta SUS | 10/11/2026 a 13/11/2026 | — | Vinicius Silva Araruna | ⚪ Planejado |
 | Relato Analítico de Usabilidade e Diretrizes de Reprojeto | 12/11/2026 a 14/11/2026 | — | Vinicius Silva Araruna | ⚪ Planejado |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
@@ -362,6 +379,19 @@ Conforme estabelecido por Brooke (1996), a fórmula matemática para apuração 
 
 O escore final varia entre `0 e 100 pontos`. A meta de qualidade do Grupo 08 para o Nível 3 é obter um **Escore SUS ≥ 80,0 pontos**, correspondente à classificação adjetiva de excelência (Grau A segundo *Bangor, Kortum & Miller, 2009*).
 
+### 8.3.1 Mini-Roteiro de Questionário Pré-Teste e Entrevista Semiestruturada Pós-Teste
+
+Complementarmente ao questionário SUS, cada sessão contempla dois roteiros breves de coleta qualitativa e de perfil:
+
+- **Questionário Pré-Teste (Caracterização Rápida de Perfil):** aplicado verbalmente ou em formulário antes da tarefa para confirmar critérios de inclusão e preencher a tabela demográfica anonimizada: (1) idade e curso/semestre na área de TI; (2) tempo de uso de distribuições Linux; (3) frequência de consulta ou publicação em fóruns técnicos; (4) familiaridade prévia com sintaxe Markdown;
+- **Entrevista Semiestruturada Pós-Teste (6 Perguntas Abertas — `P01` a `P06`):** aplicada após o término da interação e antes/junto ao SUS para aprofundar os achados do *Think-Aloud*:
+  1. **`P01`:** O que você achou da localização e do destaque visual do botão `+ Novo Tópico`?
+  2. **`P02`:** Como foi a experiência com o editor em visualização dividida (*split-view* e *live preview*)?
+  3. **`P03`:** O botão `</> Bash` para inserção de código/terminal foi claro e útil durante a tarefa?
+  4. **`P04`:** Qual foi a sua percepção sobre a utilidade e a clareza do modal da IA Semântica (tópicos semelhantes e tags sugeridas)?
+  5. **`P05`:** Você sentiu que manteve o controle e a autonomia sobre o momento de publicar o tópico?
+  6. **`P06`:** Há alguma melhoria, dúvida ou recurso que você gostaria de ver na interface?
+
 ---
 
 ### 8.4 Cenário de Uso da Tarefa 2 (Persona Carlos Eduardo — Gustavo Antonio)
@@ -411,7 +441,7 @@ A condução dos testes de usabilidade com seres humanos rege-se pelos preceitos
 1. **Autonomia:** O voluntário participa por livre iniciativa, tendo plena liberdade para interromper o teste ou revogar seu consentimento a qualquer instante, sem qualquer prejuízo acadêmico;
 2. **Beneficência:** A pesquisa visa aprimorar ferramentas públicas e abertas de apoio à comunidade acadêmica de software livre;
 3. **Não-Maleficência:** O teste não expõe o voluntário a riscos físicos, psicológicos ou situações vexatórias. O avaliador reforça expressamente que o foco da avaliação é a interface computacional, e jamais as habilidades individuais do estudante;
-4. **Justiça e Privacidade (LGPD — Lei nº 13.709/2018):** Os dados coletados são tratados de forma estritamente confidencial e desidentificados nos relatórios e tabelas (identificação neutra: *Participante 1 — P1*).
+4. **Justiça e Privacidade (LGPD — Lei nº 13.709/2018):** Os dados coletados são tratados de forma estritamente confidencial e desidentificados nos relatórios e tabelas (identificação neutra: *P1*, *P2* e *P3*).
 
 ### Script Oral Padronizado de Leitura Prévia do TCLE (Primeiros 60 Segundos Gravados)
 
@@ -490,8 +520,9 @@ A Tabela 9 apresenta o histórico de revisões e atualizações deste documento.
 
 | Versão | Data | Descrição da Alteração | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :--- | :--- |
-| `1.2` | 11/11/2026 | Atualização metodológica da esteira da Tarefa 2 para Protótipo Interativo Web (HTML5/CSS3/Vanilla JS), adequando arquitetura de telas (6.2.2), perguntas investigativas (Tabela 2b) e roteiro de interação prático (8.5) com link direto para a aplicação (#125). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `1.4` | 29/11/2026 | Atualização amostral da Tarefa 1 para `n = 3` participantes representativos (`P1`, `P2` e `P3`, Nielsen & Landauer, 1993; Krug, 2014), inclusão das subseções de Validade Externa e Confiabilidade (Barbosa et al., 2021, Cap. 11), Escopo Excluído do protótipo vertical, critérios de ausência de vínculo próximo e conhecimento prévio do avaliador, além do mini-roteiro de questionário pré-teste e entrevista pós-teste. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.3` | 25/11/2026 | Parametrização completa da Tarefa 3 (`CF03` — Grade de Disponibilidade e Agendamento): expansão dos objetivos (Seção 3.3), inclusão da Tabela 2c de perguntas investigativas (`PAF-T3-01` a `08`), adição da arquitetura de telas no Claude Design (Seção 6.2.3), cenário de uso (Seção 8.6) e roteiro sequencial (Seção 8.7) (`DEC-07` / `AF-08` — Issue #173). | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `1.2` | 11/11/2026 | Atualização metodológica da esteira da Tarefa 2 para Protótipo Interativo Web (HTML5/CSS3/Vanilla JS), adequando arquitetura de telas (6.2.2), perguntas investigativas (Tabela 2b) e roteiro de interação prático (8.5) com link direto para a aplicação (#125). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.1` | 03/11/2026 | Detalhamento da esteira de alta fidelidade da Tarefa 2 (Gustavo Antonio): formulação das perguntas investigativas específicas (Tabela 2b), modelagem do cenário de uso (8.4) e do roteiro sequencial de interação no Figma (8.5) incorporando os achados empíricos do protótipo de papel (quórum prioritário, relógio 24h, mapa expandido e botões centralizados). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.0` | 31/10/2026 | Elaboração inicial do Planejamento da Avaliação de Alta Fidelidade (Nível 3 — Figma): Framework DECIDE completo, fundamentação de Mayhew e Rubin & Chisnell, 8 perguntas investigativas da Tarefa 1, métricas frente ao KLM (`135,3s`), justificativa amostral de Nielsen & Landauer, instrumento SUS de 10 itens, TCLE oral de 60s, protocolo do teste-piloto e checklist de 15 itens normativos. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
@@ -504,6 +535,8 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 [1] BANGOR, Aaron; KORTUM, Philip; MILLER, James. Determining what individual SUS scores mean: Adding an adjective rating scale. *Journal of Usability Studies*, v. 4, n. 3, p. 114–123, 2009.
 
 [2] BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. 1. ed. Rio de Janeiro: Elsevier, 2010.
+
+[3] BARBOSA, Simone Diniz Junqueira et al. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Rio de Janeiro: Autopublicação, 2021.
 
 [3] BEAUCHAMP, Tom L.; CHILDRESS, James F. *Principles of Biomedical Ethics*. 7. ed. New York: Oxford University Press, 2013.
 

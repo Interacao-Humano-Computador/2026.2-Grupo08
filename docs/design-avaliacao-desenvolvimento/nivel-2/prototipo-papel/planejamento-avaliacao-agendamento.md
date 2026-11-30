@@ -12,7 +12,7 @@ A Tabela 1 apresenta a matriz de responsabilidade na elaboração do planejament
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | **Revisor Metodológico**: Auditoria de consistência teórica e aderência às diretrizes do Ciclo de Vida de Mayhew e Framework DECIDE. | 26/10/2026 | — | Revisão humana por pares. |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Revisor Designado**: Verificação do checklist de conformidade e alinhamento com os padrões de Nível 2 da disciplina. | 26/10/2026 | — | Revisão humana por pares. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -141,7 +141,7 @@ A Tabela 3 apresenta o demonstrativo orçamentário formal do planejamento de N�
 | **Mão de Obra e Voluntários** | Recurso Humano | R$ 0,00 | R$ 0,00 | Trabalho acadêmico voluntário sem remuneração financeira (Resolução CNS nº 510/2016). |
 | **TOTAL GERAL DO PROTÓTIPO DE PAPEL** | — | — | **R$ 0,00** | **Execução acadêmica autossustentada com custo zero.** |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -163,7 +163,7 @@ A Tabela 4 detalha o cronograma planejado para a execução empírica do Protót
 | **Tabulação e Classificação de Severidade** | 01/11/2026 | 14:00 - 18:00 | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Analista de Usabilidade | Ambiente Remoto |
 | **Apresentação e Consolidação Conjunta** | 02/11/2026 | 09:00 - 11:30 | Toda a Equipe | Integrantes do Grupo 08 | Reunião Geral da Equipe |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -183,7 +183,7 @@ A Tabela 5 documenta a esteira integrada de execução da Tarefa 3, com acompanh
 | **Sessão Oficial com Participante 3 (O.M.T.P)** | 31/10/2026 | 14:00 - 14:40 | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Sessão gravada com P3, verbalização think-aloud e teste das opções de gestão. | 🟢 Concluído |
 | **Tabulação e Severidade de Nielsen (0 a 4)** | 01/11/2026 | 14:00 - 18:00 | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Relato formal de resultados e catálogo de problemas formativos. | 🟢 Concluído |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -285,7 +285,7 @@ A Tabela 7 documenta a evolução histórica deste documento.
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 25/10/2026 | Elaboração inicial do Planejamento da Avaliação do Protótipo de Papel (Framework DECIDE — Nível 2 — Entrega 5), transpondo os 15 critérios canônicos de Barbosa & Silva (2021) e Snyder (2003), focado estritamente na Tarefa 3: Agendamento de Horários com Autores de Tópicos (CF03 de Edvaldo Soares Brasileiro Filho), com distinção entre Facilitador e Computador Humano, Cronogramas Planejado e Executado, orçamento de custo zero, protocolo do teste-piloto de Nível 2 e checklist de conformidade. | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
