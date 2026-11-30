@@ -229,7 +229,7 @@ A Tabela 10 documenta a execução das atividades de consolidação da Entrega F
 | :--- | :---: | :---: | :--- | :---: | :--- |
 | Consolidação dos 14 Tópicos do Projeto Final e Tabela 1 Quantitativa (`entrega-final.md`) | 26/11 - 28/11 | Realizado (28/11) | Gustavo Antonio Rodrigues e Silva | 29/11 | Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho |
 | Saneamento de Fontes Nominais nos Artefatos de Autoria de Gustavo Antonio e Integração no `mkdocs.yml` / `index.md` | 28/11 | Realizado (28/11) | Gustavo Antonio Rodrigues e Silva | 29/11 | Vinicius Silva Araruna, Edvaldo Soares Brasileiro Filho |
-| Preenchimento dos Relatos Individuais (Tópico 13) e Gravação da Apresentação Executiva Final (20–30 min) | 29/11 - 30/11 | Em andamento (até 30/11) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | 30/11 | Revisão Circular 360º |
+| Preenchimento do Relato Individual de Vinicius (Tópico 13), Atualização de Conteúdo Teórico (`v1.7`) e Gravação da Apresentação Executiva Final (`ssg8IN7LhFw`) | 29/11 - 30/11 | Realizado (30/11 — Edvaldo pendente no Tópico 13) | Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva | 30/11 | Revisão Circular 360º |
 
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
 
@@ -253,6 +253,7 @@ A Tabela 11 documenta o histórico de versões deste artefato.
 | `1.7` | 19/11/2026 | Consolidação final do cronograma executado da Entrega 6, adição das Tabelas 8 (Entrega 7) e 9 (Entrega 8 — Verificação Global) e padronização de fontes nominais explícitas. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.8` | 22/11/2026 | Registro da conclusão do Catálogo de 16 Listas de Verificação (`v1.0` a `v2.2` — 414 itens) e das 3 Inspeções Completas da Etapa 8 (Grupo 08, Grupo 07 e Grupo 01) com seus respectivos relatórios oficiais em PDF. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.9` | 28/11/2026 | Inclusão da Tabela 10 (Fechamento e Entrega Final do Projeto — 30/11/2026) e merge com os registros finais da Etapa 8 em `develop`. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.10` | 30/11/2026 | Registro da conclusão da consolidação da Entrega Final (`entrega-final.md` `v1.3`), atualização de Conteúdo Teórico (`v1.7`) e vinculação do vídeo oficial da Apresentação Final ([YouTube `ssg8IN7LhFw`](https://youtu.be/ssg8IN7LhFw)). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
