@@ -40,7 +40,7 @@ A Tabela 1 sintetiza a matriz de decisão comparativa entre os candidatos avalia
 | Domínio Público (MEC) * | Gustavo Antonio | 5 | 5 | 2 | 4 | 16 |
 | **Fórum Diolinux Plus** ** | **Vinicius Araruna / Gustavo Antonio** | **5** | **5** | **5** | **5** | **20** |
 
-_Fonte: Elaborada pelos autores, 2026._  
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna e Edvaldo Soares Brasileiro Filho, 2026._  
 _\* Reavaliado após feedback da banca examinadora: a baixa densidade de fluxos interativos (predominância de buscas estáticas e downloads) reduziu a pontuação do critério de Escopo e Complexidade (C3)._  
 _\*\* Sistema formalmente selecionado pela equipe em Reunião Extraordinária ([Ata 3](../atas/ata3.md))._
 

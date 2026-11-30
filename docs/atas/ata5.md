@@ -84,7 +84,7 @@ Após as análises conjuntas, as tarefas e responsabilidades da Entrega 3 foram 
 | **D04** | Revisão cruzada, formatação final e adição da Reunião 5 no registro de reuniões. | Todos os Integrantes | Revisão Par a Par | 06/10/2026 |
 | **D05** | Gravação da apresentação oficial (gerando link não listado no YouTube). | Todos os Integrantes | - | 06/10/2026 |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -107,7 +107,7 @@ A Tabela 2 documenta o histórico de versões deste artefato.
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 05/10/2026 | Elaboração inicial da Ata 5 com planejamento para a Entrega 3, tabelas de tarefas e registro do contexto da pesquisa sobre o Diolinux Plus. | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Araruna](https://github.com/ViniciusA05), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ---
 

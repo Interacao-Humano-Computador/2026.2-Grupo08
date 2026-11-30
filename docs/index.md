@@ -95,8 +95,9 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 4. [**Etapa 4 — Planejamento da Avaliação e Storyboard**](entregas/entrega4.md): Métodos formativos com o Framework DECIDE e teste-piloto.
 5. [**Etapa 5 — Relato dos Resultados do Storyboard e Planejamento do Protótipo de Papel**](entregas/entrega5.md): Avaliação inicial de baixa fidelidade com usuários.
 6. [**Etapa 6 — Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade**](entregas/entrega6.md): Evolução do design formativo de Nível 2 para modelo computacional interativo de Nível 3 no Figma.
-7. **Etapa 7 — Relato dos Resultados do Protótipo de Alta Fidelidade**: Testes de usabilidade com participantes e protótipo interativo.
-8. [**Etapa 8 — Verificação dos Artefatos de IHC**](verificacao/index.md): Garantia da qualidade de Fagan e autoavaliação contínua.
+7. [**Etapa 7 — Relato dos Resultados do Protótipo de Alta Fidelidade**](entregas/entrega7.md): Testes de usabilidade com participantes e protótipo interativo.
+8. [**Etapa 8 — Verificação dos Artefatos de IHC**](entregas/entrega8.md): Garantia da qualidade de Fagan e autoavaliação contínua.
+9. [**Entrega Final — Apresentação do Projeto Final**](entregas/entrega-final.md): Consolidação executiva dos 14 tópicos do Plano de Ensino e Tabela 1 quantitativa por integrante.
 
 ---
 
@@ -110,6 +111,7 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 | `1.3` | 21/09/2026 | Redesign visual inspirado no Fórum Diolinux Plus e implementação do modo de alto contraste | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.4` | 25/09/2026 | Atualização da seção de integrantes para a nova composição com 3 membros | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.5` | 03/11/2026 | Atualização integral da página inicial, ativação e sincronização dos atalhos das etapas 1 a 8 e governança de navegação | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.6` | 28/11/2026 | Ativação do link da Etapa 7 e inclusão do atalho oficial para a Entrega Final (Projeto Final — 14 Tópicos) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 ---
 
