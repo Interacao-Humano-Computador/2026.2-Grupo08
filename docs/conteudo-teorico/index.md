@@ -8,7 +8,7 @@ A Tabela 0 apresenta a distribuição das contribuições dos integrantes ativos
 
 | Integrante | Contribuição | Data | Ferramenta de IA | Propósito do Uso de IA |
 | :--- | :--- | :---: | :--- | :--- |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Elaboração dos itens teóricos do Framework DECIDE, Avaliação Heurística, Prototipação em Papel (Nível 2) e consolidação das 5 Listas de Verificação Canônicas (`LV-01` a `LV-05`) | 29/10/2026 | Google Gemini (LLM) | Apoio na padronização sintática de tabelas Markdown e referências ABNT. |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Elaboração dos itens teóricos do Framework DECIDE, Avaliação Heurística, Prototipação em Papel (Nível 2), Testes Empíricos de Alta Fidelidade (Nível 3: SUS, KLM e Krug/Nielsen), Verificação Formal de Fagan e consolidação evolutiva para o Catálogo de 16 Listas por Artefato (414 itens e 325 recortes) | 30/11/2026 | Google Gemini (LLM) | Apoio na padronização sintática de tabelas Markdown e referências ABNT. |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Elaboração completa do Item Teórico: Storyboarding em IHC e Lista de Verificação de 10 itens de Klemmer (Issue #63) | 13/10/2026 | Google Gemini (LLM) | Apoio na formatação Markdown. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Elaboração do Item Teórico: Métodos de Avaliação em IHC (Investigação vs. Inspeção em Análise de Tarefas) | 22/10/2026 | — | Elaboração e revisão humana por pares. |
 
@@ -139,11 +139,16 @@ Conforme as diretrizes pedagógicas da disciplina, os demais integrantes do Grup
 - **Autor do Item:** [Vinicius Silva Araruna](https://github.com/ViniciusA05)
 - **Revisor Designado:** [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant)
 - **Documentos Detalhados Vinculados:**
-  - [Conteúdo da Disciplina e 5 Listas de Verificação Canônicas (`LV-01` a `LV-05`)](../analise-requisitos/conteudo-disciplina.md)
+  - [Conteúdo da Disciplina e Listas de Verificação (`LV-01` a `LV-15` + `PG/DG`)](../analise-requisitos/conteudo-disciplina.md)
+  - [Catálogo Completo de 16 Listas de Verificação por Artefato (`414` itens e `325` recortes)](../verificacao/listas/index.md)
   - [Fundamentação de Prototipação em Papel (Snyder, 2003; Rettig, 1994; Barbosa & Silva, 2021)](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao.md#2-fundamentacao-teorica-canonica)
+  - [Planejamento e Avaliação de Alta Fidelidade (Nível 3 — DECIDE, SUS e KLM)](../design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao.md)
+  - [Relato Empírico de Alta Fidelidade da Tarefa 1 (`CF01` — Krug, Nielsen & Landauer, SUS e KLM)](../design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md)
   - [Fundamentação do Método de Inspeção Formal de Fagan (1976) e Checklists de Entregas](../verificacao/lista-verificacao.md#2-fundamentacao-teorica-o-processo-de-inspecao-formal-de-software)
 
-Além dos itens teóricos do **Framework DECIDE** (Seção 1) e da **Avaliação Heurística e Severidade de Nielsen** (Seção 2), Vinicius Silva Araruna estruturou o conjunto completo de **5 Listas de Verificação Canônicas** (`LV-01`: HTA com 9 itens; `LV-02`: Elenco de Personas com 6 itens; `LV-03`: Personas com 14 itens; `LV-04`: CTT com 9 itens; e `LV-05`: Storyboards e Protótipo de Papel com 9 itens), bem como a fundamentação teórica da **Prototipação de Baixa Fidelidade em Papel** (*Snyder, 2003; Rettig, 1994; Barbosa & Silva, 2021, p. 248–252*) aplicada à Tarefa 1 (`CF01`: Criação de Tópico com Markdown, Tags e IA Semântica Pré-Envio).
+Além dos itens teóricos do **Framework DECIDE** (Seção 1) e da **Avaliação Heurística e Severidade de Nielsen** (Seção 2), Vinicius Silva Araruna estruturou a base inicial das **5 Listas de Verificação Canônicas** (`LV-01` a `LV-05`), expandida na Etapa 8 para o [Catálogo Modular de 16 Listas de Verificação por Artefato](../verificacao/listas/index.md) (`394` critérios normativos + `20` questões DECIDE = `414` itens e `325` recortes bibliográficos) sob o processo de **Inspeção Formal de Software de Michael E. Fagan (1976)**.
+
+No ciclo de **Prototipação e Avaliação Empírica**, a fundamentação abrange desde a **Prototipação de Baixa Fidelidade em Papel** (*Snyder, 2003; Rettig, 1994; Barbosa & Silva, 2021, pp. 248–252*) no Nível 2 até o **Nível 3 (Alta Fidelidade)** com amostragem formativa de usabilidade (*Krug, 2014; Nielsen & Landauer, 1993*), avaliação psicométrica pela escala **System Usability Scale — SUS** (*Brooke, 1996*) e confronto preditivo **Keystroke-Level Model — KLM** (*Card, Moran & Newell, 1983*) aplicados à Tarefa 1 (`CF01`: Criação de Tópico com Markdown, Tags e IA Semântica Pré-Envio).
 
 ---
 
@@ -212,6 +217,7 @@ A Tabela 4 documenta o histórico de modificações e revisões deste artefato.
 | `1.4` | 13/10/2026 | Incorporação da Lista de Verificação Canônica de Storyboard baseada em Scott Klemmer (UC Berkeley / Coursera) com 10 itens normativos e saneamento nominal de fontes. | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Araruna](https://github.com/ViniciusA05) |
 | `1.5` | 29/10/2026 | Consolidação dos itens teóricos dos 3 membros ativos (Vinicius, Gustavo e Edvaldo), vinculação direta com as 5 Listas de Verificação (`LV-01` a `LV-05`) e Protótipo de Papel, atualização da Tabela 1 para o Fórum Diolinux Plus e remoção de seções placeholders de membros inativos (#118). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.6` | 30/10/2026 | Resolução de conflito de integração com a branch develop e conformidade com fontes nominais da equipe (#118). | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `1.7` | 30/11/2026 | Atualização da Seção 3.1 integrando a fundamentação de Nível 3 (Krug, Nielsen & Landauer, SUS de Brooke e KLM), a expansão para o Catálogo de 16 Listas por Artefato (414 itens) sob Fagan (1976) e as respectivas referências ABNT. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
@@ -225,13 +231,23 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 [3] BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da; SILVEIRA, Milene Selbach; GASPARINI, Isabela; DARIN, Ticianne; BARBOSA, Gabriel Diniz Junqueira. *Interação Humano-Computador e Experiência do Usuário*. Rio de Janeiro: Autopublicação, 2021. ISBN 978-65-00-19677-1.
 
-[4] KLEMMER, Scott. *Storyboards, Paper Prototypes and Mockups*. Videoaula do curso "Human-Computer Interaction Design". University of California, San Diego / UC Berkeley, disponibilizado via Coursera. Disponível em: <https://www.youtube.com/watch?v=h2H3oIQtddU>. Acesso em: 13 out. 2026.
+[4] BROOKE, John. SUS: A 'Quick and Dirty' Usability Scale. In: JORDAN, P. W. et al. (org.). *Usability Evaluation in Industry*. London: Taylor & Francis, 1996. p. 189–194.
 
-[5] NIELSEN, Jakob. *Usability Engineering*. San Francisco: Morgan Kaufmann Publishers, 1994.
+[5] CARD, Stuart K.; MORAN, Thomas P.; NEWELL, Allen. *The Psychology of Human-Computer Interaction*. Hillsdale: Lawrence Erlbaum Associates, 1983.
 
-[6] NIELSEN, Jakob. Heuristic evaluation. In: NIELSEN, Jakob; MACK, Robert L. (Org.). *Usability Inspection Methods*. New York: John Wiley & Sons, 1994. p. 25–62.
+[6] FAGAN, Michael E. Design and code inspections to reduce errors in program development. *IBM Systems Journal*, v. 15, n. 3, p. 182–211, 1976.
 
-[7] PREECE, Jennifer; ROGERS, Yvonne; SHARP, Helen. *Interaction Design: beyond human-computer interaction*. New York: John Wiley & Sons, 2002.
+[7] KLEMMER, Scott. *Storyboards, Paper Prototypes and Mockups*. Videoaula do curso "Human-Computer Interaction Design". University of California, San Diego / UC Berkeley, disponibilizado via Coursera. Disponível em: <https://www.youtube.com/watch?v=h2H3oIQtddU>. Acesso em: 13 out. 2026.
+
+[8] KRUG, Steve. *Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability*. 3. ed. Berkeley: New Riders, 2014.
+
+[9] NIELSEN, Jakob. *Usability Engineering*. San Francisco: Morgan Kaufmann Publishers, 1994.
+
+[10] NIELSEN, Jakob. Heuristic evaluation. In: NIELSEN, Jakob; MACK, Robert L. (Org.). *Usability Inspection Methods*. New York: John Wiley & Sons, 1994. p. 25–62.
+
+[11] NIELSEN, Jakob; LANDAUER, Thomas K. A mathematical model of the finding of usability problems. In: *Proceedings of the INTERACT '93 and CHI '93 Conference on Human Factors in Computing Systems*. New York: ACM, 1993. p. 206–213.
+
+[12] PREECE, Jennifer; ROGERS, Yvonne; SHARP, Helen. *Interaction Design: beyond human-computer interaction*. New York: John Wiley & Sons, 2002.
 
 ---
 
