@@ -234,7 +234,7 @@ A **Tabela 3B** centraliza as três gravações individuais conduzidas pelos int
 | Inspetor (Grupo 08) | Escopo Inspecionado no Grupo 01 | Data / Horário | Status | Link do Vídeo (YouTube Não Listado) | Marcações de Tempo por Lista |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (João Paulo: `Agendamento com Coordenador`) | 29/11/2026 (47:06) | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (AnF4fOPFRJw)](https://youtu.be/AnF4fOPFRJw) | 16 capítulos (Listas 00 a 15) abaixo |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (Evellyn Rocha: `Realizar e Entregar Atividade`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (Evellyn Rocha: `Realizar e Entregar Atividade`) | 30/11/2026 | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (1xgC2paaYSE)](https://youtu.be/1xgC2paaYSE) | Tarefa 2 (Evellyn Rocha) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (Lucas Sales: `Comunicação entre Usuários`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
 
 _Legenda de siglas: `G01` (Grupo 01) e `T1–T3` (Tarefas Individuais 1 a 3)._  
@@ -242,6 +242,10 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; margin: 1.2rem 0;">
   <iframe src="https://www.youtube.com/embed/AnF4fOPFRJw" title="Inspeção Individual Fase 4 de Fagan (Grupo 01: Bloco Geral e Tarefa 1)" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; margin: 1.2rem 0;">
+  <iframe src="https://www.youtube.com/embed/1xgC2paaYSE" title="Inspeção Individual Fase 4 de Fagan (Grupo 01: Tarefa 2 — Evellyn Rocha) — Gustavo Antonio" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
 **Tabela 3C:** Índice de capítulos e hiperlinks diretos por lista de verificação (`00` a `15`) (Bloco Geral e Tarefa 1: João Paulo)
@@ -1070,6 +1074,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 | `1.0` | 22/11/2026 | Elaboração do relatório formal de inspeção global da Etapa 8 do Grupo 01 (commit `1d3c8f7`), aplicando os 414 itens das 16 listas de verificação (`v1.0` a `v2.2`, Catálogo `v1.2/v1.3` (commit `a4d176d`)) sobre o Bloco Geral e as 4 Tarefas Individuais (João Paulo, Evellyn, Lucas Sales após encerramento da 4ª integrante na Etapa 2), e publicação do PDF `Grupo08InspecaoGrupo01Etapa8MicrosoftTeams.pdf`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.1` | 24/11/2026 | Remoção da frente individual da 4ª integrante (encerrada após a Etapa 2), inclusão da matriz de papéis e 6 fases de Fagan (1976), inventário e versão semântica dos artefatos do Grupo 01, coluna `Artefato (Versão) e Link Direto` para o GitPages, justificativas explícitas em todos os 414 itens e registro das 3 gravações individuais. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 29/11/2026 | Incorporação da gravação da Fase 4 de Fagan (Bloco Geral e Tarefa 1 João Paulo, vídeo `AnF4fOPFRJw`, 47:06), incorporação do player `<iframe>`, inclusão da Tabela 3C com 17 marcações de tempo, inserção dos links diretos por capítulo nas Listas 00 a 15 e recálculo das métricas após validação ao vivo dos itens `PG-08`, `CN-G04`, `PR-04`, `PR-05` e `PE-E3-15`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.3` | 30/11/2026 | Incorporação da gravação da Fase 4 de Fagan de Gustavo Antonio (`1xgC2paaYSE`, Tarefa 2 — Evellyn Rocha) na Tabela 3B com player `<iframe>` (Issue `#176`). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

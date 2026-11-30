@@ -183,7 +183,7 @@ A **Tabela 6** centraliza os registros audiovisuais das sessões de autoinspeç�
 | Integrante / Inspetor | Escopo da Inspeção no G08 | Data / Horário | Status | Link do Vídeo (YouTube Não Listado) |
 | :--- | :--- | :---: | :---: | :--- |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (`CF01`: Tópico Markdown, Tags e IA) | 27/11/2026 (42:08) | ✅ **Gravado** | [:material-youtube: Assistir no YouTube (bTO_ZKRyQnY)](https://youtu.be/bTO_ZKRyQnY) · [Capítulos (Listas 00–15)](tarefa-1-vinicius.md#4-registro-audiovisual-da-autoinspecao-fase-4-de-fagan) |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (`CF02`: Eventos Presenciais) | *A gravar (Fase 4)* | 🔄 **Em preparação** | *A vincular após gravação da Fase 4* |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (`CF02`: Eventos Presenciais) | 30/11/2026 | ✅ **Gravado** | [:material-youtube: Assistir no YouTube (`UOpPxWvsHzg`)](https://www.youtube.com/watch?v=UOpPxWvsHzg) · [Detalhes](tarefa-2-gustavo.md#4-registro-audiovisual-da-autoinspecao-fase-4-de-fagan) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (`CF03`: Grade de Disponibilidade e Agendamento) | *A gravar (Fase 4)* | 🔄 **Em preparação** | *A vincular após gravação da Fase 4* |
 
 _Legenda de siglas: `G08` (Grupo 08), `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03) e `IA` (Inteligência Artificial)._  
