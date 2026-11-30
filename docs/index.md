@@ -15,7 +15,7 @@ hide:
 
 <div class="dp-splash-copy" markdown>
 
-<span class="dp-splash-eyebrow">FGA/UnB · IHC · 2026.2</span>
+<span class="dp-splash-eyebrow">FCTE/UnB · IHC · 2026.2</span>
 
 # Fórum Diolinux Plus
 
@@ -26,6 +26,8 @@ hide:
   <a class="dp-quick-btn" href="planejamento/cronograma-planejado/">Cronograma</a>
   <a class="dp-quick-btn" href="atas/">Atas</a>
   <a class="dp-quick-btn" href="planejamento/site-selecionado/">Site Selecionado</a>
+  <a class="dp-quick-btn" href="verificacao/">Verificação (Fagan)</a>
+  <a class="dp-quick-btn" href="entregas/entrega8/">Entrega 8</a>
 </nav>
 
 </div>
@@ -36,11 +38,17 @@ hide:
 
 ## Tabela de Contribuição
 
+A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração e atualização da Página Inicial.
+
+**Tabela 1** — Matriz de Contribuição e Transparência de IA Generativa — Página Inicial
+
 | Integrante | Atribuição na Página Inicial | Data |
 | :--- | :--- | :---: |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Tech Lead / PO: Atualização integral da página inicial, ativação dos atalhos das etapas e governança de navegação](#etapas-do-projeto) | 03/11/2026 |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Estruturação visual da página inicial, layout responsivo e revisão dos links das etapas](#sobre-o-projeto) | 03/11/2026 |
-| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Revisão geral de acessibilidade, contraste e auditoria de hiperligações da documentação](#integrantes-do-grupo) | 03/11/2026 |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Tech Lead / PO: Atualização integral da página inicial, ativação dos atalhos das etapas e governança de navegação](#etapas-do-projeto) | 29/11/2026 |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Estruturação visual da página inicial, layout responsivo e revisão dos links das etapas](#sobre-o-projeto) | 29/11/2026 |
+| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Revisão geral de acessibilidade, contraste e auditoria de hiperligações da documentação](#integrantes-do-grupo) | 29/11/2026 |
+
+_Fonte: Elaborada por Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho, 2026._
 
 ---
 
@@ -89,18 +97,24 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 
 ## Etapas do Projeto
 
-1. [**Etapa 1 — Planejamento do Projeto**](entregas/entrega1.md): Definição do objeto de estudo ([Site Selecionado](planejamento/site-selecionado.md)), [Cronograma Planejado](planejamento/cronograma-planejado.md), [Cronograma Executado](planejamento/cronograma-executado.md), [Quadro de Atribuições](planejamento/quadro-de-atribuicoes.md) e [Ferramentas](planejamento/ferramentas.md).
-2. [**Etapa 2 — Perfil de Usuário, Aspectos Éticos e Análise de Tarefas**](entregas/entrega2.md): Definição das características do público, termos de consentimento (TCLE) e modelagem de tarefas em HTA e GOMS.
-3. [**Etapa 3 — Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo**](entregas/entrega3.md): Diretrizes de interface e padrões de interação para a plataforma.
-4. [**Etapa 4 — Planejamento da Avaliação e Storyboard**](entregas/entrega4.md): Métodos formativos com o Framework DECIDE e teste-piloto.
-5. [**Etapa 5 — Relato dos Resultados do Storyboard e Planejamento do Protótipo de Papel**](entregas/entrega5.md): Avaliação inicial de baixa fidelidade com usuários.
-6. [**Etapa 6 — Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade**](entregas/entrega6.md): Evolução do design formativo de Nível 2 para modelo computacional interativo de Nível 3 no Figma.
-7. **Etapa 7 — Relato dos Resultados do Protótipo de Alta Fidelidade**: Testes de usabilidade com participantes e protótipo interativo.
-8. [**Etapa 8 — Verificação dos Artefatos de IHC**](verificacao/index.md): Garantia da qualidade de Fagan e autoavaliação contínua.
+1. [**Etapa 1 — Planejamento do Projeto**](entregas/entrega1.md): Definição do objeto de estudo ([Site Selecionado](planejamento/site-selecionado.md)), [Cronograma Planejado](planejamento/cronograma-planejado.md), [Cronograma Executado](planejamento/cronograma-executado.md), [Quadro de Atribuições](planejamento/quadro-de-atribuicoes.md), [Ferramentas](planejamento/ferramentas.md) e [Hub de Planejamento](planejamento/index.md).
+2. [**Etapa 2 — Perfil de Usuário, Aspectos Éticos e Análise de Tarefas**](entregas/entrega2.md): Definição das características do público, termos de consentimento (TCLE), modelagem de tarefas em HTA e GOMS e [Hub de Requisitos](analise-requisitos/index.md).
+3. [**Etapa 3 — Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo**](entregas/entrega3.md): Diretrizes de interface e padrões de interação para a plataforma no [Hub de Requisitos](analise-requisitos/index.md).
+4. [**Etapa 4 — Planejamento da Avaliação e Storyboard**](entregas/entrega4.md): Métodos formativos com o Framework DECIDE e teste-piloto no [Hub de Design e Avaliação](design-avaliacao-desenvolvimento/index.md) e [Hub Nível 1](design-avaliacao-desenvolvimento/nivel-1/index.md).
+5. [**Etapa 5 — Relato dos Resultados do Storyboard e Planejamento do Protótipo de Papel**](entregas/entrega5.md): Avaliação inicial de baixa fidelidade com usuários no [Hub Nível 1](design-avaliacao-desenvolvimento/nivel-1/index.md) e [Hub Nível 2](design-avaliacao-desenvolvimento/nivel-2/index.md).
+6. [**Etapa 6 — Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade**](entregas/entrega6.md): Evolução do design formativo de Nível 2 ([Hub Nível 2](design-avaliacao-desenvolvimento/nivel-2/index.md)) para modelo computacional interativo de Nível 3 no Figma.
+7. [**Etapa 7 — Relato dos Resultados do Protótipo de Alta Fidelidade**](entregas/entrega7.md): Testes de usabilidade com participantes e protótipo interativo consolidados no [Hub Nível 3](design-avaliacao-desenvolvimento/nivel-3/index.md).
+8. [**Etapa 8 — Verificação dos Artefatos de IHC**](entregas/entrega8.md): Garantia da qualidade de Fagan, auditoria cruzada e autoavaliação contínua no [Hub de Verificação (Fagan)](verificacao/index.md).
+
+_Legenda de siglas:_ `IHC` (Interação Humano-Computador), `FCTE` (Faculdade de Ciências e Tecnologias em Engenharia), `UnB` (Universidade de Brasília), `TCLE` (Termo de Consentimento Livre e Esclarecido), `HTA` (Hierarchical Task Analysis), `GOMS` (Goals, Operators, Methods, and Selection Rules), `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `IA` (Inteligência Artificial), `LLM` (Large Language Model), `SBC` (Sociedade Brasileira de Computação).
 
 ---
 
 ## Histórico de Versão
+
+A **Tabela 2** registra o histórico de versões da Página Inicial.
+
+**Tabela 2** — Histórico de Versão da Página Inicial
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
@@ -110,6 +124,9 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 | `1.3` | 21/09/2026 | Redesign visual inspirado no Fórum Diolinux Plus e implementação do modo de alto contraste | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.4` | 25/09/2026 | Atualização da seção de integrantes para a nova composição com 3 membros | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.5` | 03/11/2026 | Atualização integral da página inicial, ativação e sincronização dos atalhos das etapas 1 a 8 e governança de navegação | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.6` | 29/11/2026 | Atualização integral da página inicial, ativação do hiperlink da Etapa 7, sincronização das Etapas 1 a 8 com os novos hubs de navegação e adequação à Lista 00 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+
+_Fonte: Elaborada por Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho, 2026._
 
 ---
 
@@ -125,8 +142,10 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 
 [5] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador*. Brasília: Universidade de Brasília, Faculdade UnB Gama, 2026.
 
+[6] SOCIEDADE BRASILEIRA DE COMPUTAÇÃO (SBC). *Código de Conduta da Sociedade Brasileira de Computação*. Porto Alegre: SBC, 2023.
+
 ---
 
-## Agradecimentos e Uso de Inteligência Artificial (IA) Generativa
+## Agradecimentos e Declaração de Uso de Inteligência Artificial (IA) Generativa
 
-Durante a formatação do layout em HTML/Markdown e padronização desta página, utilizou-se apoio de Inteligência Artificial Generativa (LLM). Todo o conteúdo técnico, histórico de versões e alinhamentos de escopo foram validados e aprovados pelos integrantes do Grupo 08.
+Em conformidade com o Código de Conduta da Sociedade Brasileira de Computação (SBC, 2023, Art. 2º, parágrafo III) e com as diretrizes do Plano de Ensino da disciplina (Sales, 2026, p. 3), declara-se que a formatação do layout em HTML/Markdown e a padronização editorial desta página contaram com suporte supervisionado da ferramenta de Inteligência Artificial Generativa Google Gemini (LLM). Todo o conteúdo técnico, histórico de versões e alinhamentos de escopo foram revisados e validados pelos integrantes do Grupo 08.

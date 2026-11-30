@@ -56,6 +56,7 @@ extra_css:
 
 extra_javascript:
   - assets/js/audit-toggle.js
+  - assets/js/video-embed-enhance.js
 
 markdown_extensions:
   - tables
@@ -83,129 +84,130 @@ nav:
     - Entrega 6: entregas/entrega6.md
     - Entrega 7: entregas/entrega7.md
     - Entrega 8: entregas/entrega8.md
-
-  - Planejamento do Projeto:
+  - Planejamento:
+    - planejamento/index.md
     - Equipe: planejamento/equipe.md
     - Cronograma Planejado: planejamento/cronograma-planejado.md
     - Cronograma Executado: planejamento/cronograma-executado.md
-    - Quadro de Atribuições: planejamento/quadro-de-atribuicoes.md
+    - Atribuições: planejamento/quadro-de-atribuicoes.md
     - Ferramentas: planejamento/ferramentas.md
     - Processo de Design: planejamento/processo-de-design.md
     - Heat Map: planejamento/heatmap.md
-    - Lista de Sites Avaliados: planejamento/sites-avaliados.md
+    - Sites Avaliados: planejamento/sites-avaliados.md
     - Site Selecionado: planejamento/site-selecionado.md
-  - Análise de Requisitos:
-    - Metodologia de Pesquisa: analise-requisitos/metodologia.md
-    - Elicitação de Requisitos:
+  - Requisitos:
+    - analise-requisitos/index.md
+    - Metodologia: analise-requisitos/metodologia.md
+    - Elicitação:
       - Brainstorming: analise-requisitos/brainstorming.md
       - Análise Documental: analise-requisitos/analise-documental.md
       - Entrevistas: analise-requisitos/entrevistas.md
-    - Aspectos Éticos e TCLE: analise-requisitos/aspectos-eticos.md
+    - Ética e TCLE: analise-requisitos/aspectos-eticos.md
     - Perfil do Usuário: analise-requisitos/perfil-usuario.md
-    - Personas e Elenco: analise-requisitos/personas.md
+    - Personas: analise-requisitos/personas.md
     - Cenários: analise-requisitos/cenarios.md
     - Análise de Tarefas: analise-requisitos/analise-tarefas.md
-    - Características da Plataforma: analise-requisitos/caracteristicas-da-plataforma.md
-    - Princípios Gerais de Projeto: analise-requisitos/principios-gerais-de-projeto.md
-    - Metas de Usabilidade e UX: analise-requisitos/metas-de-usabilidade.md
+    - Plataforma: analise-requisitos/caracteristicas-da-plataforma.md
+    - Princípios de Projeto: analise-requisitos/principios-gerais-de-projeto.md
+    - Metas de Usabilidade: analise-requisitos/metas-de-usabilidade.md
     - Guia de Estilo: analise-requisitos/guia-de-estilo.md
     - Conteúdo da Disciplina: analise-requisitos/conteudo-disciplina.md
-  - Design, Avaliação e Desenvolvimento (Nível 1):
+  - Design e Avaliação:
+    - design-avaliacao-desenvolvimento/index.md
+    - Nível 1:
+      - design-avaliacao-desenvolvimento/nivel-1/index.md
       - Storyboard:
-          - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao.md
-          - Planejamento do Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-relato-resultados.md
-          - Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados.md
-          - Storyboards da Equipe: design-avaliacao-desenvolvimento/storyboards.md
-          - Storyboard de Criação de Tópico em Markdown com Integração de IA Semântica: design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown.md
-          - Storyboard de Eventos Presenciais: design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-eventos-presenciais.md
+        - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-avaliacao.md
+        - Planejamento do Relato: design-avaliacao-desenvolvimento/nivel-1/storyboard/planejamento-relato-resultados.md
+        - Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados.md
+        - Storyboards da Equipe: design-avaliacao-desenvolvimento/storyboards.md
+        - Tópico em Markdown e IA: design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-topico-markdown.md
+        - Eventos Presenciais: design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-eventos-presenciais.md
       - Análise de Tarefas:
-          - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao.md
-          - Planejamento do Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-relato-resultados.md
-          - Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/relato-resultados.md
-          - Relato Preliminar (Tarefas): design-avaliacao-desenvolvimento/planejamento-relato-tarefas.md
-      - Questões Práticas e Cronograma da Avaliação: design-avaliacao-desenvolvimento/nivel-1/questoes-praticas-cronograma.md
-      - Teste-Piloto de Nível 1: design-avaliacao-desenvolvimento/nivel-1/teste-piloto.md
+        - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-avaliacao.md
+        - Planejamento do Relato: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/planejamento-relato-resultados.md
+        - Relato dos Resultados: design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/relato-resultados.md
+        - Relato Preliminar: design-avaliacao-desenvolvimento/planejamento-relato-tarefas.md
+      - Questões Práticas e Cronograma: design-avaliacao-desenvolvimento/nivel-1/questoes-praticas-cronograma.md
+      - Teste-Piloto: design-avaliacao-desenvolvimento/nivel-1/teste-piloto.md
       - Instrumentos de Observação: design-avaliacao-desenvolvimento/observacao-avaliador.md
-  - Design, Avaliação e Desenvolvimento (Nível 2):
+    - Nível 2:
+      - design-avaliacao-desenvolvimento/nivel-2/index.md
       - Protótipo de Papel:
-          - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao.md
-          - Planejamento do Relato de Resultados: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-relato-resultados.md
-          - Planejamento da Avaliação (Tarefa 3 - Agendamento): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao-agendamento.md
-          - Relato dos Resultados (Tarefa 1 — Vinicius Silva): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados.md
-          - Relato dos Resultados (Tarefa 2 — Gustavo Antonio): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-tarefa2.md
-          - Relato dos Resultados (Tarefa 3 - Agendamento): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-agendamento.md
-          - Bancada e Peças Físicas (Tarefa 1): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1.md
-          - Bancada e Peças Físicas (Tarefa 2): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa2.md
-          - Bancada e Peças Físicas (Tarefa 3): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa3.md
-          - Teste-Piloto de Nível 2: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/teste-piloto.md
-  - Design, Avaliação e Desenvolvimento (Nível 3):
+        - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao.md
+        - Planejamento do Relato: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-relato-resultados.md
+        - Planejamento (Tarefa 3): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao-agendamento.md
+        - Relato (Tarefa 1): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados.md
+        - Relato (Tarefa 2): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-tarefa2.md
+        - Relato (Tarefa 3): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-agendamento.md
+        - Bancada Física (Tarefa 1): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa1.md
+        - Bancada Física (Tarefa 2): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa2.md
+        - Bancada Física (Tarefa 3): design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/prototipo-papel-tarefa3.md
+        - Teste-Piloto: design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/teste-piloto.md
+    - Nível 3:
       - design-avaliacao-desenvolvimento/nivel-3/index.md
       - Protótipo de Alta Fidelidade:
-          - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao.md
-          - Planejamento do Relato de Resultados: design-avaliacao-desenvolvimento/nivel-3/planejamento-relato-resultados.md
-          - Protótipo de Alta Fidelidade (Tarefa 1): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade.md
-          - Protótipo Interativo Web (Tarefa 2 — Gustavo Antonio): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade-tarefa2.md
-          - Protótipo de Alta Fidelidade (Tarefa 3 — Edvaldo Soares): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade-tarefa3.md
-          - Teste-Piloto de Alta Fidelidade: design-avaliacao-desenvolvimento/nivel-3/teste-piloto.md
-          - Relato dos Resultados (Tarefa 1 — Vinicius Silva): design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md
-          - Relato dos Resultados e Teste-Piloto (Tarefa 2 — Gustavo Antonio): design-avaliacao-desenvolvimento/nivel-3/relato-resultados-tarefa2.md
-          - Relato dos Resultados e Teste-Piloto (Tarefa 3 — Edvaldo Soares): design-avaliacao-desenvolvimento/nivel-3/relato-resultados-tarefa3.md
-  - Atas de Reunião:
-    - Índice de Atas: atas/index.md
-    - Reunião 04/09/2026: atas/ata1.md
-    - Reunião 07/09/2026 (Grupo +1): atas/ata2.md
-    - Reunião 14/09/2026 (Mudança de Escopo): atas/ata3.md
-    - Reunião 25/09/2026 (Reestruturação da Equipe): atas/ata4.md
-    - Reunião 05/10/2026 (Planejamento Entrega 3): atas/ata5.md
-    - Reunião 14/10/2026 (Avaliação Grupo -1): atas/ata6.md
-    - Reunião 25/10/2026 (Apresentação Entrega 5): atas/ata7.md
-    - Reunião 19/11/2026 (Verificação e Entrega 8): atas/ata8.md
+        - Planejamento da Avaliação: design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao.md
+        - Planejamento do Relato: design-avaliacao-desenvolvimento/nivel-3/planejamento-relato-resultados.md
+        - Protótipo (Tarefa 1): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade.md
+        - Protótipo Web (Tarefa 2): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade-tarefa2.md
+        - Protótipo (Tarefa 3): design-avaliacao-desenvolvimento/nivel-3/prototipo-alta-fidelidade-tarefa3.md
+        - Teste-Piloto: design-avaliacao-desenvolvimento/nivel-3/teste-piloto.md
+        - Relato (Tarefa 1): design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md
+        - Relato e Piloto (Tarefa 2): design-avaliacao-desenvolvimento/nivel-3/relato-resultados-tarefa2.md
+        - Relato e Piloto (Tarefa 3): design-avaliacao-desenvolvimento/nivel-3/relato-resultados-tarefa3.md
+    - Conteúdo Teórico:
+      - Itens Avaliados: conteudo-teorico/index.md
+      - Item Teórico - Storyboard: conteudo-teorico/item-teorico-storyboard.md
+      - Item Teórico - Métodos de Avaliação: design-avaliacao-desenvolvimento/item-teorico-metodos-avaliacao.md
   - Verificação:
-    - Visão Geral: verificacao/index.md
-    - Listas de Verificação (Checklists): verificacao/lista-verificacao.md
-    - Listas de Verificação por Artefato:
-      - Matriz Geral e Autoria das Listas: verificacao/listas/index.md
-      - 0. Governança e Plano de Ensino:
-        - Governança e Plano de Ensino Geral (Prof. André): verificacao/listas/00-plano-ensino-geral.md
-        - Engenharia de Software e IHC (SWEBOK v3.0): verificacao/listas/05-swebok.md
-        - Fundamentos de V&V e Inspeção de Fagan (Edvaldo, 13 itens): verificacao/listas/15-fundamentos-vv-fagan.md
-      - 1. Fase de Análise de Requisitos (Mayhew):
-        - Perfil de Usuário (53 itens + Plano): verificacao/listas/03-perfil-usuario.md
-        - Elenco de Personas (7 itens): verificacao/listas/08-elenco-personas.md
-        - Personas (14 itens): verificacao/listas/09-personas.md
-        - Cenários (19 itens + Plano): verificacao/listas/02-cenarios.md
-        - Análise de Tarefas — HTA (10 itens + Plano): verificacao/listas/10-hta.md
-        - Análise de Tarefas — CTT (10 itens): verificacao/listas/11-ctt.md
-        - Ética, Plataforma, Princípios, Metas e Guia de Estilo: verificacao/listas/13-requisitos-plataforma-guia.md
-      - 2. Framework Transversal de Avaliação:
-        - Planejamento da Avaliação — DECIDE (17 itens + 20Q): verificacao/listas/04-planejamento-decide.md
-        - Métodos de Avaliação de IHC (21 itens): verificacao/listas/07-metodos-avaliacao.md
-        - Planejamento e Relato dos Resultados (9 itens + Plano): verificacao/listas/06-resultado-avaliacao.md
-      - 3. Design e Prototipação por Nível:
-        - Nível 1 — Storyboard (22 itens + Plano): verificacao/listas/01-storyboard.md
-        - Nível 2 — Protótipo de Papel (18 itens): verificacao/listas/12-prototipo-papel.md
-        - Nível 3 — Protótipo de Alta Fidelidade (Rubrica + Usabilidade): verificacao/listas/14-alta-fidelidade.md
-    - Auto-Avaliação (Grupo 08):
+    - verificacao/index.md
+    - Checklists Normativos: verificacao/lista-verificacao.md
+    - 16 Listas por Artefato:
+      - Matriz Geral e Autoria: verificacao/listas/index.md
+      - 00 - Plano de Ensino Geral: verificacao/listas/00-plano-ensino-geral.md
+      - 01 - Storyboard: verificacao/listas/01-storyboard.md
+      - 02 - Cenários: verificacao/listas/02-cenarios.md
+      - 03 - Perfil de Usuário: verificacao/listas/03-perfil-usuario.md
+      - 04 - Planejamento (DECIDE): verificacao/listas/04-planejamento-decide.md
+      - 05 - SWEBOK v3.0: verificacao/listas/05-swebok.md
+      - 06 - Resultado da Avaliação: verificacao/listas/06-resultado-avaliacao.md
+      - 07 - Métodos de Avaliação: verificacao/listas/07-metodos-avaliacao.md
+      - 08 - Elenco de Personas: verificacao/listas/08-elenco-personas.md
+      - 09 - Personas: verificacao/listas/09-personas.md
+      - 10 - HTA: verificacao/listas/10-hta.md
+      - 11 - CTT: verificacao/listas/11-ctt.md
+      - 12 - Protótipo de Papel: verificacao/listas/12-prototipo-papel.md
+      - 13 - Ética, Plataforma e Guia: verificacao/listas/13-requisitos-plataforma-guia.md
+      - 14 - Alta Fidelidade: verificacao/listas/14-alta-fidelidade.md
+      - 15 - Fundamentos V&V e Fagan: verificacao/listas/15-fundamentos-vv-fagan.md
+    - Grupo 08 (Autoinspeção):
       - verificacao/grupo08/index.md
       - Entregas 1 a 8 e Retrabalhos: verificacao/grupo08/entregas-1-a-8.md
       - Auditoria Global (414 Itens): verificacao/grupo08/auditoria-414-itens.md
-      - Tarefa 1 — Vinicius (CF01 + Geral): verificacao/grupo08/tarefa-1-vinicius.md
-      - Tarefa 2 — Gustavo (CF02): verificacao/grupo08/tarefa-2-gustavo.md
-      - Tarefa 3 — Edvaldo (CF03): verificacao/grupo08/tarefa-3-edvaldo.md
-    - Avaliação do Grupo -1 (Grupo 07):
+      - Tarefa 1 (CF01 + Geral): verificacao/grupo08/tarefa-1-vinicius.md
+      - Tarefa 2 (CF02): verificacao/grupo08/tarefa-2-gustavo.md
+      - Tarefa 3 (CF03): verificacao/grupo08/tarefa-3-edvaldo.md
+    - Grupo 07 (-1):
       - verificacao/grupo07/index.md
-      - Etapa 8 (Auditoria Global — 16 Listas / 414 Itens): verificacao/grupo07/etapa8.md
-      - Etapa 6 (Relato do Protótipo de Papel e Alta Fidelidade): verificacao/grupo07/etapa6.md
-      - Etapa 4 (Planejamento de Nível 1): verificacao/grupo07/etapa4.md
-      - Etapa 2 (Perfil de Usuário e Tarefas): verificacao/grupo07/etapa2.md
-    - Avaliação do Grupo +1 (Grupo 01):
+      - Etapa 8 (Auditoria Global): verificacao/grupo07/etapa8.md
+      - Etapa 6 (Papel e Alta Fidelidade): verificacao/grupo07/etapa6.md
+      - Etapa 4 (Planejamento Nível 1): verificacao/grupo07/etapa4.md
+      - Etapa 2 (Perfil e Tarefas): verificacao/grupo07/etapa2.md
+    - Grupo 01 (+1):
       - verificacao/grupo01/index.md
-      - Etapa 8 (Inspeção da Verificação dos Artefatos — V&V / Fagan): verificacao/grupo01/etapa8-verificacao.md
-      - Etapa 8 (Auditoria Global — 16 Listas / 414 Itens): verificacao/grupo01/etapa8.md
-      - Etapa 7 (Relato do Protótipo de Alta Fidelidade): verificacao/grupo01/etapa7.md
-      - Etapa 5 (Relatos Nível 1 e Protótipo de Papel): verificacao/grupo01/etapa5.md
-      - Etapa 3 (Princípios, Metas e Guia de Estilo): verificacao/grupo01/etapa3.md
-  - Conteúdo Teórico:
-    - Itens Avaliados: conteudo-teorico/index.md
-    - Item Teórico - Storyboard: conteudo-teorico/item-teorico-storyboard.md
-    - Item Teórico - Métodos de Avaliação: design-avaliacao-desenvolvimento/item-teorico-metodos-avaliacao.md
+      - Etapa 8 (V&V / Fagan): verificacao/grupo01/etapa8-verificacao.md
+      - Etapa 8 (Auditoria Global): verificacao/grupo01/etapa8.md
+      - Etapa 7 (Alta Fidelidade): verificacao/grupo01/etapa7.md
+      - Etapa 5 (Nível 1 e Papel): verificacao/grupo01/etapa5.md
+      - Etapa 3 (Princípios, Metas e Guia): verificacao/grupo01/etapa3.md
+  - Atas:
+    - atas/index.md
+    - Ata 1 (04/09): atas/ata1.md
+    - Ata 2 (07/09): atas/ata2.md
+    - Ata 3 (14/09): atas/ata3.md
+    - Ata 4 (25/09): atas/ata4.md
+    - Ata 5 (05/10): atas/ata5.md
+    - Ata 6 (14/10): atas/ata6.md
+    - Ata 7 (25/10): atas/ata7.md
+    - Ata 8 (19/11): atas/ata8.md
