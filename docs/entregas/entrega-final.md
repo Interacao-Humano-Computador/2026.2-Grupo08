@@ -73,7 +73,7 @@ A **Tabela 1** sintetiza o contraste entre o cronograma planejado e a execução
 | **Etapa 6** | Relato do Protótipo de Papel (Nível 2) e Planejamento Alta Fidelidade (Nível 3) | 03/11/2026 | 28/10 – 04/11/2026 | ✅ Concluída | [Entrega 6](entrega6.md) |
 | **Etapa 7** | Protótipo e Relato dos Resultados de Alta Fidelidade (Nível 3 — SUS/KLM) | 15/11/2026 | 11/11 – 16/11/2026 | ✅ Concluída | [Entrega 7](entrega7.md) |
 | **Etapa 8** | Verificação Global (Fagan), Catálogo de 16 Listas e Retrabalho (`RW-01..12`) | 22/11/2026 | 19/11 – 22/11/2026 | ✅ Concluída | [Entrega 8](entrega8.md) |
-| **Final** | Consolidação dos 14 Tópicos, Tabela 1 Quantitativa e Apresentação Final | 30/11/2026 | 28/11 – 30/11/2026 | 🔄 Em Fechamento | [Cronograma Executado](../planejamento/cronograma-executado.md) |
+| **Final** | Consolidação dos 14 Tópicos, Tabela 1 Quantitativa e Apresentação Final | 30/11/2026 | 28/11 – 30/11/2026 | ✅ Concluída | [Cronograma Executado](../planejamento/cronograma-executado.md) |
 
 _Legenda de siglas: `RW` (Rework / Retrabalho)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base no Plano de Ensino (Sales, 2026) e no Cronograma Executado do Grupo 08, 2026._
@@ -277,6 +277,9 @@ Em atendimento aos **Tópicos 10 e 12** (*Sales, 2026, p. 7*), as **Tabelas 8A e
 
 ### 10.1 Vídeos das Apresentações de Cada Etapa (Tópico 12)
 
+!!! success "Apresentação Executiva do Projeto Final (YouTube — Não Listado)"
+    A gravação oficial da **Apresentação Final do Projeto (14 Tópicos)** está disponível em modo Não Listado no YouTube: [Assistir à Apresentação Final (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw).
+
 **Tabela 8A** — Síntese dos vídeos das apresentações de cada etapa (YouTube — Modo Não Listado)
 
 | Etapa | Apresentação | Integrantes Participantes na Gravação | Status | Link de Acesso |
@@ -289,7 +292,7 @@ Em atendimento aos **Tópicos 10 e 12** (*Sales, 2026, p. 7*), as **Tabelas 8A e
 | **Etapa 6** | Apresentação da Etapa 6 (Papel e Plan. Nível 3) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | ✅ Publicado | [YouTube (`5JwaiFc_dxs`)](https://youtu.be/5JwaiFc_dxs) — [Entrega 6](entrega6.md) |
 | **Etapa 7** | Apresentações da Etapa 7 (Alta Fidelidade T1 e T2) | Vinicius Silva Araruna (T1), Gustavo Antonio Rodrigues e Silva (T2), Edvaldo Soares Brasileiro Filho (PDF/T3) | ✅ Publicado | [T1 (`kZtajVn5fIQ`)](https://youtu.be/kZtajVn5fIQ) \| [T2 (`5bei648S9VE`)](https://youtu.be/5bei648S9VE) |
 | **Etapa 8** | Apresentação e Inspeções da Etapa 8 (Fase 4 Fagan — G08, G07 e G01) | Vinicius Silva Araruna (Fase 4 G08/G07/G01 e Verificação G01); Gustavo Antonio Rodrigues e Silva (`#176` pendente) e Edvaldo Soares Brasileiro Filho (`#178` pendente) | ✅ Parcial (Vinicius) | [G08 (`bTO_ZKRyQnY`)](https://youtu.be/bTO_ZKRyQnY) \| [G07 (`bZ7z7KnKq4E`)](https://youtu.be/bZ7z7KnKq4E) \| [G01 (`AnF4fOPFRJw`)](https://youtu.be/AnF4fOPFRJw) \| [Verif. G01 (`SqrczfjgLPU`)](https://youtu.be/SqrczfjgLPU) — [Entrega 8](entrega8.md) |
-| **Final** | Apresentação Executiva do Projeto Final (20–30 min) | Vinicius Silva Araruna (gravação solo) | ⏳ A vincular | Gravação solo programada para 30/11/2026 (YouTube Não Listado) |
+| **Final** | Apresentação Executiva do Projeto Final (20–30 min) | Vinicius Silva Araruna (gravação solo) | ✅ Publicado | [YouTube (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw) |
 
 _Legenda de siglas: `PDF` (Portable Document Format)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base nos registros das páginas de entrega do Grupo 08, 2026._
@@ -380,7 +383,7 @@ A **Tabela 10** valida a conformidade desta página de Entrega Final frente aos 
 | **DG-06** | Cronograma executado com responsáveis e datas reais? | ✅ **Sim** | **Tabela 1** e link direto para [Cronograma Executado](../planejamento/cronograma-executado.md). |
 | **DG-07** | Atas de reunião documentadas? | ✅ **Sim** | Vinculadas na **Tabela 8B** e em [Índice de Atas](../atas/index.md). |
 | **DG-08** | Gravações das reuniões e verificações consolidadas? | ✅ **Sim** | Consolidadas na **Tabela 8B** com links reais e transparência das pendências. |
-| **DG-09** | Vídeo da Apresentação Final (20–30 min, Não Listado)? | ⏳ **Em preparação** | Espaço reservado na **Tabela 8A** para vinculação após gravação da equipe até 30/11. |
+| **DG-09** | Vídeo da Apresentação Final (20–30 min, Não Listado)? | ✅ **Sim** | Vinculado na Seção 10.1 e **Tabela 8A**: [YouTube (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw). |
 | **DG-10** | Tabela de contribuição no início do artefato? | ✅ **Sim** | **Tabela 0** no topo desta página. |
 | **DG-11** | Seção de agradecimentos e declaração de IA Generativa? | ✅ **Sim** | **Tabela 9** (Tópico 14) e Seção 14 (Padrão SBC). |
 
@@ -406,6 +409,7 @@ A **Tabela 11** documenta o histórico evolutivo deste artefato.
 | `1.0` | 28/11/2026 | Criação da página oficial da Entrega Final contemplando integralmente os 14 tópicos exigidos no Plano de Ensino (*Sales, 2026, p. 7*), Tabela 1 quantitativa auditada (Etapas 1 a 8), síntese de ferramentas por etapa, técnicas por participante, avaliações de protótipos, vídeos, IA Generativa e relato individual de Gustavo Antonio. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.1` | 29/11/2026 | Atendimento aos ajustes de revisão do PR #183: substituição de referência a script local por comandos oficiais do MkDocs, atualização das métricas e links da Etapa 8 (`16 Listas / 414 itens / 325 recortes`, `[Hub do Grupo 08]` e `auditoria-414-itens.md`), inclusão de `_Legenda de siglas:_` nas tabelas, ajuste da soma na Tabela 6 e nomeação integral na Tabela 8B. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.2` | 30/11/2026 | Consolidação pré-gravação final: inserção do Tópico 13 de Vinicius Silva Araruna, inclusão do bloco Etapa Final e recontagem dos 119 arquivos na Tabela 6 (Modelo Tabela 1), sincronização das métricas Pós-Rework Fagan (Tabela 3), vinculação dos vídeos da Fase 4/Etapa 8 e encerramento de `DEF-02`/`DEF-03` (Tabelas 8A e 8B) e padronização de menção à IA conforme Issue `#133` (Tabelas 0, 4, 9 e Seção 14). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.3` | 30/11/2026 | Vinculação oficial do vídeo da Apresentação Executiva do Projeto Final ([YouTube `ssg8IN7LhFw`](https://youtu.be/ssg8IN7LhFw)) na Seção 10.1 e Tabela 8A, atualização de `DG-09` para `Sim` (Tabela 10) e fechamento do status da Entrega Final na Tabela 1. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
 
