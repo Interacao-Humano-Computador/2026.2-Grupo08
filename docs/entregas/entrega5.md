@@ -78,7 +78,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 <div style="text-align: center; margin: 1.5rem 0;" markdown="1">
   <iframe width="100%" height="450" src="https://www.youtube-nocookie.com/embed/KO4E0UjvhOw" title="Apresentação Oficial da Entrega 5 - Grupo 08 - IHC 2026.2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 8px; max-width: 800px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);"></iframe>
-  <p style="font-size: 0.85rem; color: #64748B; margin-top: 0.5rem;"><strong>Vídeo 1</strong> — Gravação oficial da apresentação da Entrega 5 (Nível 1 e Nível 2). <em>Fonte: Autores (Grupo 08), 2026.</em></p>
+  <p style="font-size: 0.85rem; color: #64748B; margin-top: 0.5rem;"><strong>Vídeo 1</strong> — Gravação oficial da apresentação da Entrega 5 (Nível 1 e Nível 2). <em>Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026.</em></p>
   <p style="font-size: 0.9rem; margin-top: 0.25rem;"><a href="https://youtu.be/KO4E0UjvhOw" target="_blank" rel="noopener noreferrer">Assistir diretamente no YouTube (Não Listado): https://youtu.be/KO4E0UjvhOw</a></p>
 </div>
 
