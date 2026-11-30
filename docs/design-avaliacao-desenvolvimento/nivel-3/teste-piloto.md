@@ -8,9 +8,9 @@ A Tabela 1 apresenta a matriz de governança, divisão de atribuições e declar
 
 | Integrante | Atribuição no Artefato | Data | Horário | Ferramenta de IA Utilizada | Propósito do Uso de IA |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | **Autor Principal / Avaliador**: Concepção do protocolo do teste-piloto instrumental, validação da taxa de quadros e áudio no OBS Studio, leitura oral do TCLE nos primeiros 60 segundos, execução do percurso simulado no protótipo desenvolvido no Claude Design, redação técnica e gravação do vídeo. | 09/11/2026 | 13:00 - 14:15 | Claude Design (Anthropic) e Claude (LLM) | Desenvolvimento do protótipo computacional de alta fidelidade avaliado no ensaio, suporte na estruturação do roteiro de teste-piloto e formatação técnica das tabelas Markdown. |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Revisor por Par**: Auditoria do tempo de leitura do TCLE e conferência do cumprimento da cláusula de isolamento metodológico. | 09/11/2026 | 15:30 - 16:00 | — | Revisão humana por pares e checagem de conformidade bioética. |
-| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Revisor por Par**: Conferência dos critérios técnicos do roteiro frente ao planejamento da avaliação. | 09/11/2026 | 16:00 - 16:30 | — | Revisão humana por pares e validação cruzada. |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | **Autor Principal / Avaliador**: Concepção do protocolo do teste-piloto instrumental (autoensaio solo), validação da taxa de quadros e áudio no OBS Studio, leitura oral do TCLE nos primeiros 60 segundos, execução do percurso simulado no protótipo desenvolvido no Claude Design, redação técnica e gravação do vídeo. | 10/11/2026 | 13:00 - 14:15 | Claude Design (Anthropic) e Claude (LLM) | Desenvolvimento do protótipo computacional de alta fidelidade avaliado no ensaio, suporte na estruturação do roteiro de teste-piloto e formatação técnica das tabelas Markdown. |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Revisor por Par**: Auditoria do tempo de leitura do TCLE e conferência do cumprimento da cláusula de isolamento metodológico. | 10/11/2026 | 15:30 - 16:00 | — | Revisão humana por pares e checagem de conformidade bioética. |
+| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Revisor por Par**: Conferência dos critérios técnicos do roteiro frente ao planejamento da avaliação. | 10/11/2026 | 16:00 - 16:30 | — | Revisão humana por pares e validação cruzada. |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho, 2026._
 
@@ -28,9 +28,9 @@ O objetivo do teste-piloto no **Nível 3 (Alta Fidelidade)** é avaliar e calibr
 3. **Calibração Temporal do TCLE:** Garantir que o texto do Script Oral do TCLE seja lido de forma compreensível e pausada dentro do limite rigoroso de **60 segundos**;
 4. **Viabilidade dos Cenários:** Confirmar que as instruções do cenário autêntico da Tarefa 1 são autoexplicativas e livres de ambiguidades.
 
-> [!IMPORTANT] Cláusula Pétrea de Isolamento Metodológico dos Dados do Teste-Piloto
+> [!IMPORTANT] Cláusula Pétrea de Isolamento Metodológico e Transparência do Autoensaio Solo
 > Conforme estabelecido na literatura canônica (*Barbosa & Silva, 2021, p. 276; Rubin & Chisnell, 2008*) e pelo regimento da disciplina:  
-> **O teste-piloto avalia o planejamento e as ferramentas da avaliação, e JAMAIS o usuário ou a interface definitiva. Portanto, os tempos e dados coletados neste ensaio NÃO SÃO COMPUTADOS nos resultados oficiais da avaliação de usabilidade nem na apuração do escore SUS final.**
+> **O teste-piloto instrumental da Tarefa 1 foi conduzido como um autoensaio solo pelo próprio avaliador (Vinicius Silva Araruna) em 10/11/2026, exclusivamente para validar a navegação no protótipo, a captura no OBS Studio (`1080p`/`60fps`) e a cronometragem do script oral do TCLE em ≤ 60s. Nenhum dado ou tempo deste ensaio foi incluído na amostra oficial de `n = 3` participantes reais (`P1`, `P2` e `P3`) nem na apuração do escore SUS final.**
 
 ---
 
@@ -83,8 +83,8 @@ Para assegurar o cumprimento da Resolução CNS nº 510/2016 e a padronização 
 | Momento Gravado | Ator | Transcrição Literal da Fala do Pesquisador / Avaliador |
 | :---: | :---: | :--- |
 | **00:00 a 00:48** | **Vinicius Silva Araruna** | *"Olá, meu nome é Vinicius Silva Araruna, estudante de Engenharia de Software da Universidade de Brasília e membro do Grupo 08 da disciplina de Interação Humano-Computador, ministrada pelo Professor Doutor André Barros de Sales. Estamos realizando o Teste-Piloto de Alta Fidelidade da Tarefa 1: Publicação de Tópico de Dúvida com Markdown e IA Semântica de Pré-Envio no Fórum Diolinux Plus. Antes de qualquer interação, realizo a leitura prévia do Termo de Consentimento Livre e Esclarecido: Esta pesquisa avalia a interface gráfica do protótipo digital e jamais a capacidade individual do participante. A participação é totalmente voluntária, sendo assegurado o anonimato em conformidade com a LGPD e a liberdade de interrupção a qualquer instante sem qualquer prejuízo. O áudio e a tela da sessão serão gravados para fins estritamente acadêmicos. Você compreende os objetivos da pesquisa e consente voluntariamente com a sua participação e gravação?"* |
-| **00:48 a 00:52** | **Voluntário Piloto** | *"Sim, compreendo perfeitamente e consinto com a minha participação e gravação."* |
-| **00:52 a 01:05** | **Vinicius Silva Araruna** | *"Consentimento registrado. Ressalto formalmente para a banca examinadora que este ensaio constitui um Teste-Piloto Instrumental, cujos tempos e dados destinam-se exclusivamente à calibragem técnica, não sendo computados na amostra final da avaliação de usabilidade."* |
+| **00:48 a 00:52** | **Autoensaio Solo (Vinicius Silva Araruna)** | *(Simulação instrumental da janela de confirmação verbal do participante para validar a folga temporal dentro do teto de 60 segundos)* |
+| **00:52 a 01:05** | **Vinicius Silva Araruna** | *"Consentimento registrado. Ressalto formalmente para a banca examinadora que este ensaio constitui um Teste-Piloto Instrumental em autoensaio solo, cujos tempos e dados destinam-se exclusivamente à calibragem técnica, não sendo computados na amostra final da avaliação de usabilidade (`P1`, `P2` e `P3`)."* |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
@@ -99,6 +99,8 @@ A **Tabela 4** consolida o diagnóstico dos parâmetros técnicos e de usabilida
 | Parâmetro / Ferramenta Avaliada | Meta Planejada | Resultado Obtido no Ensaio | Situação / Ajuste Adotado |
 | :--- | :---: | :---: | :--- |
 | **Tempo de Leitura do TCLE Oral** | ≤ 60 segundos | `48 segundos` | 🟢 **Aprovado:** Leitura pausada e inteligível dentro da meta. |
+| **Tempo Real vs. Previsto da Tarefa (Autoensaio)** | Previsto ≤ `90,0 s` (KLM `135,3 s`) | `~127 s` (`01:05` → `03:12`, com narração técnica de inspeção) | 🟢 **Calibrado:** Duração compatível com sessão com narração contínua; tempo instrumental integralmente descartado da amostra oficial. |
+| **Clareza do Cenário de Uso** | Instruções sem ambiguidade | Cenário `dpkg lock-frontend` objetivo e autoexplicativo | 🟢 **Aprovado:** Induz diretamente o fluxo completo (`Split-View`, `</> Bash` e modal da IA). |
 | **Resolução e Taxa de Quadros (OBS)** | 1080p a 60 fps | `1920×1080 a 60 fps` | 🟢 **Aprovado:** Nitidez absoluta do texto e do código do terminal. |
 | **Captação de Áudio e Ruído** | Sem ruído ou eco | Áudio claro e estéreo | 🟢 **Aprovado:** Nível de ganho e filtro de ruído calibrados. |
 | **Tempo de Resposta do Protótipo** | < 5 segundos | `1,8 segundo` | 🟢 **Aprovado:** Protótipo abriu com fluidez e tempo de resposta instantâneo. |
@@ -108,13 +110,20 @@ A **Tabela 4** consolida o diagnóstico dos parâmetros técnicos e de usabilida
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
+### 4.1 Análise Preliminar frente às Perguntas Investigativas (Rubin & Chisnell, 2008)
+
+Seguindo **Rubin e Chisnell (2008)**, o autoensaio instrumental verificou se os estímulos visuais e interativos do protótipo eram suficientes para gerar evidências observáveis para cada pergunta investigativa (`PAF01` a `PAF08`) nas sessões reais com `P1`, `P2` e `P3`:
+- **Descoberta e Estrutura (`PAF01`–`PAF02`):** O botão `+ Novo Tópico` (`#0084FF`) e a divisão *split-view* exibiram contraste adequado e hierarquia clara na captura `1080p`;
+- **Assistência de Código e IA (`PAF03`–`PAF06`):** O acionamento do botão `</> Bash` e a abertura do modal da IA Semântica (tópicos similares e botão `+3 tags`) ocorreram sem travamentos, confirmando que o protótipo permite observar eventuais hesitações de rótulo ou autonomia em campo;
+- **Segurança e Fechamento (`PAF07`–`PAF08`):** As indicações de *Draft salvo* e o estado final de tópico publicado renderizaram integralmente, validando o instrumento para coleta empírica sem viés de falha técnica.
+
 ---
 
 ## 5. Conclusão e Homologação do Protocolo
 
 O teste-piloto comprovou a estabilidade e a robustez do protótipo de alta fidelidade da Tarefa 1 desenvolvido no Claude Design, bem como a adequação de todo o aparato tecnológico de gravação e roteirização. 
 
-O protocolo encontra-se **oficialmente homologado** para a condução empírica presencial com o participante voluntário real (P1) na FGA/UnB.
+O protocolo encontra-se **oficialmente homologado** para a condução empírica presencial com a amostra oficial de participantes reais (`P1`, `P2` e `P3`) na FGA/UnB.
 
 ---
 
@@ -148,6 +157,7 @@ A **Tabela 6** documenta o histórico de modificações deste artefato.
 | `1.0` | 09/11/2026 | Elaboração inicial do protocolo de teste-piloto de alta fidelidade da Tarefa 1, transcrição literal do TCLE oral de 48s, diagnóstico técnico e cláusula de isolamento. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.1` | 09/11/2026 | Inclusão formal da linha de autoria teórica, chamada explícita ao Vídeo 1 no corpo do texto e incorporação da Lista de Verificação da Técnica com 6 itens normativos. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 10/11/2026 | Incorporação do link oficial do vídeo gravado e publicado no YouTube (`r7vN1XWerE4`), adição do componente expansível `details.video-card-details` com metadados e declaração de transparência de IA com Claude Design e Claude. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.3` | 29/11/2026 | Correção da data na `Tabela 1` (`09/11/2026` → `10/11/2026`), explicitação transparente do ensaio como autoensaio solo do avaliador (sem cômputo na amostra `n = 3`: `P1`–`P3`), inclusão de tempo real vs. previsto da tarefa, clareza do cenário e análise preliminar frente a `PAF01`–`PAF08` (Rubin & Chisnell, 2008). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 

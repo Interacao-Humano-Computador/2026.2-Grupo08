@@ -76,6 +76,33 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 > **Nota Factual sobre `GE-G10`:** Diferente do apontado inicialmente na síntese automática anterior, [guia-de-estilo.md](../../analise-requisitos/guia-de-estilo.md) já disponibiliza no topo o botão de download para `GuiaDeEstiloDiolinuxPlusGrupo08.pdf` (`docs/assets/relatorios/GuiaDeEstiloDiolinuxPlusGrupo08.pdf` presente no repositório), devendo o critério ser reclassificado como `✅ Conforme` na próxima atualização consolidada.
 
+### 3.3 Registro do Retrabalho (Passo 5) e Delimitação do Acompanhamento (Passo 6)
+
+Após a gravação audiovisual da Fase 4 (`bTO_ZKRyQnY`, em 27/11/2026), executou-se o **Passo 5 (Retrabalho / *Rework*)** sobre os defeitos internos da Tarefa 1 e Bloco Geral, bem como sobre os achados apontados na revisão por pares do Grupo 07. A **Tabela 2A** consolida o rastreamento completo das correções aplicadas.
+
+**Tabela 2A:** Registro do retrabalho executado (Passo 5 de Fagan — Bloco Geral e Tarefa 1)
+
+| ID / Achado | Origem | Severidade | Artefato(s)-Alvo | Nova Versão | Status Pós-Rework |
+| :--- | :--- | :---: | :--- | :---: | :---: |
+| **`DEF-01`** | Autoinspeção G08 | Baixa | [guia-de-estilo.md](../../analise-requisitos/guia-de-estilo.md) (`GE-G10`) | `v2.2` *(mantida)* | ✅ **Conforme (Já verificado)** |
+| **`DEF-03`** (`PG-09`, `DG-08`) | Autoinspeção G08 | Média | [ata3.md](../../atas/ata3.md) | `v1.2` | ✅ **Corrigido** |
+| **`DEF-04`** (`DG-01..03`, `DG-10..11`) | Autoinspeção G08 | Alta | [observacao-avaliador.md](../../design-avaliacao-desenvolvimento/observacao-avaliador.md), [planejamento-relato-tarefas.md](../../design-avaliacao-desenvolvimento/planejamento-relato-tarefas.md) | `v1.1` / `v1.1` | ✅ **Corrigido** |
+| **`DEF-05`** (`DG-04`, `IE3-08`, `IE3-13`) | Autoinspeção G08 | Média | 23 artefatos em `docs/` (créditos nominais em legendas de fonte) | Incremento semântico | ✅ **Corrigido** |
+| **`PR-01`** | Autoinspeção G08 | Média | [personas.md](../../analise-requisitos/personas.md) | `v1.4` | ✅ **Corrigido** |
+| **`PE-05/13`** | Revisão Grupo 07 | Média | [aspectos-eticos.md](../../analise-requisitos/aspectos-eticos.md) | `v1.3` | ✅ **Corrigido** |
+| **`PU-02..14`** | Revisão Grupo 07 | Média | [perfil-usuario.md](../../analise-requisitos/perfil-usuario.md) | `v2.3` | ✅ **Corrigido** |
+| **`CE-09..15`** | Revisão Grupo 07 | Média | [cenarios.md](../../analise-requisitos/cenarios.md) | `v1.4` | ✅ **Corrigido** |
+| **`PA-04/05/12/13/14/15`** | Revisão Grupo 07 | Alta | [planejamento-avaliacao.md](../../design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao.md) | `v1.4` | ✅ **Corrigido** |
+| **`RL-11/12/14/15`** | Revisão Grupo 07 | Alta | [planejamento-relato-resultados.md](../../design-avaliacao-desenvolvimento/nivel-3/planejamento-relato-resultados.md) | `v1.3` | ✅ **Corrigido** |
+| **`TP-01/02/05/07/10/11/15`** | Revisão Grupo 07 | Média | [teste-piloto.md](../../design-avaliacao-desenvolvimento/nivel-3/teste-piloto.md) | `v1.3` | ✅ **Corrigido** |
+| **`TU-03/12/14/15`** | Revisão Grupo 07 | Média | [relato-resultados.md](../../design-avaliacao-desenvolvimento/nivel-3/relato-resultados.md) | `v2.1` | ✅ **Corrigido** |
+
+_Legenda de siglas: `DEF` (Defeito Aberto), `G08` (Grupo 08), `PR` (Personas), `PE` (Aspectos Éticos), `PU` (Perfil de Usuário), `CE` (Cenários), `PA` (Planejamento da Avaliação Nível 3), `RL` (Planejamento do Relato Nível 3), `TP` (Teste-Piloto Nível 3) e `TU` (Relato de Resultados Nível 3)._  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+> **Nota Metodológica sobre a Fase 6 (Acompanhamento / *Follow-up*):**  
+> Em razão do prazo oficial de encerramento da disciplina (`30/11/2026`), foi realizada a verificação editorial, de consistência documental e de integridade de hiperligações sobre os artefatos remediados do Grupo 08. Contudo, um novo ciclo completo de reinspeção formal em vídeo e o acompanhamento formal das correções nos grupos pares (`Grupo 07` e `Grupo 01`) não puderam ser executados e publicados dentro da janela do semestre letivo, permanecendo formalmente delimitados como atividade futura de *follow-up* (*Fagan, 1976; Wiegers, 2002*).
+
 ---
 
 ## 4. Registro Audiovisual da Autoinspeção (Fase 4 de Fagan)
@@ -145,6 +172,7 @@ A **Tabela 4** documenta o histórico de versões desta página modular.
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 24/11/2026 | Criação da página modular dedicada à autoinspeção da Tarefa 1 (`CF01`) e Bloco Geral, estruturando papéis de Fagan, artefatos auditados e defeitos pré-rework. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.1` | 28/11/2026 | Registro do vídeo oficial da Fase 4 de Fagan (`bTO_ZKRyQnY`, 27/11/2026, `42:08`), inclusão do player incorporado e da tabela de capítulos com hiperlinks diretos para as 16 listas (`Tabela 3A`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.2` | 29/11/2026 | Inclusão da Seção 3.3 com o registro do retrabalho da Fase 5 (`Tabela 2A`, cobrindo `DEF-01`, `DEF-03..05`, `PR-01` e achados `PE/PU/CE/PA/RL/TP/TU` do Grupo 07) e da Nota Metodológica delimitando a Fase 6 (*Follow-up*) perante o encerramento do semestre (`30/11/2026`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
 _Legenda de siglas: `CF01` (Caso/Fluxo Funcional 01)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -158,6 +186,8 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 [2] FAGAN, Michael E. Design and code inspections to reduce errors in program development. *IBM Systems Journal*, v. 15, n. 3, p. 182-211, 1976.
 
 [3] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador (FGA0173)*. Brasília: Universidade de Brasília, Faculdade UnB Gama (FGA), 2026.
+
+[4] WIEGERS, Karl E. *Peer Reviews in Software: A Practical Guide*. Boston: Addison-Wesley, 2002.
 
 ---
 
