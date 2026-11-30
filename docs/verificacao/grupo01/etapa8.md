@@ -235,7 +235,7 @@ A **Tabela 3B** centraliza as três gravações individuais conduzidas pelos int
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (João Paulo: `Agendamento com Coordenador`) | 29/11/2026 (47:06) | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (AnF4fOPFRJw)](https://youtu.be/AnF4fOPFRJw) | 16 capítulos (Listas 00 a 15) abaixo |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (Evellyn Rocha: `Realizar e Entregar Atividade`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
-| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (Lucas Sales: `Comunicação entre Usuários`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
+| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (Lucas Sales: `Comunicação entre Usuários`) | 30/11/2026 (14:42) | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (A43-3t5ugoc)](https://youtu.be/A43-3t5ugoc) | 16 capítulos (Listas 00 a 15) abaixo (Tabela 3D) |
 
 _Legenda de siglas: `G01` (Grupo 01) e `T1–T3` (Tarefas Individuais 1 a 3)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -269,6 +269,35 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 _Legenda de siglas: `T1` (Tarefa Individual 1: João Paulo), `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `SWEBOK` (Software Engineering Body of Knowledge), `IHC` (Interação Humano-Computador), `HTA` (Hierarchical Task Analysis) e `CTT` (ConcurTaskTrees)._  
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; margin: 1.2rem 0;">
+  <iframe src="https://www.youtube.com/embed/A43-3t5ugoc" title="Inspeção Individual Fase 4 de Fagan (Grupo 01: Tarefa 3 — Lucas Sales) — Edvaldo Soares" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+**Tabela 3D:** Índice de capítulos e hiperlinks diretos por lista de verificação (`00` a `15`) (Tarefa 3: Lucas Sales)
+
+| Marcação | Capítulo / Lista Inspecionada | Escopo na Gravação | Link Direto (YouTube) | Seção neste Relatório |
+| :---: | :--- | :--- | :--- | :--- |
+| `00:00` | Abertura e Contextualização | Apresentação da Fase 4 e escopo auditado | [:material-youtube: Assistir (`00:00`)](https://youtu.be/A43-3t5ugoc?t=0m00s) | [Seção 3.1](#31-registro-audiovisual-das-3-inspecoes-individuais-fase-4-de-fagan) |
+| `01:00` | Lista 00: Plano de Ensino, Governança Geral e Entrega 1 | T3 (Lucas Sales) | [:material-youtube: Assistir (`01:00`)](https://youtu.be/A43-3t5ugoc?t=1m00s) | [Lista 00](#lista-00) |
+| `01:50` | Lista 01: Storyboard (Nível 1) | T3 (Lucas Sales) | [:material-youtube: Assistir (`01:50`)](https://youtu.be/A43-3t5ugoc?t=1m50s) | [Lista 01](#lista-01) |
+| `02:40` | Lista 02: Cenários de Interação | T3 (Lucas Sales) | [:material-youtube: Assistir (`02:40`)](https://youtu.be/A43-3t5ugoc?t=2m40s) | [Lista 02](#lista-02) |
+| `03:40` | Lista 03: Perfil do Usuário, Coleta de Dados e Aspectos Éticos | T3 (Lucas Sales) | [:material-youtube: Assistir (`03:40`)](https://youtu.be/A43-3t5ugoc?t=3m40s) | [Lista 03](#lista-03) |
+| `04:30` | Lista 04: Planejamento da Avaliação (Framework DECIDE e 20 Questões) | T3 (Lucas Sales) | [:material-youtube: Assistir (`04:30`)](https://youtu.be/A43-3t5ugoc?t=4m30s) | [Lista 04](#lista-04) |
+| `05:35` | Lista 05: Fundamentos de Teste e Qualidade (SWEBOK v4 Cap. 04) | T3 (Lucas Sales) | [:material-youtube: Assistir (`05:35`)](https://youtu.be/A43-3t5ugoc?t=5m35s) | [Lista 05](#lista-05) |
+| `05:55` | Lista 06: Planejamento e Relato dos Resultados da Avaliação | T3 (Lucas Sales) | [:material-youtube: Assistir (`05:55`)](https://youtu.be/A43-3t5ugoc?t=5m55s) | [Lista 06](#lista-06) |
+| `06:40` | Lista 07: Métodos de Avaliação de IHC | T3 (Lucas Sales) | [:material-youtube: Assistir (`06:40`)](https://youtu.be/A43-3t5ugoc?t=6m40s) | [Lista 07](#lista-07) |
+| `07:25` | Lista 08: Elenco de Personas | T3 (Lucas Sales) | [:material-youtube: Assistir (`07:25`)](https://youtu.be/A43-3t5ugoc?t=7m25s) | [Lista 08](#lista-08) |
+| `08:03` | Lista 09: Personas (Construção e Atributos) | T3 (Lucas Sales) | [:material-youtube: Assistir (`08:03`)](https://youtu.be/A43-3t5ugoc?t=8m03s) | [Lista 09](#lista-09) |
+| `08:35` | Lista 10: Análise Hierárquica de Tarefas (HTA) | T3 (Lucas Sales) | [:material-youtube: Assistir (`08:35`)](https://youtu.be/A43-3t5ugoc?t=8m35s) | [Lista 10](#lista-10) |
+| `09:05` | Lista 11: Árvores de Tarefas Concorrentes (CTT) | T3 (Lucas Sales) | [:material-youtube: Assistir (`09:05`)](https://youtu.be/A43-3t5ugoc?t=9m05s) | [Lista 11](#lista-11) |
+| `09:40` | Lista 12: Protótipo de Papel (Nível 2) | T3 (Lucas Sales) | [:material-youtube: Assistir (`09:40`)](https://youtu.be/A43-3t5ugoc?t=9m40s) | [Lista 12](#lista-12) |
+| `10:50` | Lista 13: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo | T3 (Lucas Sales) | [:material-youtube: Assistir (`10:50`)](https://youtu.be/A43-3t5ugoc?t=10m50s) | [Lista 13](#lista-13) |
+| `11:55` | Lista 14: Protótipo de Alta Fidelidade (Nível 3) | T3 (Lucas Sales) | [:material-youtube: Assistir (`11:55`)](https://youtu.be/A43-3t5ugoc?t=11m55s) | [Lista 14](#lista-14) |
+| `13:10` | Lista 15: Verificação, Validação e Inspeção Formal de Fagan | T3 (Lucas Sales) | [:material-youtube: Assistir (`13:10`)](https://youtu.be/A43-3t5ugoc?t=13m10s) | [Lista 15](#lista-15) |
+
+_Legenda de siglas: `T3` (Tarefa Individual 3: Lucas Sales), `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `SWEBOK` (Software Engineering Body of Knowledge), `IHC` (Interação Humano-Computador), `HTA` (Hierarchical Task Analysis) e `CTT` (ConcurTaskTrees)._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, 2026._
+
 ---
 
 ## 4. Diagnóstico Executivo do Repositório e das 3 Tarefas Individuais Ativas (commit `1d3c8f7`)
@@ -294,6 +323,7 @@ _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/00-plano-ensino-geral.md`](../listas/00-plano-ensino-geral.md) — **Versão `v1.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 00 (00:35)](https://youtu.be/AnF4fOPFRJw?t=0m35s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 00 (01:00)](https://youtu.be/A43-3t5ugoc?t=1m00s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -335,6 +365,7 @@ _Legenda de siglas: `PG` (Planejamento Geral), `DG` (Desenvolvimento e Governan�
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/01-storyboard.md`](../listas/01-storyboard.md) — **Versão `v2.0`** (`24` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 01 (05:48)](https://youtu.be/AnF4fOPFRJw?t=5m48s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 01 (01:50)](https://youtu.be/A43-3t5ugoc?t=1m50s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -378,6 +409,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `SB` (Storyboard), `STB`
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/02-cenarios.md`](../listas/02-cenarios.md) — **Versão `v2.1`** (`20` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 02 (09:38)](https://youtu.be/AnF4fOPFRJw?t=9m38s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 02 (02:40)](https://youtu.be/A43-3t5ugoc?t=2m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -417,6 +449,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `CN` (Cenários) e `CN-G
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/03-perfil-usuario.md`](../listas/03-perfil-usuario.md) — **Versão `v2.2`** (`98` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 03 (12:25)](https://youtu.be/AnF4fOPFRJw?t=12m25s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 03 (03:40)](https://youtu.be/A43-3t5ugoc?t=3m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -534,6 +567,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `PU` (Perfil do Usuário
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/04-planejamento-decide.md`](../listas/04-planejamento-decide.md) — **Versão `v2.2`** (`55` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 04 (16:59)](https://youtu.be/AnF4fOPFRJw?t=16m59s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 04 (04:30)](https://youtu.be/A43-3t5ugoc?t=4m30s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -608,6 +642,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `DEC` (Framework DECIDE)
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/05-swebok.md`](../listas/05-swebok.md) — **Versão `v2.1`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 05 (20:45)](https://youtu.be/AnF4fOPFRJw?t=20m45s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 05 (05:35)](https://youtu.be/A43-3t5ugoc?t=5m35s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -637,6 +672,7 @@ _Legenda de siglas: `SW` (SWEBOK: Software Engineering Body of Knowledge)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/06-resultado-avaliacao.md`](../listas/06-resultado-avaliacao.md) — **Versão `v1.1`** (`11` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 06 (21:12)](https://youtu.be/AnF4fOPFRJw?t=21m12s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 06 (05:55)](https://youtu.be/A43-3t5ugoc?t=5m55s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -667,6 +703,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `RA` (Relato da Avaliaç
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/07-metodos-avaliacao.md`](../listas/07-metodos-avaliacao.md) — **Versão `v2.1`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 07 (23:21)](https://youtu.be/AnF4fOPFRJw?t=23m21s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 07 (06:40)](https://youtu.be/A43-3t5ugoc?t=6m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -708,6 +745,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `MA` (Métodos de Avalia
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/08-elenco-personas.md`](../listas/08-elenco-personas.md) — **Versão `v2.0`** (`7` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 08 (26:28)](https://youtu.be/AnF4fOPFRJw?t=26m28s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 08 (07:25)](https://youtu.be/A43-3t5ugoc?t=7m25s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -734,6 +772,7 @@ _Legenda de siglas: `EP` (Elenco de Personas)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/09-personas.md`](../listas/09-personas.md) — **Versão `v2.0`** (`14` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 09 (27:18)](https://youtu.be/AnF4fOPFRJw?t=27m18s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 09 (08:03)](https://youtu.be/A43-3t5ugoc?t=8m03s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -767,6 +806,7 @@ _Legenda de siglas: `PR` (Personas: Construção e Atributos)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/10-hta.md`](../listas/10-hta.md) — **Versão `v2.1`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 10 (29:14)](https://youtu.be/AnF4fOPFRJw?t=29m14s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 10 (08:35)](https://youtu.be/A43-3t5ugoc?t=8m35s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -799,6 +839,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2) e `HTA` (Hierarchical Tas
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/11-ctt.md`](../listas/11-ctt.md) — **Versão `v2.0`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 11 (30:41)](https://youtu.be/AnF4fOPFRJw?t=30m41s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 11 (09:05)](https://youtu.be/A43-3t5ugoc?t=9m05s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -828,6 +869,7 @@ _Legenda de siglas: `CTT` (ConcurTaskTrees / Árvores de Tarefas Concorrentes), 
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/12-prototipo-papel.md`](../listas/12-prototipo-papel.md) — **Versão `v2.2`** (`32` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 12 (32:12)](https://youtu.be/AnF4fOPFRJw?t=32m12s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 12 (09:40)](https://youtu.be/A43-3t5ugoc?t=9m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -879,6 +921,7 @@ _Legenda de siglas: `PP` (Protótipo de Papel), `PP-G` (Protótipo de Papel: Cri
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/13-requisitos-plataforma-guia.md`](../listas/13-requisitos-plataforma-guia.md) — **Versão `v2.0`** (`41` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 13 (36:51)](https://youtu.be/AnF4fOPFRJw?t=36m51s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 13 (10:50)](https://youtu.be/A43-3t5ugoc?t=10m50s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -939,6 +982,7 @@ _Legenda de siglas: `PE-E2/E3` (Plano de Ensino: Etapas 2 e 3), `IE3` (Itens da 
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/14-alta-fidelidade.md`](../listas/14-alta-fidelidade.md) — **Versão `v2.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 14 (43:02)](https://youtu.be/AnF4fOPFRJw?t=43m02s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 14 (11:55)](https://youtu.be/A43-3t5ugoc?t=11m55s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -980,6 +1024,7 @@ _Legenda de siglas: `PE-E6-E7` (Plano de Ensino: Etapas 6 e 7), `AF` (Alta Fidel
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/15-fundamentos-vv-fagan.md`](../listas/15-fundamentos-vv-fagan.md) — **Versão `v1.0`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 João Paulo):** [:material-youtube: Assistir trecho da Lista 15 (46:25)](https://youtu.be/AnF4fOPFRJw?t=46m25s)
+- **Vídeo da Inspeção (Fase 4, T3 Lucas Sales — Edvaldo):** [:material-youtube: Assistir trecho da Lista 15 (13:10)](https://youtu.be/A43-3t5ugoc?t=13m10s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -1070,6 +1115,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 | `1.0` | 22/11/2026 | Elaboração do relatório formal de inspeção global da Etapa 8 do Grupo 01 (commit `1d3c8f7`), aplicando os 414 itens das 16 listas de verificação (`v1.0` a `v2.2`, Catálogo `v1.2/v1.3` (commit `a4d176d`)) sobre o Bloco Geral e as 4 Tarefas Individuais (João Paulo, Evellyn, Lucas Sales após encerramento da 4ª integrante na Etapa 2), e publicação do PDF `Grupo08InspecaoGrupo01Etapa8MicrosoftTeams.pdf`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.1` | 24/11/2026 | Remoção da frente individual da 4ª integrante (encerrada após a Etapa 2), inclusão da matriz de papéis e 6 fases de Fagan (1976), inventário e versão semântica dos artefatos do Grupo 01, coluna `Artefato (Versão) e Link Direto` para o GitPages, justificativas explícitas em todos os 414 itens e registro das 3 gravações individuais. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 29/11/2026 | Incorporação da gravação da Fase 4 de Fagan (Bloco Geral e Tarefa 1 João Paulo, vídeo `AnF4fOPFRJw`, 47:06), incorporação do player `<iframe>`, inclusão da Tabela 3C com 17 marcações de tempo, inserção dos links diretos por capítulo nas Listas 00 a 15 e recálculo das métricas após validação ao vivo dos itens `PG-08`, `CN-G04`, `PR-04`, `PR-05` e `PE-E3-15`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.3` | 30/11/2026 | Incorporação da gravação da Fase 4 de Fagan da Tarefa 3 (Lucas Sales, vídeo `A43-3t5ugoc`, `14:42`) conduzida por Edvaldo Soares Brasileiro Filho, inclusão do player `<iframe>`, Tabela 3D com 17 marcações de tempo e links diretos por capítulo nas Listas `00` a `15`. | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

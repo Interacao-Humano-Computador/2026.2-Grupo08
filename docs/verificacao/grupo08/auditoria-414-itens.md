@@ -132,6 +132,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 - **Lista de Referência:** [`docs/verificacao/listas/00-plano-ensino-geral.md`](../listas/00-plano-ensino-geral.md) — **Versão `v1.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 00 (00:42)](https://youtu.be/bTO_ZKRyQnY?t=0m42s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 00 (00:30)](https://youtu.be/fhSPEVU0mYI?t=0m30s)
 
 
 
@@ -171,6 +172,7 @@ _Legenda de siglas: `PG` (Planejamento Geral), `DG` (Desenvolvimento e Governan�
 
 - **Lista de Referência:** [`docs/verificacao/listas/01-storyboard.md`](../listas/01-storyboard.md) — **Versão `v2.0`** (`24` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 01 (12:04)](https://youtu.be/bTO_ZKRyQnY?t=12m04s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 01 (01:30)](https://youtu.be/fhSPEVU0mYI?t=1m30s)
 
 
 
@@ -212,6 +214,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `SB` (Storyboard), `STB`
 
 - **Lista de Referência:** [`docs/verificacao/listas/02-cenarios.md`](../listas/02-cenarios.md) — **Versão `v2.1`** (`20` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 02 (18:02)](https://youtu.be/bTO_ZKRyQnY?t=18m02s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 02 (03:00)](https://youtu.be/fhSPEVU0mYI?t=3m00s)
 
 
 
@@ -249,6 +252,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `CN` (Cenários) e `CN-G
 
 - **Lista de Referência:** [`docs/verificacao/listas/03-perfil-usuario.md`](../listas/03-perfil-usuario.md) — **Versão `v2.2`** (`98` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 03 (23:49)](https://youtu.be/bTO_ZKRyQnY?t=23m49s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 03 (04:13)](https://youtu.be/fhSPEVU0mYI?t=4m13s)
 
 
 
@@ -364,6 +368,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `PU` (Perfil do Usuário
 
 - **Lista de Referência:** [`docs/verificacao/listas/04-planejamento-decide.md`](../listas/04-planejamento-decide.md) — **Versão `v2.2`** (`55` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 04 (32:22)](https://youtu.be/bTO_ZKRyQnY?t=32m22s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 04 (05:40)](https://youtu.be/fhSPEVU0mYI?t=5m40s)
 
 
 
@@ -436,6 +441,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `DEC` (Framework DECIDE)
 
 - **Lista de Referência:** [`docs/verificacao/listas/05-swebok.md`](../listas/05-swebok.md) — **Versão `v2.1`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 05 (34:04)](https://youtu.be/bTO_ZKRyQnY?t=34m04s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 05 (07:00)](https://youtu.be/fhSPEVU0mYI?t=7m00s)
 
 
 
@@ -463,6 +469,7 @@ _Legenda de siglas: `SW` (SWEBOK: Software Engineering Body of Knowledge)._
 
 - **Lista de Referência:** [`docs/verificacao/listas/06-resultado-avaliacao.md`](../listas/06-resultado-avaliacao.md) — **Versão `v1.1`** (`11` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 06 (34:32)](https://youtu.be/bTO_ZKRyQnY?t=34m32s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 06 (07:40)](https://youtu.be/fhSPEVU0mYI?t=7m40s)
 
 
 
@@ -491,6 +498,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `RA` (Relato da Avaliaç
 
 - **Lista de Referência:** [`docs/verificacao/listas/07-metodos-avaliacao.md`](../listas/07-metodos-avaliacao.md) — **Versão `v2.1`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 07 (35:15)](https://youtu.be/bTO_ZKRyQnY?t=35m15s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 07 (08:50)](https://youtu.be/fhSPEVU0mYI?t=8m50s)
 
 
 
@@ -530,6 +538,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `MA` (Métodos de Avalia
 
 - **Lista de Referência:** [`docs/verificacao/listas/08-elenco-personas.md`](../listas/08-elenco-personas.md) — **Versão `v2.0`** (`7` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 08 (35:27)](https://youtu.be/bTO_ZKRyQnY?t=35m27s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 08 (09:20)](https://youtu.be/fhSPEVU0mYI?t=9m20s)
 
 
 
@@ -554,6 +563,7 @@ _Legenda de siglas: `EP` (Elenco de Personas)._
 
 - **Lista de Referência:** [`docs/verificacao/listas/09-personas.md`](../listas/09-personas.md) — **Versão `v2.0`** (`14` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 09 (36:06)](https://youtu.be/bTO_ZKRyQnY?t=36m06s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 09 (10:00)](https://youtu.be/fhSPEVU0mYI?t=10m00s)
 
 
 
@@ -585,6 +595,7 @@ _Legenda de siglas: `PR` (Personas: Construção e Atributos)._
 
 - **Lista de Referência:** [`docs/verificacao/listas/10-hta.md`](../listas/10-hta.md) — **Versão `v2.1`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 10 (37:05)](https://youtu.be/bTO_ZKRyQnY?t=37m05s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 10 (10:50)](https://youtu.be/fhSPEVU0mYI?t=10m50s)
 
 
 
@@ -615,6 +626,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2) e `HTA` (Hierarchical Tas
 
 - **Lista de Referência:** [`docs/verificacao/listas/11-ctt.md`](../listas/11-ctt.md) — **Versão `v2.0`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 11 (37:33)](https://youtu.be/bTO_ZKRyQnY?t=37m33s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 11 (11:15)](https://youtu.be/fhSPEVU0mYI?t=11m15s)
 
 
 
@@ -642,6 +654,7 @@ _Legenda de siglas: `CTT` (ConcurTaskTrees / Árvores de Tarefas Concorrentes), 
 
 - **Lista de Referência:** [`docs/verificacao/listas/12-prototipo-papel.md`](../listas/12-prototipo-papel.md) — **Versão `v2.2`** (`32` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 12 (37:40)](https://youtu.be/bTO_ZKRyQnY?t=37m40s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 12 (12:00)](https://youtu.be/fhSPEVU0mYI?t=12m00s)
 
 
 
@@ -691,6 +704,7 @@ _Legenda de siglas: `PP` (Protótipo de Papel), `PP-G` (Protótipo de Papel: Cri
 
 - **Lista de Referência:** [`docs/verificacao/listas/13-requisitos-plataforma-guia.md`](../listas/13-requisitos-plataforma-guia.md) — **Versão `v2.0`** (`41` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 13 (38:37)](https://youtu.be/bTO_ZKRyQnY?t=38m37s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 13 (13:00)](https://youtu.be/fhSPEVU0mYI?t=13m00s)
 
 
 
@@ -749,6 +763,7 @@ _Legenda de siglas: `PE-E2/E3` (Plano de Ensino: Etapas 2 e 3), `IE3` (Itens da 
 
 - **Lista de Referência:** [`docs/verificacao/listas/14-alta-fidelidade.md`](../listas/14-alta-fidelidade.md) — **Versão `v2.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 14 (40:07)](https://youtu.be/bTO_ZKRyQnY?t=40m07s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 14 (14:10)](https://youtu.be/fhSPEVU0mYI?t=14m10s)
 
 
 
@@ -788,6 +803,7 @@ _Legenda de siglas: `PE-E6-E7` (Plano de Ensino: Etapas 6 e 7), `AF` (Alta Fidel
 
 - **Lista de Referência:** [`docs/verificacao/listas/15-fundamentos-vv-fagan.md`](../listas/15-fundamentos-vv-fagan.md) — **Versão `v1.0`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Autoinspeção (Fase 4, Bloco Geral + Tarefa 1):** [:material-youtube: Assistir trecho da Lista 15 (41:46)](https://youtu.be/bTO_ZKRyQnY?t=41m46s)
+- **Vídeo da Autoinspeção (Fase 4, Tarefa 3 — Edvaldo):** [:material-youtube: Assistir trecho da Lista 15 (15:25)](https://youtu.be/fhSPEVU0mYI?t=15m25s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -863,6 +879,7 @@ A **Tabela 17** documenta o histórico de versões deste artefato.
 | `7.0` | 24/11/2026 | Extração modular da Auditoria Multi-Escopo (`414 itens` nas 16 Listas) para página dedicada em `docs/verificacao/grupo08/auditoria-414-itens.md`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `7.1` | 24/11/2026 | Inclusão da coluna `Artefato (Versão) e Link Direto` (URLs do GitPages), justificativas explícitas para todos os status (incluindo `N/A`), legendas de siglas abaixo de cada tabela e correção factual de `GE-G10` para Conforme. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `7.2` | 28/11/2026 | Padronização da numeração sequencial das seções (`1`–`6`), compactação visual das tabelas de auditoria e inclusão de hiperligações diretas para os trechos do vídeo de autoinspeção da Fase 4 (Listas `00`–`15`, `bTO_ZKRyQnY`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `7.3` | 30/11/2026 | Inclusão das hiperligações diretas (capítulos `00`–`15`) para o vídeo oficial de autoinspeção da Fase 4 da Tarefa 3 (`CF03`) gravado por Edvaldo Soares Brasileiro Filho (`fhSPEVU0mYI`, `16:11`). | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 
 _Legenda de siglas: `RW` (Rework / Retrabalho), `DEF` (Defeito Aberto), `IA` (Inteligência Artificial), `PDF` (Portable Document Format), `N/A` (Não Aplicável) e `GE` (Guia de Estilo)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._  

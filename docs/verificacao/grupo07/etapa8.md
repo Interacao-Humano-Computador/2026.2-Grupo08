@@ -239,7 +239,7 @@ A **Tabela 3B** centraliza as três gravações individuais conduzidas pelos int
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Bloco Geral + Tarefa 1 (Arthur Carvalho: `TAR-05 / SB-03`) | `29/11/2026 (52:03)` | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (bZ7z7KnKq4E)](https://youtu.be/bZ7z7KnKq4E) | 16 capítulos (Listas 00 a 15) abaixo |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (Daniel Batista: `TAR-01`) + Tarefa 4 (Pedro Rocha: `TAR-04`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
-| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (Leonardo Lopes: `TAR-08 / SB-04`) | *A preencher pós-gravação* | 🔄 **Em preparação** | *A vincular após gravação* | *Deep links para Listas 00 a 15* |
+| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Tarefa 3 (Leonardo Lopes: `TAR-08 / SB-04`) | `30/11/2026 (14:11)` | ✅ **Gravado (Fase 4)** | [:material-youtube: Assistir no YouTube (fPrKip7Ow2s)](https://youtu.be/fPrKip7Ow2s) | 16 capítulos (Listas 00 a 15) abaixo (Tabela 3D) |
 
 _Legenda de siglas: `TAR` (Tarefa), `SB` (Storyboard)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
@@ -275,6 +275,37 @@ A **Tabela 3C** apresenta os capítulos e os hiperlinks diretos por lista de ver
 _Legenda de siglas: `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `SWEBOK` (Software Engineering Body of Knowledge), `IHC` (Interação Humano-Computador), `HTA` (Análise Hierárquica de Tarefas) e `CTT` (Árvores de Tarefas Concorrentes)._  
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; margin: 1.25rem 0;">
+  <iframe src="https://www.youtube.com/embed/fPrKip7Ow2s" title="Inspeção Formal da Etapa 8 (Fase 4 de Fagan): Grupo 07 (PCI Concursos), Tarefa 3 (Leonardo Lopes) — Edvaldo Soares" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+</div>
+
+A **Tabela 3D** apresenta os capítulos e os hiperlinks diretos por lista de verificação (`00` a `15`) referentes à gravação da Tarefa 3 (Leonardo Lopes).
+
+**Tabela 3D:** Índice de capítulos e hiperlinks diretos por lista de verificação (`00` a `15`), Tarefa 3 (Leonardo Lopes)
+
+| Tempo | Capítulo / Escopo Inspecionado | Link Direto no YouTube |
+| :---: | :--- | :--- |
+| `00:00` | Abertura e Contextualização | [:material-youtube: Assistir (`00:00`)](https://youtu.be/fPrKip7Ow2s?t=0m00s) |
+| `00:40` | Lista 00: Plano de Ensino, Governança Geral e Entrega 1 | [:material-youtube: Assistir (`00:40`)](https://youtu.be/fPrKip7Ow2s?t=0m40s) |
+| `01:35` | Lista 01: Storyboard (Nível 1) | [:material-youtube: Assistir (`01:35`)](https://youtu.be/fPrKip7Ow2s?t=1m35s) |
+| `02:30` | Lista 02: Cenários de Interação | [:material-youtube: Assistir (`02:30`)](https://youtu.be/fPrKip7Ow2s?t=2m30s) |
+| `03:23` | Lista 03: Perfil do Usuário, Coleta de Dados e Aspectos Éticos | [:material-youtube: Assistir (`03:23`)](https://youtu.be/fPrKip7Ow2s?t=3m23s) |
+| `04:40` | Lista 04: Planejamento da Avaliação (Framework DECIDE e 20 Questões) | [:material-youtube: Assistir (`04:40`)](https://youtu.be/fPrKip7Ow2s?t=4m40s) |
+| `05:25` | Lista 05: Fundamentos de Teste e Qualidade (SWEBOK v4 Cap. 04) | [:material-youtube: Assistir (`05:25`)](https://youtu.be/fPrKip7Ow2s?t=5m25s) |
+| `05:55` | Lista 06: Planejamento e Relato dos Resultados da Avaliação | [:material-youtube: Assistir (`05:55`)](https://youtu.be/fPrKip7Ow2s?t=5m55s) |
+| `06:50` | Lista 07: Métodos de Avaliação de IHC | [:material-youtube: Assistir (`06:50`)](https://youtu.be/fPrKip7Ow2s?t=6m50s) |
+| `07:48` | Lista 08: Elenco de Personas | [:material-youtube: Assistir (`07:48`)](https://youtu.be/fPrKip7Ow2s?t=7m48s) |
+| `08:41` | Lista 09: Personas (Construção e Atributos) | [:material-youtube: Assistir (`08:41`)](https://youtu.be/fPrKip7Ow2s?t=8m41s) |
+| `09:05` | Lista 10: Análise Hierárquica de Tarefas (HTA) | [:material-youtube: Assistir (`09:05`)](https://youtu.be/fPrKip7Ow2s?t=9m05s) |
+| `09:25` | Lista 11: Árvores de Tarefas Concorrentes (CTT) | [:material-youtube: Assistir (`09:25`)](https://youtu.be/fPrKip7Ow2s?t=9m25s) |
+| `09:45` | Lista 12: Protótipo de Papel (Nível 2) | [:material-youtube: Assistir (`09:45`)](https://youtu.be/fPrKip7Ow2s?t=9m45s) |
+| `10:46` | Lista 13: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo | [:material-youtube: Assistir (`10:46`)](https://youtu.be/fPrKip7Ow2s?t=10m46s) |
+| `11:45` | Lista 14: Protótipo de Alta Fidelidade (Nível 3) | [:material-youtube: Assistir (`11:45`)](https://youtu.be/fPrKip7Ow2s?t=11m45s) |
+| `13:05` | Lista 15: Verificação, Validação e Inspeção Formal de Fagan | [:material-youtube: Assistir (`13:05`)](https://youtu.be/fPrKip7Ow2s?t=13m05s) |
+
+_Legenda de siglas: `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `SWEBOK` (Software Engineering Body of Knowledge), `IHC` (Interação Humano-Computador), `HTA` (Análise Hierárquica de Tarefas) e `CTT` (Árvores de Tarefas Concorrentes)._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, 2026._
+
 ---
 
 ## 4. Diagnóstico Executivo do Repositório e das 4 Tarefas Individuais (commit `12913da`)
@@ -302,6 +333,7 @@ _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/00-plano-ensino-geral.md`](../listas/00-plano-ensino-geral.md) — **Versão `v1.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 00 (00:40)](https://youtu.be/bZ7z7KnKq4E?t=0m40s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 00 (00:40)](https://youtu.be/fPrKip7Ow2s?t=0m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -343,6 +375,7 @@ _Legenda de siglas: `PG` (Planejamento Geral), `DG` (Desenvolvimento e Governan�
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/01-storyboard.md`](../listas/01-storyboard.md) — **Versão `v2.0`** (`24` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 01 (08:42)](https://youtu.be/bZ7z7KnKq4E?t=8m42s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 01 (01:35)](https://youtu.be/fPrKip7Ow2s?t=1m35s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -386,6 +419,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `SB` (Storyboard), `STB`
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/02-cenarios.md`](../listas/02-cenarios.md) — **Versão `v2.1`** (`20` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 02 (15:31)](https://youtu.be/bZ7z7KnKq4E?t=15m31s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 02 (02:30)](https://youtu.be/fPrKip7Ow2s?t=2m30s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -425,6 +459,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `CN` (Cenários) e `CN-G
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/03-perfil-usuario.md`](../listas/03-perfil-usuario.md) — **Versão `v2.2`** (`98` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 03 (21:12)](https://youtu.be/bZ7z7KnKq4E?t=21m12s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 03 (03:23)](https://youtu.be/fPrKip7Ow2s?t=3m23s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -542,6 +577,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2), `PU` (Perfil do Usuário
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/04-planejamento-decide.md`](../listas/04-planejamento-decide.md) — **Versão `v2.2`** (`55` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 04 (27:11)](https://youtu.be/bZ7z7KnKq4E?t=27m11s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 04 (04:40)](https://youtu.be/fPrKip7Ow2s?t=4m40s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -616,6 +652,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `DEC` (Framework DECIDE)
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/05-swebok.md`](../listas/05-swebok.md) — **Versão `v2.1`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 05 (31:31)](https://youtu.be/bZ7z7KnKq4E?t=31m31s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 05 (05:25)](https://youtu.be/fPrKip7Ow2s?t=5m25s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -645,6 +682,7 @@ _Legenda de siglas: `SW` (SWEBOK: Software Engineering Body of Knowledge)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/06-resultado-avaliacao.md`](../listas/06-resultado-avaliacao.md) — **Versão `v1.1`** (`11` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 06 (32:01)](https://youtu.be/bZ7z7KnKq4E?t=32m01s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 06 (05:55)](https://youtu.be/fPrKip7Ow2s?t=5m55s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -675,6 +713,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `RA` (Relato da Avaliaç
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/07-metodos-avaliacao.md`](../listas/07-metodos-avaliacao.md) — **Versão `v2.1`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 07 (33:31)](https://youtu.be/bZ7z7KnKq4E?t=33m31s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 07 (06:50)](https://youtu.be/fPrKip7Ow2s?t=6m50s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -716,6 +755,7 @@ _Legenda de siglas: `PE-E4` (Plano de Ensino: Etapa 4), `MA` (Métodos de Avalia
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/08-elenco-personas.md`](../listas/08-elenco-personas.md) — **Versão `v2.0`** (`7` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 08 (35:28)](https://youtu.be/bZ7z7KnKq4E?t=35m28s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 08 (07:48)](https://youtu.be/fPrKip7Ow2s?t=7m48s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -742,6 +782,7 @@ _Legenda de siglas: `EP` (Elenco de Personas)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/09-personas.md`](../listas/09-personas.md) — **Versão `v2.0`** (`14` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 09 (36:30)](https://youtu.be/bZ7z7KnKq4E?t=36m30s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 09 (08:41)](https://youtu.be/fPrKip7Ow2s?t=8m41s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -775,6 +816,7 @@ _Legenda de siglas: `PR` (Personas: Construção e Atributos)._
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/10-hta.md`](../listas/10-hta.md) — **Versão `v2.1`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 10 (38:11)](https://youtu.be/bZ7z7KnKq4E?t=38m11s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 10 (09:05)](https://youtu.be/fPrKip7Ow2s?t=9m05s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -807,6 +849,7 @@ _Legenda de siglas: `PE-E2` (Plano de Ensino: Etapa 2) e `HTA` (Hierarchical Tas
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/11-ctt.md`](../listas/11-ctt.md) — **Versão `v2.0`** (`10` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 11 (39:37)](https://youtu.be/bZ7z7KnKq4E?t=39m37s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 11 (09:25)](https://youtu.be/fPrKip7Ow2s?t=9m25s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -836,6 +879,7 @@ _Legenda de siglas: `CTT` (ConcurTaskTrees / Árvores de Tarefas Concorrentes), 
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/12-prototipo-papel.md`](../listas/12-prototipo-papel.md) — **Versão `v2.2`** (`32` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 12 (40:24)](https://youtu.be/bZ7z7KnKq4E?t=40m24s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 12 (09:45)](https://youtu.be/fPrKip7Ow2s?t=9m45s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -887,6 +931,7 @@ _Legenda de siglas: `PP` (Protótipo de Papel), `PP-G` (Protótipo de Papel: Cri
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/13-requisitos-plataforma-guia.md`](../listas/13-requisitos-plataforma-guia.md) — **Versão `v2.0`** (`41` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 13 (44:17)](https://youtu.be/bZ7z7KnKq4E?t=44m17s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 13 (10:46)](https://youtu.be/fPrKip7Ow2s?t=10m46s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -947,6 +992,7 @@ _Legenda de siglas: `PE-E2/E3` (Plano de Ensino: Etapas 2 e 3), `IE3` (Itens da 
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/14-alta-fidelidade.md`](../listas/14-alta-fidelidade.md) — **Versão `v2.0`** (`22` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 14 (48:04)](https://youtu.be/bZ7z7KnKq4E?t=48m04s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 14 (11:45)](https://youtu.be/fPrKip7Ow2s?t=11m45s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -988,6 +1034,7 @@ _Legenda de siglas: `PE-E6-E7` (Plano de Ensino: Etapas 6 e 7), `AF` (Alta Fidel
 
 - **Arquivo da Lista Utilizada:** [`docs/verificacao/listas/15-fundamentos-vv-fagan.md`](../listas/15-fundamentos-vv-fagan.md) — **Versão `v1.0`** (`13` itens, commit `a4d176d`)
 - **Vídeo da Inspeção (Fase 4, Bloco Geral + T1 Arthur):** [:material-youtube: Assistir trecho da Lista 15 (50:42)](https://youtu.be/bZ7z7KnKq4E?t=50m42s)
+- **Vídeo da Inspeção (Fase 4, T3 Leonardo — Edvaldo):** [:material-youtube: Assistir trecho da Lista 15 (13:05)](https://youtu.be/fPrKip7Ow2s?t=13m05s)
 
 
 _Data/Hora da auditoria desta lista: `22/11/2026 23:30`._
@@ -1078,6 +1125,7 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 | `1.0` | 22/11/2026 | Elaboração do relatório formal de inspeção global da Etapa 8 do Grupo 07 (commit `12913da`), aplicando os 414 itens das 16 listas de verificação (`v1.0` a `v2.2`, Catálogo `v1.2/v1.3` (commit `a4d176d`)) sobre o Bloco Geral e as 4 Tarefas Individuais (Arthur, Daniel, Leonardo e Pedro), e publicação do PDF `Grupo08InspecaoGrupo07Etapa8PCIConcursos.pdf`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.1` | 24/11/2026 | Inclusão da matriz de papéis e 6 fases de Fagan (1976), tabela de inventário e versão semântica dos artefatos do Grupo 07, coluna `Artefato (Versão) e Link Direto` para o GitPages, justificativas explícitas em todos os 414 itens e registro das 3 gravações individuais. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 29/11/2026 | Inclusão do vídeo da Fase 4 de Fagan (`bZ7z7KnKq4E`, Bloco Geral + Tarefa 1 Arthur Carvalho, duração `52:03`), player incorporado, Tabela 3C com 17 capítulos e hiperlinks diretos nas 16 listas (`00` a `15`), além dos ajustes ao vivo nos itens `PU-25`, `GE-G05`, `GE-G09` e `AF-07`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.3` | 30/11/2026 | Inclusão do vídeo da Fase 4 de Fagan da Tarefa 3 (Leonardo Lopes: `TAR-08 / SB-04`) gravado por Edvaldo Soares Brasileiro Filho (`fPrKip7Ow2s`, duração `14:11`), player incorporado, Tabela 3D com 17 capítulos e hiperlinks diretos nas 16 listas (`00` a `15`). | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

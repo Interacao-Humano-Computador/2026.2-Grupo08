@@ -44,11 +44,14 @@ A **Tabela 2** consolida os resultados quantitativos reais obtidos no [Relatóri
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base em Grupo 08 (2026) e Sales (2026), 2026._
 
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
-    Os registros audiovisuais completos da Fase 4 de Fagan conduzidos na Etapa 8 estão disponíveis nos três vídeos oficiais:
+    Os registros audiovisuais da Fase 4 de Fagan conduzidos na Etapa 8 estão disponíveis nos vídeos oficiais por escopo:
 
-    - **Grupo 08 (Autoavaliação Global, [`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: trecho específico da Entrega 8 em [41:46](https://youtu.be/bTO_ZKRyQnY?t=41m46s).
-    - **Grupo 07 (Inspeção por Pares, [`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: auditoria completa das Entregas 2, 4 e 6.
-    - **Grupo 01 (Inspeção por Pares, [`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: auditoria completa das Entregas 3, 5 e 7.
+    - **Grupo 08 — Bloco Geral + Tarefa 1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: trecho específico da Entrega 8 em [41:46](https://youtu.be/bTO_ZKRyQnY?t=41m46s).
+    - **Grupo 08 — Tarefa 3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: trecho específico da Entrega 8 em [15:25](https://youtu.be/fhSPEVU0mYI?t=15m25s).
+    - **Grupo 07 — Bloco Geral + T1 Arthur ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: auditoria completa das Entregas 2, 4 e 6.
+    - **Grupo 07 — T3 Leonardo Lopes ([`fPrKip7Ow2s`, 14:11](https://youtu.be/fPrKip7Ow2s))**: inspeção completa da Tarefa 3 (`TAR-08 / SB-04`) nas Entregas 2, 4, 6 e 8 ([13:05](https://youtu.be/fPrKip7Ow2s?t=13m05s)).
+    - **Grupo 01 — Bloco Geral + T1 João Paulo ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: auditoria completa das Entregas 3, 5 e 7.
+    - **Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: inspeção completa da Tarefa 3 (`Comunicação entre Usuários`) nas Entregas 3, 5, 7 e 8 ([13:10](https://youtu.be/A43-3t5ugoc?t=13m10s)).
 
 ---
 
@@ -197,6 +200,7 @@ A **Tabela 8** registra o histórico evolutivo desta página de entrega.
 | `2.0` | 19/11/2026 | Reescrita estrutural completa aderente ao Plano de Ensino (*Sales, 2026, pp. 3–13*): atualização dos índices realistas da auditoria global (`70,1%` → `84,3%`, 134 critérios), inclusão da **Matriz Consolidada de Contribuição (Tabela 3)**, da **Matriz de Transparência e Governança de IA Generativa (Tabela 4)** e do **Quadro Consolidado de Vídeos e Heteroavaliações (Tabela 5)**, refletindo os retrabalhos `RW-01`–`RW-12` e defeitos abertos `DEF-01`–`DEF-06`. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 20/11/2026 | Integração do Catálogo de 16 Listas de Verificação por Artefato (Seção 6.1, Tabela 6) e inclusão da validação de governança `DG-01` a `DG-11` (Seção 6.2, Tabela 7). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.2` | 22/11/2026 | Incremento cumulativo do Catálogo de Listas com os critérios individuais de Gustavo Antonio (**+21 critérios novos**, **73 coautorias**, total consolidado de **394 critérios normativos + 20Q = 414 itens** e **246 figuras/prints** na Tabela 6). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `2.3` | 30/11/2026 | Incorporação dos 3 vídeos individuais da Fase 4 de Fagan gravados por Edvaldo Soares Brasileiro Filho (`fhSPEVU0mYI` — Grupo 08 `CF03`, `fPrKip7Ow2s` — Grupo 07 T3 e `A43-3t5ugoc` — Grupo 01 T3) no quadro de reavaliação global. | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

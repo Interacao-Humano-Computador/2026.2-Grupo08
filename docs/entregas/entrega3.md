@@ -19,8 +19,10 @@ A Entrega 3 corresponde à conclusão da fase de **Análise de Requisitos** do C
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
     Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
 
-    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [38:37](https://youtu.be/bTO_ZKRyQnY?t=38m37s).
-    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`: [36:51](https://youtu.be/AnF4fOPFRJw?t=36m51s)).
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [38:37](https://youtu.be/bTO_ZKRyQnY?t=38m37s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [13:00](https://youtu.be/fhSPEVU0mYI?t=13m00s).
+    - **Inspeção do Grupo 01 — Geral + T1 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`: [36:51](https://youtu.be/AnF4fOPFRJw?t=36m51s)).
+    - **Inspeção do Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`: [10:50](https://youtu.be/A43-3t5ugoc?t=10m50s)).
 
 ---
 
