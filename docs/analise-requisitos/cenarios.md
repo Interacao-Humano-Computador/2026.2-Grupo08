@@ -6,7 +6,9 @@
 | :--- | :--- | :---: | :--- |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Elaboração do Cenário 3: pesquisa e avaliação de discussão sobre Wi-Fi no Linux Mint](#cenario-3-pesquisa-avancada-por-filtros-e-solucao-aceita) | 05/10/2026 | Apoio do Codex (OpenAI) na estruturação e revisão textual; cenário baseado na Tarefa 3, sem dados de entrevistas. |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Autoria individual do Cenário 2 (Cadastro, Onboarding e Primeira Dúvida de Iniciante) e saneamento da matriz de rastreabilidade](#cenario-2-cadastro-onboarding-e-primeira-duvida-de-iniciante) | 19/11/2026 | Google Gemini (LLM): apoio na estruturação sintática em Markdown e padronização da tabela de elementos de Carroll; narrativa e decomposição concebidas pelo autor. |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Estruturação metodológica, fundamentação em Carroll e autoria individual do Cenário 1](#cenario-1-postagem-e-formatacao-de-duvida-tecnica-com-markdown-e-tags) | 26/09/2026 | Suporte na estruturação Markdown e tabelas |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Estruturação metodológica, fundamentação em Carroll e autoria individual do Cenário 1](#cenario-1-postagem-e-formatacao-de-duvida-tecnica-com-markdown-e-tags) | 29/11/2026 | Suporte na estruturação Markdown e tabelas |
+
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -42,7 +44,7 @@ Conforme detalhado na Tabela 1, a explicitação desses componentes impede que o
 
 ![Print do livro de IHC de Barbosa e Silva detalhando os elementos que compõem um cenário](../assets/referencias/cenarios_elementos_pg170.png)
 
-**Figura 1** — Trecho do livro de Barbosa e Silva detalhando os elementos constitutivos de um cenário.
+**Figura 1** — Trecho do livro de Barbosa e Silva detalhando os elementos constitutivos de um cenário. _Fonte: Barbosa et al. (2021, p. 170)._
 
 
 ---
@@ -72,6 +74,7 @@ A Tabela 2 demonstra a distribuição de escopo entre os três membros ativos da
 - **Autor Principal**: [Vinicius Silva Araruna](https://github.com/ViniciusA05)
 - **Revisor**: [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant)
 - **Persona Envolvida**: Lucas Mendonça (Persona Primária)
+- **Classificação Metodológica**: **Cenário de Problema + Cenário de Atividade/Interação** (*Rosson & Carroll, 2002*)
 
 ### Narrativa Textual do Cenário
 
@@ -79,13 +82,13 @@ A Tabela 2 demonstra a distribuição de escopo entre os três membros ativos da
 
 Após rodar o comando `audit2why` no terminal e analisar a documentação oficial da Red Hat por cerca de 40 minutos, Lucas percebe que se trata de uma interação complexa entre as políticas de segurança do Fedora imutável e a versão mais recente do runtime de contêineres. Sabendo que o Fórum Diolinux Plus possui uma comunidade ativa de usuários de distribuições Linux avançadas, Lucas decide recorrer à plataforma para compartilhar os detalhes técnicos do seu problema e pedir orientações.
 
-Lucas abre seu navegador Firefox e acessa a página inicial do Fórum Diolinux Plus. Como já está autenticado em sua conta nível 2 de confiança, ele pressiona o atalho de teclado `c` (ou clica no botão "+ Novo Tópico" situado no canto superior direito). Uma janela de composição de tópicos se expande no terço inferior da tela.
+Lucas abre seu navegador Firefox e acessa a página inicial do Fórum Diolinux Plus. Como já está autenticado em sua conta nível 2 de confiança, ele clica no botão "+ Novo Tópico" situado no canto superior direito. Uma janela de composição de tópicos se expande no terço inferior da tela.
 
 Lucas digita um título descritivo: *"SELinux bloqueando bind de porta não privilegiada em contêiner rootless no Fedora Silverblue 40"*. Imediatamente, o motor inteligente do Discourse processa as palavras-chave do título e exibe, no painel lateral de sugestões, uma lista com três tópicos existentes. Lucas lê rapidamente os três títulos sugeridos para garantir que sua dúvida não é uma duplicata exata. Constatando que os tópicos tratam de Fedora Workstation tradicional e não da arquitetura imutável Silverblue, ele decide prosseguir com a criação.
 
-No campo de seleção de categorias, Lucas clica e seleciona a categoria *"Desenvolvimento"*. Em seguida, clica no campo de tags e digita `fedora`, `docker` e `selinux`, associando a taxonomia exata para que especialistas no assunto encontrem seu tópico com facilidade.
+No campo de seleção de categorias, Lucas enfrenta um primeiro ponto de atrito da interface atual: diante de várias categorias próximas (como *"Desenvolvimento"*, *"Linux"* e *"Iniciantes"*), ele hesita por alguns segundos antes de selecionar *"Desenvolvimento"*. Em seguida, no campo de tags, a ausência de sugestões contextuais automáticas o obriga a testar termos manualmente até escolher `fedora`, `docker` e `selinux`.
 
-No corpo do texto, Lucas redige uma explicação clara do contexto e do hardware. Para documentar os logs de auditoria e o arquivo `Containerfile`, Lucas utiliza a sintaxe de blocos de código com cercas triplas de crase (```` ```bash ```` e ```` ```dockerfile ````), garantindo que as linhas de erro não sejam corrompidas e mantenham o realce sintático. Ele confere o painel de pré-visualização em tempo real à direita para assegurar que a formatação está perfeitamente legível. Satisfeito com a estrutura do tópico, Lucas pressiona `Ctrl+Enter` (ou clica em "Criar Tópico").
+No corpo do texto, Lucas redige uma explicação clara do contexto e do hardware. Ao colar diretamente os logs de auditoria e o arquivo `Containerfile` do terminal, ele nota um segundo ponto de atrito: o editor padrão não preserva a indentação nem identifica automaticamente que se trata de código, comprimindo as quebras de linha no painel de pré-visualização. Para corrigir o problema manualmente, Lucas envolve os trechos com cercas triplas de crase (```` ```bash ```` e ```` ```dockerfile ````), garantindo que as linhas de erro não sejam corrompidas e mantenham o realce sintático. Ele confere o painel de pré-visualização em tempo real à direita para assegurar que a formatação está perfeitamente legível. Satisfeito com a estrutura do tópico, Lucas clica em "Criar Tópico".
 
 O sistema publica a mensagem instantaneamente e redireciona Lucas para a página do tópico recém-criado, exibindo a notificação de publicação bem-sucedida. Sentindo-se seguro de que apresentou todas as evidências necessárias de maneira limpa e profissional, Lucas fecha a aba e retorna às suas leituras teóricas enquanto aguarda as respostas da comunidade.
 
@@ -98,12 +101,12 @@ A Tabela 3 detalha a decomposição estruturada do Cenário 1 conforme os parâm
 | Elemento Constitutivo | Detalhamento Empírico no Fórum Diolinux Plus |
 | :--- | :--- |
 | **Contexto** | Mesa de estudos residencial; horário noturno; notebook executando Fedora Silverblue 40; necessidade técnica urgente de destravar um ambiente de desenvolvimento de contêineres. |
-| **Ator** | Lucas Mendonça; 23 anos; estudante de Engenharia de Software e estagiário DevOps; usuário avançado de Linux e familiarizado com atalhos de teclado e Markdown. |
-| **Objetivos** | Publicar uma dúvida técnica estruturada, legível e categorizada para obter orientações de outros administradores de sistemas sobre políticas de segurança do SELinux. |
-| **Planejamento** | • Formular um título técnico inequívoco para acionar o filtro de desduplicação do fórum.<br>• Avaliar os tópicos sugeridos para evitar abertura de tópicos redundantes.<br>• Escolher categoria e tags de alta especificidade (`fedora`, `docker`, `selinux`).<br>• Isolar blocos de código e logs de erro do terminal utilizando formatação Markdown adequada.<br>• Validar visualmente o resultado no painel de pré-visualização antes da submissão final. |
-| **Ações** | 1. Acessar a home page do fórum.<br>2. Clicar no botão "+ Novo Tópico" (ou acionar tecla de atalho `c`).<br>3. Digitar o título do tópico no campo de texto.<br>4. Inspecionar o painel flutuante de tópicos semelhantes sugeridos.<br>5. Selecionar a categoria "Desenvolvimento" no seletor suspenso.<br>6. Inserir as tags `fedora`, `docker` e `selinux`.<br>7. Digitar a narrativa da dúvida e colar os blocos de código com crases triplas.<br>8. Conferir o renderizador em tempo real na metade direita do editor.<br>9. Clicar no botão "Criar Tópico" (ou atalho `Ctrl+Enter`). |
-| **Eventos** | • Abertura suave do painel de composição em tela dividida.<br>• Atualização assíncrona do painel de tópicos similares durante a digitação do título.<br>• Renderização em tempo real do Markdown com sintaxe colorida.<br>• Redirecionamento instantâneo para a URL canônica do novo tópico com notificação de confirmação. |
-| **Resultados e Avaliação** | O tópico foi publicado com formatação técnica impecável; Lucas sente-se confiante de que a comunidade terá todas as informações necessárias para auxiliá-lo sem necessidade de retrabalho ou atritos de comunicação. |
+| **Ator** | Lucas Mendonça; 23 anos; estudante de Engenharia de Software e estagiário DevOps; usuário intermediário de Linux, alinhado ao Perfil 1 e às evidências empíricas de P1 e P2. |
+| **Objetivos** | Publicar uma dúvida técnica estruturada, legível e categorizada para obter orientações de outros usuários e especialistas sobre políticas de segurança do SELinux. |
+| **Planejamento** | • Formular um título técnico inequívoco para acionar o filtro de desduplicação do fórum.<br>• Avaliar os tópicos sugeridos para evitar abertura de tópicos redundantes.<br>• Escolher categoria e tags adequadas apesar da ambiguidade taxonômica.<br>• Isolar blocos de código e logs de erro do terminal utilizando formatação Markdown adequada.<br>• Validar visualmente o resultado no painel de pré-visualização antes da submissão final. |
+| **Ações** | 1. Acessar a página inicial do fórum.<br>2. Clicar no botão "+ Novo Tópico".<br>3. Digitar o título do tópico no campo de texto.<br>4. Inspecionar o painel flutuante de tópicos semelhantes sugeridos.<br>5. Selecionar a categoria "Desenvolvimento" após avaliar opções semelhantes.<br>6. Inserir manualmente as tags `fedora`, `docker` e `selinux`.<br>7. Digitar a narrativa da dúvida, colar os logs e corrigir a perda de indentação aplicando cercas de crase tripla.<br>8. Conferir o renderizador em tempo real na metade direita do editor.<br>9. Clicar no botão "Criar Tópico". |
+| **Eventos** | • Abertura do painel de composição em tela dividida.<br>• Atualização assíncrona do painel de tópicos similares durante a digitação do título.<br>• Perda inicial de indentação ao colar logs sem cercas de código, exigindo correção manual.<br>• Renderização em tempo real do Markdown com sintaxe colorida após inserção das crases triplas.<br>• Redirecionamento instantâneo para a URL canônica do novo tópico com notificação de confirmação. |
+| **Resultados e Avaliação** | O tópico foi publicado com formatação técnica legível após contorno manual dos atritos de indentação e taxonomia; Lucas sente-se confiante de que a comunidade terá as evidências necessárias, embora o fluxo evidencie oportunidades de melhoria no editor e na sugestão de tags. |
 
 _Fonte: Elaborada por [Vinicius Silva Araruna](https://github.com/ViniciusA05), 2026._
 
@@ -193,8 +196,11 @@ A Tabela 6 documenta o histórico de versões deste artefato.
 | `1.1` | 05/10/2026 | Elaboração do Cenário 3 e detalhamento dos sete elementos de Carroll; narrativa hipotética, com validação empírica pendente | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Pendente |
 | `1.2` | 20/10/2026 | Elaboração individual integral do Cenário 2 (Cadastro, Onboarding e Primeira Dúvida de Iniciante) com os 7 elementos de Carroll vinculados à Persona 2 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.3` | 19/11/2026 | Sanitização documental da Entrega 8: preenchimento do título e link do Cenário 2 na Tabela 2, atualização nominal de fontes, correção de numeração tabular e declaração de IA de Gustavo Antonio | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `1.4` | 29/11/2026 | Classificação explícita do Cenário 1 como Cenário de Problema + Cenário de Atividade/Interação (Rosson & Carroll, 2002), inclusão de pontos de atrito reais da interface atual (perda de indentação e ambiguidade de categoria/tags) e unificação em caminho único de interação | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
+
+_Legenda de siglas:_ FGA — Faculdade UnB Gama; GOMS — *Goals, Operators, Methods, and Selection rules*; HTA — *Hierarchical Task Analysis* (Análise Hierárquica de Tarefas); IA — Inteligência Artificial; IHC — Interação Humano-Computador; LLM — *Large Language Model*; UnB — Universidade de Brasília.
 
 ---
 
