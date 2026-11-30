@@ -33,11 +33,11 @@ A avaliação formativa do Protótipo de Papel (Nível 2) teve como objetivo inv
 
 Adicionalmente, este documento alinha-se ao planejamento consolidado da equipe para a **Tarefa 2 (`CF02`)**, conduzida por Gustavo Antonio Rodrigues e Silva, assegurando que ambas as funcionalidades compartilhem a mesma metodologia de registro e critérios de severidade.
 
-> [!NOTE] Relato dos Resultados da Tarefa 2 (Eventos Presenciais)
-> O relato empírico completo da **Tarefa 2 (Criação de Eventos Presenciais com Mapa e Ingressos)**, conduzida por [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) com a participação dos discentes P1 e P2, incorporação dos vídeos gravados e catalogação de severidade de Nielsen, encontra-se documentado na página dedicada:  
-> 👉 **[Acessar o Relato dos Resultados da Tarefa 2 (Gustavo Antonio)](relato-resultados-tarefa2.md)**.
-> Para consultar as pranchas e peças físicas desenhadas para esta funcionalidade, acesse:  
-> 👉 **[Bancada e Artefatos Físicos da Tarefa 2 (Gustavo Antonio)](prototipo-papel-tarefa2.md)**.
+!!! note "Relato dos Resultados da Tarefa 2 (Eventos Presenciais)"
+    O relato empírico completo da **Tarefa 2 (Criação de Eventos Presenciais com Mapa e Ingressos)**, conduzida por [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) com a participação dos discentes P1 e P2, incorporação dos vídeos gravados e catalogação de severidade de Nielsen, encontra-se documentado na página dedicada:  
+    👉 **[Acessar o Relato dos Resultados da Tarefa 2 (Gustavo Antonio)](relato-resultados-tarefa2.md)**.  
+    Para consultar as pranchas e peças físicas desenhadas para esta funcionalidade, acesse:  
+    👉 **[Bancada e Artefatos Físicos da Tarefa 2 (Gustavo Antonio)](prototipo-papel-tarefa2.md)**.
 
 Os objetivos específicos investigados foram:
 
@@ -59,12 +59,64 @@ Em conformidade com a literatura de baixa fidelidade, estabeleceu-se a separaç�
 - **Facilitador ([Vinicius Silva Araruna](https://github.com/ViniciusA05)):** Responsável pela recepção do voluntário, leitura cronometrada do Script Oral do TCLE (< 60s), apresentação do cenário de uso, incentivo à verbalização contínua de pensamentos e anotação dos pontos de hesitação;
 - **Computador Humano ([Vinicius Silva Araruna](https://github.com/ViniciusA05)):** Responsável pela manipulação estritamente mecânica e silenciosa das pranchas físicas de papel A4 e das peças móveis recortadas sobre a bancada, respondendo aos toques de dedo do interagente em tempo inferior a 1 segundo, sem emitir opiniões verbais ou pistas explicativas.
 
-A Figura 1 ilustra a disposição física da bancada de simulação tátil e a dinâmica de interação com as peças de papel.
+### 2.2 Pranchas Físicas e Peças Móveis Avaliadas na Bancada (Tarefa 1)
 
-<div style="text-align: center; margin: 1.5rem 0;">
-    <img src="../../../../assets/prototipo-papel/folha2-modal-ia-pre-envio.jpg" alt="Bancada Física de Simulação Tátil com Prancha do Composer e Peça Móvel da IA Semântica de Pré-Envio" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #CBD5E1;" />
-    <p style="font-size: 0.85rem; color: #64748B; margin-top: 0.5rem;"><strong>Figura 1</strong> — Bancada física de simulação tátil da Tarefa 1 exibindo a Folha 2 (Composer) e a sobreposição da Peça Móvel 3 (Modal de IA Pré-Envio). <em>Fonte: Vinicius Silva Araruna, 2026.</em></p>
+A simulação presencial da Tarefa 1 utilizou o conjunto completo de três pranchas base em formato A4 paisagem (`Folha 1`, `Folha 2` e `Folha 3`) e três peças móveis recortadas sobrepostas pelo Computador Humano conforme o fluxo de navegação dos participantes.
+
+A **Figura 1** apresenta a Prancha Base 1 (`Folha 1`), correspondente à tela inicial do Fórum Diolinux Plus utilizada como ponto de partida da tarefa.
+
+<div style="text-align: center; margin: 1.25rem 0;" markdown="1">
+
+![Fotografia da Folha 1 do Protótipo de Papel — Tela Inicial do Fórum Diolinux Plus](../../../assets/prototipo-papel/folha1-home-diolinux.jpg){ style="max-width: 100%; border-radius: 8px;" }
+
 </div>
+
+**Figura 1** — Prancha Base 1 (`Folha 1`): Tela inicial do Fórum Diolinux Plus com o botão `+ Novo Tópico` e listagem de tópicos recentes.  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+A **Figura 2** apresenta a Prancha Base 2 (`Folha 2`), exibindo o editor de postagem (*Composer*) em divisão *split-view* entre o editor Markdown e a pré-visualização renderizada.
+
+<div style="text-align: center; margin: 1.25rem 0;" markdown="1">
+
+![Fotografia da Folha 2 do Protótipo de Papel — Editor de Texto Markdown e Pré-Visualização Renderizada](../../../assets/prototipo-papel/folha2-compositor-markdown.jpg){ style="max-width: 100%; border-radius: 8px;" }
+
+</div>
+
+**Figura 2** — Prancha Base 2 (`Folha 2`): Editor de postagem (*Composer*) em modo *split-view* com barra de atalhos Markdown e pré-visualização simultânea.  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+A **Figura 3** apresenta a sobreposição das Peças Móveis 1 e 2 sobre a `Folha 2`, simulando a abertura dos menus suspensos de seleção de Categoria e Tags.
+
+<div style="text-align: center; margin: 1.25rem 0;" markdown="1">
+
+![Fotografia da Folha 2 com os recortes móveis de Categorias e Tags sobrepostos](../../../assets/prototipo-papel/folha2-menus-categoria-tags.jpg){ style="max-width: 100%; border-radius: 8px;" }
+
+</div>
+
+**Figura 3** — Peças Móveis 1 e 2 sobrepostas à `Folha 2`: Menus suspensos de seleção de Categoria e Tags durante a simulação tátil.  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+A **Figura 4** apresenta a sobreposição da Peça Móvel 3 sobre a `Folha 2`, materializando o cartão modal da **IA Diolinux — Verificação Pré-envio** acionado após o toque em `Criar tópico`.
+
+<div style="text-align: center; margin: 1.25rem 0;" markdown="1">
+
+![Fotografia do Modal IA Diolinux Verificação Pré-envio sobreposto à Folha 2](../../../assets/prototipo-papel/folha2-modal-ia-pre-envio.jpg){ style="max-width: 100%; border-radius: 8px;" }
+
+</div>
+
+**Figura 4** — Peça Móvel 3 sobreposta à `Folha 2`: Modal `IA Diolinux - Verificação Pré-envio` com tópicos resolvidos similares, recomendação de tags e ação direta de preenchimento.  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+A **Figura 5** apresenta a Prancha Base 3 (`Folha 3`), exibindo o estado final do tópico publicado no Fórum Diolinux Plus com categoria, tags aplicadas e blocos de código formatados.
+
+<div style="text-align: center; margin: 1.25rem 0;" markdown="1">
+
+![Fotografia da Folha 3 do Protótipo de Papel — Tópico Publicado no Fórum Diolinux Plus](../../../assets/prototipo-papel/folha3-topico-publicado.jpg){ style="max-width: 100%; border-radius: 8px;" }
+
+</div>
+
+**Figura 5** — Prancha Base 3 (`Folha 3`): Tópico publicado no Fórum Diolinux Plus com tags aplicadas e blocos de código monoespaçados.  
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -176,13 +228,14 @@ A Tabela 3 documenta os problemas identificados, suas classificações e as dire
 
 _Fonte: Elaborada por Vinicius Silva Araruna com base nas evidências empíricas das sessões com P1, P2 e P3 e na escala de severidade de Nielsen (1994), 2026._
 
-> [!NOTE] Legenda de Identificadores dos Problemas de Usabilidade
-> A codificação dos identificadores da Tabela 3 segue a convenção padronizada da equipe de IHC para garantir a rastreabilidade entre as fases de projeto:
-> - **`PROB-PP-01`**: *Problema de Usabilidade em Protótipo de Papel nº 01* — Representa a ambiguidade de comandos entre salvar rascunho e submissão final;
-> - **`PROB-PP-02`**: *Problema de Usabilidade em Protótipo de Papel nº 02* — Representa a carência de feedback confirmatório de sucesso após a publicação do tópico;
-> - **`PROB-PP-03`**: *Problema de Usabilidade em Protótipo de Papel nº 03* — Representa a redundância léxica de rótulos de categoria e distribuição espacial no formulário;
-> - **`PROB-PP-04`**: *Problema de Usabilidade em Protótipo de Papel nº 04* — Representa a intrusividade da caixa modal da IA semântica frente à necessidade de controle do usuário;
-> - **`PROB-PP-05`**: *Problema de Usabilidade em Protótipo de Papel nº 05* — Representa a densidade informacional e a hierarquia visual na prancha de exibição do tópico postado.
+!!! note "Legenda de Identificadores dos Problemas de Usabilidade"
+    A codificação dos identificadores da Tabela 3 segue a convenção padronizada da equipe de IHC para garantir a rastreabilidade entre as fases de projeto:
+
+    - **`PROB-PP-01`**: *Problema de Usabilidade em Protótipo de Papel nº 01* — Representa a ambiguidade de comandos entre salvar rascunho e submissão final;
+    - **`PROB-PP-02`**: *Problema de Usabilidade em Protótipo de Papel nº 02* — Representa a carência de feedback confirmatório de sucesso após a publicação do tópico;
+    - **`PROB-PP-03`**: *Problema de Usabilidade em Protótipo de Papel nº 03* — Representa a redundância léxica de rótulos de categoria e distribuição espacial no formulário;
+    - **`PROB-PP-04`**: *Problema de Usabilidade em Protótipo de Papel nº 04* — Representa a intrusividade da caixa modal da IA semântica frente à necessidade de controle do usuário;
+    - **`PROB-PP-05`**: *Problema de Usabilidade em Protótipo de Papel nº 05* — Representa a densidade informacional e a hierarquia visual na prancha de exibição do tópico postado.
 
 ---
 
@@ -322,6 +375,7 @@ A Tabela 5 documenta a evolução histórica das versões deste artefato.
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 31/10/2026 | Elaboração inicial do Relato dos Resultados do Protótipo de Papel da Tarefa 1 com P1. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.1` | 03/11/2026 | Expansão completa para avaliação tripla com 3 participantes discentes (P1, P2 e P3), inclusão da fundamentação metodológica e amostral de Steve Krug (2014) e Nielsen & Landauer (1993), consolidação da matriz de severidade de Nielsen de 0 a 4 com 5 problemas diagnosticados (PROB-PP-01 a 05), inclusão de legenda explicativa de IDs, formalização das 5 diretrizes de reprojeto para o Figma, incorporação de 3 containers expansíveis com vídeos do YouTube (IDs GD2mPFl0kWI, 283JsFGJHas e fGElUs-N9CM), atualização da lista de verificação e adição das referências canônicas de Krug. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.2` | 30/11/2026 | Incorporação integral das 5 fotografias das pranchas físicas e peças móveis da Tarefa 1 (Figuras 1 a 5) em sintaxe Markdown nativa com chamadas textuais e fontes nominais. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
