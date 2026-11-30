@@ -9,7 +9,7 @@ A **Tabela 0** apresenta a distribuição nominal de responsabilidades e uso de 
 | Integrante | Contribuição no Artefato | Data | Horário | Ferramenta de IA e Propósito de Uso | Hiperligação |
 | :--- | :--- | :---: | :---: | :--- | :---: |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Concepção do Catálogo de 16 Listas, auditoria multi-escopo (`Geral × T1 × T2 × T3`), especificação das versões e extração modular | 22–24/11/2026 | 18:00 - 23:30 | Google Gemini (LLM): apoio na estruturação tabular e modularização Markdown sob curadoria discente. | [Seção 1](#auditoria-16-listas-por-tarefa) |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Coautoria das Listas por Artefato (`73` coautorias), validação das evidências da Tarefa 2 e revisão cruzada por pares | 22/11/2026 | 18:30 - 22:30 | Google Gemini e Antigravity: apoio na checagem de links e quantitativos. | [Hub Grupo 08](index.md) |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Coautoria das Listas por Artefato (`73` coautorias), validação das evidências da Tarefa 2 e revisão cruzada por pares | 22/11/2026 | 18:30 - 22:30 | Google Gemini (LLM): apoio na checagem de links e quantitativos. | [Hub Grupo 08](index.md) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Autoria da Lista 15 (Verificação, Validação e Fagan), conferência da Tarefa 3 e revisão cruzada por pares | 22/11/2026 | 19:00 - 22:00 | OpenAI Codex e ChatGPT: apoio na revisão ortográfica e conferência estrutural. | [Histórico de Versão](#4-historico-de-versao) |
 
 _Legenda de siglas: `IA` (Inteligência Artificial), `LLM` (Large Language Model / Modelo de Linguagem de Grande Porte) e `T1–T3` (Tarefas Individuais 1 a 3)._  

@@ -124,10 +124,10 @@
           window.addEventListener('resize', updateArrows);
         }
 
-        // Auto-scroll para centralizar a aba ativa ao carregar a página
+        // Auto-scroll para centralizar a aba ativa ao carregar a página apenas se houver overflow horizontal
         setTimeout(function () {
           var activeTab = tabsList.querySelector('.md-tabs__item--active');
-          if (activeTab) {
+          if (activeTab && tabsList.scrollWidth > tabsList.clientWidth) {
             activeTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
           }
           updateArrows();
