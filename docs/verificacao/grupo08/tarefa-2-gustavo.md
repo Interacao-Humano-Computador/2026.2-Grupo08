@@ -79,7 +79,7 @@ A **Tabela 3** registra a sessão gravada da Fase 4 de Fagan para a Tarefa 2 (`C
 
 | Inspetor | Escopo | Data / Horário | Status | Link do Vídeo (YouTube Não Listado) | Marcações de Tempo |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (`CF02`: Eventos Presenciais) | *A preencher pós-gravação* | 🔄 **Em preparação (Fase 4)** | *A vincular após gravação da Fase 4* | *A preencher pós-gravação* |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Tarefa 2 (`CF02`: Eventos Presenciais) | 30/11/2026 | ✅ **Gravado** | [:material-youtube: Assistir no YouTube (`UOpPxWvsHzg`)](https://www.youtube.com/watch?v=UOpPxWvsHzg) | Abertura, Requisitos E1–E3, Design N1–N3 e Lacunas (`DEF-01` e amostra N2) |
 
 _Legenda de siglas: `CF02` (Caso/Fluxo Funcional 02)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
@@ -101,6 +101,7 @@ A **Tabela 4** documenta o histórico de versões desta página modular.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 24/11/2026 | Criação da página modular dedicada à autoinspeção da Tarefa 2 (`CF02`: Gustavo Antonio), consolidando papéis de Fagan, artefatos e lacunas. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `1.1` | 30/11/2026 | Vinculação da gravação da Fase 4 de Fagan da Tarefa 2 (`UOpPxWvsHzg`) na Tabela 3 (Issue `#176`). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Legenda de siglas: `CF02` (Caso/Fluxo Funcional 02)._  
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
