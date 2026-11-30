@@ -213,6 +213,7 @@ html {
   background: var(--dp-header);
   border-bottom: 1px solid var(--dp-border);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  overflow-y: hidden !important;
 }
 
 .md-tabs .md-grid {
@@ -228,31 +229,21 @@ html {
   flex: 1 1 auto;
   min-width: 0;
   align-items: center;
+  justify-content: center;
+  justify-content: safe center;
   margin: 0;
   padding: 0 0.25rem;
   overflow-x: auto !important;
+  overflow-y: hidden !important;
   scroll-behavior: smooth;
   white-space: nowrap;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(123, 47, 255, 0.45) transparent;
+  scrollbar-width: none;
 }
 
 .md-tabs__list::-webkit-scrollbar {
-  height: 3px;
-  display: block;
-}
-
-.md-tabs__list::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.md-tabs__list::-webkit-scrollbar-thumb {
-  background: rgba(123, 47, 255, 0.45);
-  border-radius: 4px;
-}
-
-.md-tabs__list::-webkit-scrollbar-thumb:hover {
-  background: var(--dp-purple);
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 .md-tabs__item {
@@ -1111,6 +1102,124 @@ details.video-card-details[open] .video-card-toggle::after {
 .video-card-body {
   padding: 1.25rem;
   background: var(--dp-card);
+}
+
+/* Botão inline compacto para vídeos em tabelas */
+.dp-video-inline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: 0.45rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--md-accent-fg-color);
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-accent-fg-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: all 0.18s ease;
+}
+
+.dp-video-inline-btn:hover,
+.dp-video-inline-btn:focus-visible {
+  background: var(--md-accent-fg-color);
+  color: #FFFFFF;
+  outline: none;
+}
+
+/* Modal Lightbox de Vídeo Incorporado */
+.dp-video-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.dp-video-modal.is-open {
+  display: flex;
+}
+
+.dp-video-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 7, 12, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.dp-video-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  background: var(--dp-card);
+  border: 1px solid var(--dp-border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.dp-video-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.2rem;
+  background: var(--md-accent-fg-color--transparent);
+  border-bottom: 1px solid var(--dp-border);
+}
+
+.dp-video-modal__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--dp-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dp-video-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--dp-border);
+  background: var(--dp-card);
+  color: var(--dp-text);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.18s ease;
+}
+
+.dp-video-modal__close:hover,
+.dp-video-modal__close:focus-visible {
+  background: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: #FFFFFF;
+  outline: none;
+}
+
+[data-md-color-scheme="contrast"] .dp-video-inline-btn,
+[data-md-color-scheme="contrast"] .dp-video-modal__dialog,
+[data-md-color-scheme="contrast"] .dp-video-modal__close {
+  border: 2px solid #FFFFFF !important;
+  background: #000000 !important;
+  color: #FFFF00 !important;
+}
+
+[data-md-color-scheme="contrast"] .dp-video-inline-btn:hover,
+[data-md-color-scheme="contrast"] .dp-video-modal__close:hover {
+  background: #FFFF00 !important;
+  color: #000000 !important;
 }
 
 /* ---- Tabelas Compactas de Auditoria (16 Listas / 414 Itens) ---- */
