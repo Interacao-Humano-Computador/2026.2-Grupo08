@@ -105,6 +105,7 @@ O desenvolvimento do trabalho é orientado pelo [Processo de Design](planejament
 6. [**Etapa 6 — Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade**](entregas/entrega6.md): Evolução do design formativo de Nível 2 ([Hub Nível 2](design-avaliacao-desenvolvimento/nivel-2/index.md)) para modelo computacional interativo de Nível 3 no Figma.
 7. [**Etapa 7 — Relato dos Resultados do Protótipo de Alta Fidelidade**](entregas/entrega7.md): Testes de usabilidade com participantes e protótipo interativo consolidados no [Hub Nível 3](design-avaliacao-desenvolvimento/nivel-3/index.md).
 8. [**Etapa 8 — Verificação dos Artefatos de IHC**](entregas/entrega8.md): Garantia da qualidade de Fagan, auditoria cruzada e autoavaliação contínua no [Hub de Verificação (Fagan)](verificacao/index.md).
+9. [**Entrega Final — Apresentação do Projeto Final**](entregas/entrega-final.md): Consolidação executiva dos 14 tópicos do Plano de Ensino e Tabela 1 quantitativa por integrante.
 
 _Legenda de siglas:_ `IHC` (Interação Humano-Computador), `FCTE` (Faculdade de Ciências e Tecnologias em Engenharia), `UnB` (Universidade de Brasília), `TCLE` (Termo de Consentimento Livre e Esclarecido), `HTA` (Hierarchical Task Analysis), `GOMS` (Goals, Operators, Methods, and Selection Rules), `DECIDE` (Determine, Explore, Choose, Identify, Decide, Evaluate), `IA` (Inteligência Artificial), `LLM` (Large Language Model), `SBC` (Sociedade Brasileira de Computação).
 
@@ -124,7 +125,8 @@ A **Tabela 2** registra o histórico de versões da Página Inicial.
 | `1.3` | 21/09/2026 | Redesign visual inspirado no Fórum Diolinux Plus e implementação do modo de alto contraste | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.4` | 25/09/2026 | Atualização da seção de integrantes para a nova composição com 3 membros | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.5` | 03/11/2026 | Atualização integral da página inicial, ativação e sincronização dos atalhos das etapas 1 a 8 e governança de navegação | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
-| `1.6` | 29/11/2026 | Atualização integral da página inicial, ativação do hiperlink da Etapa 7, sincronização das Etapas 1 a 8 com os novos hubs de navegação e adequação à Lista 00 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.6` | 28/11/2026 | Ativação do link da Etapa 7 e inclusão do atalho oficial para a Entrega Final (Projeto Final — 14 Tópicos) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.7` | 29/11/2026 | Sincronização das Etapas 1 a 8 com os novos hubs de navegação, adequação à Lista 00 e preservação da Entrega Final | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho, 2026._
 

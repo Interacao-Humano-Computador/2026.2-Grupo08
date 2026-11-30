@@ -67,7 +67,7 @@ Os detalhes da avaliação com os critérios completos (C1 a C4) e a matriz de d
 | Preencher cronograma inicial | Gustavo / Edvaldo | 06/09 |
 | Criar processo de design e ferramentas | Jonathan | 05/09 |
 
-_Fonte: Autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Jonathan Lourenço Carpaneda, Pedro Paulo Almeida Araujo e Vinicius Silva Araruna, 2026._
 
 ---
 
