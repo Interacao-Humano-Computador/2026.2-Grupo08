@@ -48,7 +48,7 @@ A Tabela 1 lista todos os artefatos elaborados para a Entrega 4, organizados por
 | **Teoria de IHC** | [Item Teórico: Storyboard em IHC](../conteudo-teorico/item-teorico-storyboard.md) | Fundamentação teórica de Storyboarding no Design Contextual, citação direta de Barbosa e Silva (2021, p. 107) e evidência visual | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | **Teoria de IHC** | [Item Teórico: Métodos de Avaliação](../design-avaliacao-desenvolvimento/item-teorico-metodos-avaliacao.md) | Fundamentação teórica comparando Métodos de Investigação e Métodos de Inspeção em Análise de Tarefas (Barbosa & Silva, 2010, p. 301) | [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -85,7 +85,7 @@ A Tabela 2 sintetiza as informações técnicas da gravação audiovisual da Ent
 | **Data da Gravação** | 13/10/2026 |
 | **Ambiente de Gravação** | Google Meet com gravação síncrona |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -101,7 +101,7 @@ A Tabela 3 apresenta o mapeamento das funcionalidades do Fórum Diolinux Plus so
 | **Gustavo Antonio Rodrigues e Silva** | Criação de Eventos Presenciais da Comunidade (CF02) | Tarefa 2 do HTA (Sondagem, Ingressos, Geolocalização e Quórum Mínimo) | [Storyboard 2: Criação e Divulgação de Workshop Presencial de Linux](../design-avaliacao-desenvolvimento/storyboards.md#2-storyboard-2-criacao-e-divulgacao-de-workshop-presencial-de-linux-gustavo-antonio) | Dimensões de Scott Klemmer (*Setting, Sequence, Satisfaction*) e Guia OCR |
 | **Edvaldo Soares Brasileiro Filho** | Grade de Disponibilidade e Agendamento de Dúvidas / Mentorias | Tarefa 3 do HTA e Modelagem CTT (Ações concorrentes, reserva de slots e prevenção de conflito) | Storyboard 3: Agendamento de mentoria para resolução de problema de boot | Métodos de Investigação vs. Métodos de Inspeção e registro comportamental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -120,7 +120,7 @@ A Tabela 4 detalha o cronograma das fases de execução e relato da avaliação.
 | **Fase 3: Coleta em Campo (Entrevistas)** | 19/10 a 23/10/2026 | Realização das sessões síncronas remotas de avaliação (S01 a S04) com participantes voluntários do perfil de Estudante Aprendiz | Toda a equipe |
 | **Fase 4: Análise e Relato dos Resultados** | 24/10 a 27/10/2026 | Tabulação temática, mapeamento de severidades de Nielsen (0 a 4), formulação de reprojeto e elaboração do relato final (Entrega 5) | Toda a equipe |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021) e Sales (2026), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base em Barbosa e Silva (2021) e Sales (2026), 2026._
 
 ---
 
@@ -148,7 +148,7 @@ A Tabela 5 documenta a evolução histórica deste artefato de síntese.
 | `1.1` | 22/10/2026 | Atualização da Tabela 3 alinhando formalmente a funcionalidade de Gustavo Antonio à Criação de Eventos Presenciais (CF02) e integração do Storyboard 2 autoral em 300 DPI. | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.2` | 25/10/2026 | Atualização do escopo da Tarefa 3 para Grade de Disponibilidade e Agendamento de Dúvidas/Mentorias sob responsabilidade de Edvaldo Soares. | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

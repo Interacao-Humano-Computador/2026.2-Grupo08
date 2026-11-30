@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Saneamento das referências da avaliação heurística individual (Barbosa et al., 2021, Cap. 12, pp. 270–271), coautoria em `RA-06` e `RA-07` e adição do critério complementar `RA-G01` (**Figura 10**) sobre consolidação consensual de severidade e matriz de reprojeto (*redesign*) | 22/11/2026 | 15:40 - 16:00 | Google Gemini | Suporte sintático Markdown e geração de recorte grifado de Barbosa et al. (2021, p. 270) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -200,7 +200,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `1.0` | 20/11/2026 | Criação da lista específica para Planejamento e Relato dos Resultados da Avaliação (8 itens fundamentados na literatura + 2 itens oficiais do Prof. André `PE-E4-07, 13`) e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.1` | 22/11/2026 | Saneamento bibliográfico dos achados do relatório heurístico individual (`Barbosa et al., 2021, p. 270`), atribuição de coautoria em `RA-06` e `RA-07` e adição do critério `RA-G01` (**Tabela 4** e **Figura 10**). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

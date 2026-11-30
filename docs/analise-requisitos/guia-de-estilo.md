@@ -164,7 +164,7 @@ A paleta de cores do Diolinux Plus fundamenta-se no Dark Mode oficial, equilibra
 | `--header_background` / BG Card | `#1E1F24` | Superfície do cabeçalho superior, cards de post e janelas modais | — | Base de Superfície |
 | `--border-color` | `#2D2F36` | Divisores sutis, linhas de tabela e contornos de caixas de texto | 3.2:1 (contraste de componentes de UI) | **AA** (Critério 1.4.11 UI) |
 
-_Fonte: Elaborada pelos autores com base nas medições de contraste do Fórum Diolinux Plus, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base nas medições de contraste do Fórum Diolinux Plus, 2026._
 
 A **Tabela 3** descreve as cores semânticas destinadas ao feedback operacional e comunicacional da plataforma.
 
@@ -177,7 +177,7 @@ A **Tabela 3** descreve as cores semânticas destinadas ao feedback operacional 
 | **Erro / Perigo (*Danger*)** | `#E74C3C` | Operações destrutivas irreversíveis, mensagens de erro em campos e sinalizações (*flags*) | Botão "Excluir Postagem" e mensagens de validação inválida |
 | **Informativo / Staff** | `#3498DB` | Avisos globais fixados (*pinned*), mensagens institucionais e anúncios oficiais da equipe Diolinux | Banner de comunicado oficial no topo da página |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ### 3.4 Escala Tipográfica e Hierarquia
 A tipografia foi selecionada para garantir máxima legibilidade em longos textos técnicos, comandos de terminal e telas com alta densidade de informação.
@@ -203,7 +203,7 @@ A **Tabela 4** documenta a escala tipográfica modular padronizada.
 | **Small / Metadados** | 13px (`0.81rem`) | 18px (`1.38`) | Regular (400) / Medium (500) | Nomes de tags, contadores de visualizações e timestamps |
 | **Code / Inline Code** | 13px (`0.81rem`) | 19px (`1.45`) | Regular (400) | Trechos de comando em terminal, logs e código-fonte |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ### 3.5 Símbolos Não Tipográficos, Badges e Iconografia
 * **Biblioteca de Ícones Oficial**: conjunto vetorial **Font Awesome Free**, provido nativamente pelo ecossistema Discourse, assegurando consistência semântica e escalabilidade SVG sem degradação visual.
@@ -262,7 +262,7 @@ A **Tabela 5** sintetiza os principais atalhos de teclado do Discourse, document
 | `u` | Leitura de Tópico | Retorna para a lista de tópicos não lidos / feed principal |
 | `Ctrl` + `Enter` | Painel de Composição | Publica imediatamente o tópico ou resposta que está sendo redigido |
 
-_Fonte: Elaborada pelos autores com base na documentação oficial do Discourse e Fórum Diolinux Plus, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base na documentação oficial do Discourse e Fórum Diolinux Plus, 2026._
 
 ---
 
@@ -299,7 +299,7 @@ A **Tabela 6** detalha as três classes fundamentais de botões empregadas no si
 | **Botão Secundário / Ghost (`.btn-default`)** | `#2D2F36` | `#F5F6F8` (Regular 400) | `#3A3D46` | Ações neutras ou secundárias: "Cancelar", "Descartar Rascunho", "Fechar" |
 | **Botão de Perigo / Destrutivo (`.btn-danger`)** | `#E74C3C` | `#FFFFFF` (Semi-Bold 600) | `#C0392B` | Ações irreversíveis: "Excluir Post", "Apagar Conta", "Suspender Usuário" |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 A **Figura 7** apresenta os botões de ação em detalhes em uma discussão real do fórum, evidenciando o botão primário "Responder" e controles sociais.
 
@@ -341,7 +341,7 @@ Para assegurar a coerência semântica e evitar ambiguidades entre desenvolvedor
 | **Flag** | **Sinalização** | Denúncia anônima enviada à equipe de moderação para relatar conteúdo ofensivo, spam ou fora das diretrizes. |
 | **Badge** | **Emblema** (ou Crachá) | Condecoração virtual automática concedida aos membros conforme atingem metas e marcos de participação na comunidade. |
 
-_Fonte: Elaborada pelos autores com base na taxonomia oficial do Discourse e Diolinux Plus, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base na taxonomia oficial do Discourse e Diolinux Plus, 2026._
 
 ### 6.2 Níveis de Confiança do Discourse (*Trust Levels* — TL0 a TL4)
 O Discourse gerencia permissões e mitiga abusos através do sistema progressivo de **Níveis de Confiança (*Trust Levels*)**, o qual condiciona a visibilidade e o comportamento de elementos de interface conforme a senioridade e reputação do participante.
@@ -358,7 +358,7 @@ A **Tabela 8** descreve a mecânica de cada nível de confiança e seu impacto n
 | **TL3** | **Regular** | Concedido a usuários assíduos que visitaram o fórum em mais de 50% dos últimos 100 dias | Acesso a ferramentas de auxílio de moderação: recategorização de tópicos de terceiros, renomeação de títulos confusos e acesso à categoria exclusiva da comunidade. |
 | **TL4** | **Líder / Staff** | Atribuído manualmente pela equipe gestora do Diolinux | Moderação completa da interface: fechamento definitivo de tópicos, fixação global de anúncios, suspensão de perfis e reversão de edições abusivas. |
 
-_Fonte: Elaborada pelos autores com base na arquitetura do Discourse, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base na arquitetura do Discourse, 2026._
 
 ### 6.3 Tipos de Tela e Layouts Padronizados para Tarefas Comuns
 * **Tela de Feed / Lista de Tópicos**: exibe os tópicos em formato de tabela fluida, apresentando colunas de Título, Categoria/Tags, Avatares dos Participantes, Contador de Respostas, Visualizações e Tempo da Última Atividade;
@@ -393,7 +393,7 @@ Em conformidade com as exigências pedagógicas e critérios de autoavaliação 
 | **09** | Todas as imagens possuem identificação formal ("Figura X"), legenda explicativa, indicação de fonte e estão chamadas no texto antecedente? | **Conforme** | Todas as figuras (**Figuras 1 a 7**) possuem legendas ABNT, fontes e estão explicitamente referenciadas nos parágrafos que as antecedem, corrigindo a legenda da busca preditiva. |
 | **10** | Foi disponibilizado um arquivo consolidado em PDF do Guia de Estilo para download no topo da página? | **Conforme** | Disponibilizado no bloco de destaque superior através do botão `:material-file-pdf-box: GuiaDeEstiloDiolinuxPlusGrupo08.pdf`. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -411,7 +411,7 @@ A **Tabela 10** documenta a evolução histórica das versões deste artefato.
 | `2.1` | 25/10/2026 | Saneamento de tipografia limpa UTF-8 eliminando delimitadores LaTeX crus em operadores mentais e motores do KLM e sincronização com a develop (#45) | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `2.2` | 29/10/2026 | Saneamento integral de governança de IA generativa (blindagem leak-free), harmonização da Tarefa 2 (Eventos Presenciais) e sincronização final com develop (#45) | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

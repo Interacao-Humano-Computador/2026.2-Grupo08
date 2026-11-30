@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Saneamento formal das questões `1.ia` e `2.ia` com citação direta da *Introduction to the Guide* do SWEBOK v3.0 (`pp. xxxi–xxxii`), limpeza textual em `SW-02` e consolidação em coautoria das questões `3–10` (`SW-01` a `SW-10`) | 22/11/2026 | 15:35 - 16:00 | Google Gemini | Conferência cruzada e correção bibliográfica direta no SWEBOK v3.0 |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -178,7 +178,7 @@ A **Tabela 4** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Integração por artefato em `05-swebok.md`, publicação dos 10 recortes originais do SWEBOK v3.0, adição das colunas `Autor do Item` e `Versão, Data e Hora da Avaliação` e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Incremento com saneamento das questões `1.ia`/`2.ia` diretamente contra *Introduction to the Guide* do SWEBOK v3.0 (`pp. xxxi–xxxii`), limpeza editorial em `SW-02` e consolidação em coautoria de Gustavo Antonio em `SW-01` a `SW-10`. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

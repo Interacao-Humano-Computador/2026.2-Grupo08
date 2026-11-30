@@ -54,7 +54,7 @@ Para assegurar total auditabilidade empírica e conformidade com as diretrizes d
 | **2. Análise Documental** | Quantitativa e Qualitativa / Não-Intrusiva | Instância Discourse oficial do Diolinux Plus (página `/about`, regras da comunidade e tópicos públicos) | Mapeamento censitário da realidade da comunidade: 38.500+ usuários cadastrados, 463.000+ mensagens, mecânica antispam de Trust Levels (TL0 a TL4) e amostragem de tópicos reais | Dados empíricos em escala real, ausência de interferência do pesquisador no comportamento do usuário e estabilidade histórica | Não permite arguir o usuário sobre suas motivações emocionais; mitigada pelas entrevistas semiestruturadas | Incorporada no [Perfil do Usuário](perfil-usuario.md) e [Tarefas](analise-tarefas.md) |
 | **3. Entrevistas Semiestruturadas** | Qualitativa em Profundidade / Empírica Direta | Estudantes universitários representativos do público novato/aprendiz em Linux (P1 e P2) | Investigação direta e detalhada da experiência do usuário, atitudes frente a erros de linha de comando, hábitos de busca e uso do Discobot, com TCLE gravado nos primeiros 60 s | Riqueza de detalhes contextuais, flexibilidade para aprofundar dores reais e validação empírica presencial dos modelos mentais | Amostra qualitativa reduzida; mitigada pela corroboração estatística dos dados secundários do IBGE/Cetic.br e métricas do Discourse | [Entrevistas](entrevistas.md) |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021) e Creswell (2014), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base em Barbosa e Silva (2021) e Creswell (2014), 2026._
 
 Conforme demonstrado na Tabela 1, cada técnica desempenha uma função bem delimitada no ciclo de vida da engenharia de usabilidade, evitando redundâncias e garantindo a solidez dos requisitos consolidados.
 
@@ -73,7 +73,7 @@ Em perfeita consonância com o foco analítico delimitado na governança do proj
 | **Histórico de Dúvidas** | Usuários que já precisaram recorrer a fóruns, Google ou documentações para resolver falhas de configuração de software no Linux | Garante que os participantes possuam experiências reais prévias com busca de soluções e publicação de problemas técnicos. |
 | **Tamanho da Amostra (N = 2)** | Amostragem intencional por tipicidade com dois participantes em profundidade (P1 e P2) | Em pesquisa qualitativa semiestruturada em IHC, pequenas amostras de usuários típicos são altamente eficazes para revelar os principais problemas de usabilidade e modelos mentais (*Nielsen, 1994; Barbosa & Silva, 2021*). |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 Conforme apresentado na Tabela 2, os critérios amostrais garantem que os perfis recrutados reflitam as reais demandas de suporte no Fórum Diolinux Plus.
 
@@ -104,7 +104,7 @@ A Tabela 3 documenta com transparência científica as ameaças à validade e li
 | **Viés de Desejabilidade Social** | O participante de uma entrevista pode omitir dificuldades para não parecer inexperiente perante o entrevistador. | Aplicação de script oral desarmante esclarecendo enfaticamente que *"estamos avaliando a plataforma, e não os seus conhecimentos ou habilidades pessoais"*. |
 | **Restrição Temporal do Semestre Acadêmico** | Prazos condensados do calendário letivo da UnB (2026.2) inviabilizam estudos longitudinais com usuários ao longo de vários meses. | Foco analítico restrito às 3 tarefas de maior impacto operacional e priorização das barreiras enfrentadas no nível de entrada (Trust Level 0 e 1 do Discourse). |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 A Tabela 3 evidencia o compromisso com o rigor científico, mapeando os limites de inferência da pesquisa e estabelecendo contrapartidas que sustentam a validade dos requisitos elicitados.
 
@@ -125,7 +125,7 @@ A Tabela 4 apresenta a autoavaliação da conformidade metodológica deste artef
 | **MET-05** | O artefato explicita os procedimentos éticos e de proteção à privacidade aplicados aos participantes? | Resolução CNS nº 510/2016; LGPD | ✅ Sim | A Seção 6 resume as garantias éticas, o script oral literal de 60 s e a custódia segura vinculada a `aspectos-eticos.md`. |
 | **MET-06** | São declaradas com transparência as limitações do estudo e ameaças à validade científica dos resultados? | Critérios de Rigor Científico em IHC | ✅ Sim | A Tabela 3 identifica 3 limitações operacionais reais e as respectivas estratégias de mitigação adotadas pela equipe. |
 
-_Fonte: Elaborada pelos autores com base nas rubricas de IHC (Sales, 2026) e Creswell (2014), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base nas rubricas de IHC (Sales, 2026) e Creswell (2014), 2026._
 
 ---
 
@@ -139,7 +139,7 @@ A Tabela 5 documenta o histórico de versões deste artefato.
 | :---: | :---: | :--- | :---: | :--- |
 | `1.0` | 11/10/2026 | Criação do artefato de Metodologia de Pesquisa, fundamentação científica da triangulação multimétodo (Creswell, 2014; Barbosa & Silva, 2021), estruturação da Tríade de Métodos e checklist de conformidade (Issue #40) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 

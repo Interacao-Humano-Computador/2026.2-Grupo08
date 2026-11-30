@@ -81,7 +81,7 @@ A Tabela 3 apresenta os dados cadastrais da gravação da apresentação oficial
 | **Data da Gravação** | 03/11/2026 |
 | **Ambiente de Gravação** | Gravação em conformidade com as diretrizes da disciplina com foco direto nos artefatos produzidos |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 <details class="video-card-details" open>
     <summary class="video-card-summary">

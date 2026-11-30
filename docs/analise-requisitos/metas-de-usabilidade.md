@@ -153,7 +153,7 @@ A Tabela 1 sintetiza o mapeamento integrado relacionando as metas clássicas de 
 | **Recompensa e Reconhecimento (UX)** | Desenvolvedor / Contribuidor *(Primária)* | Fluxo de Solução Aceita e Tarefa 1 | Autores de dúvidas esquecem de assinalar a resposta que solucionou o problema, frustrando contribuidores voluntários. | Aumento da taxa de tópicos de dúvida com solução oficialmente marcada para pelo menos 75%. |
 | **Acolhimento e Redução de Frustração (UX)** | Estudante / Aprendiz *(Secundária)* | Tarefa 1: Criação de Tópico e Tarefa 2: Onboarding Interativo | Sentimento de intimidação técnica frente a restrições de novato (Trust Level 0) ou advertências de moderação por enquadramento incorreto de categoria/tags. | Exibição proativa de dicas contextuais no compositor e sugestão de tópicos resolvidos correlatos em menos de 1 segundo durante a digitação do título. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 Conforme detalhado na Tabela 1, a matriz estabelece cobertura exaustiva das seis metas clássicas de usabilidade e das duas dimensões centrais de experiência, associando cada critério às tarefas formais de HTA (Tarefas 1, 2 e 3) e aos papéis funcionais do fórum.
 
@@ -177,7 +177,7 @@ A Tabela 2 consolida a matriz de priorização das metas, classificando-as hiera
 | **Utilidade (Ferramentas de Código)** | **Média (P3)** | Recursos de formatação de logs enriquecem a legibilidade técnica, embora possam ser supridos por comandos Markdown básicos. | Inexistência de realce de sintaxe para Bash e logs | Suporte manual a blocos de código com sintaxe básica | Inserção assistida de snippets com detecção automática de linguagem |
 | **Memorabilidade de Atalhos** | **Média (P3)** | Afeta principalmente usuários frequentes de desktop, tendo menor impacto sobre novatos ou visitantes casuais. | Interface exigir reaprendizado após 30 dias de inatividade | Manutenção das rotas de navegação nos menus superiores | Retenção imediata com modal contextual de atalhos e dicas |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 Conforme evidenciado na Tabela 2, os esforços centrais de prototipação da Etapa 4 serão concentrados nas metas de prioridade crítica e alta (P1 e P2), assegurando a máxima efetividade das intervenções de design de interface propostas pelo Grupo 08.
 

@@ -89,7 +89,7 @@ Após debate aprofundado, as decisões e encaminhamentos acordados pelo grupo fo
 | **D06** | Estruturação dos artefatos da Entrega 2 (Perfil de Usuário com 42 critérios, Termo de Consentimento TCLE, Cenários e divisão das 5 tarefas para HTA e GOMS). | Todos os integrantes | 24/09/2026 |
 | **D07** | Agendamento da gravação da apresentação da Entrega 2 para os dias 25/09 e 26/09/2026. | Todos os integrantes | 25/09/2026 |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna e Pedro Paulo Almeida Araujo, 2026._
 
 Conforme evidenciado na Tabela 1, a equipe estabeleceu um plano de ação coordenado, assegurando que o histórico de planejamento da Etapa 1 seja preservado sem gerar descontinuidade com a Entrega 2.
 
@@ -97,10 +97,7 @@ Conforme evidenciado na Tabela 1, a equipe estabeleceu um plano de ação coorde
 
 ## Registro Audiovisual da Reunião
 
-Em conformidade com os critérios de transparência exigidos na disciplina, o registro audiovisual da deliberação remota está disponibilizado abaixo:
-
-- **Link de Acesso à Gravação:** [Acessar Gravação da Reunião Extraordinária no YouTube](https://www.youtube.com/watch?v=placeholder_ata3_grupo08) *(Vídeo Não Listado)*
-- **Data da Sessão Gravada:** 14/09/2026.
+Sem gravação audiovisual nesta reunião extraordinária (14/09/2026); todas as deliberações da migração para o Fórum Diolinux Plus foram formalizadas na Tabela 1 desta ata e consolidadas nos artefatos de planejamento subsequentes.
 
 ---
 
@@ -110,6 +107,7 @@ Em conformidade com os critérios de transparência exigidos na disciplina, o re
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 14/09/2026 | Elaboração inicial da ata da reunião extraordinária de mudança de escopo | [Vinicius Araruna](https://github.com/ViniciusA05), [Pedro Paulo](https://github.com/Pedrop06) | [Gustavo Antonio](https://github.com/gus-ant), [Jonathan Carpaneda](https://github.com/Jonathan-Carpaneda) |
 | `1.1` | 18/09/2026 | Ajuste estrutural conforme auditoria: conversão de informações para lista, citação textual de Barbosa et al. (2021) | [Vinicius Araruna](https://github.com/ViniciusA05) | [Pedro Paulo](https://github.com/Pedrop06) |
+| `1.2` | 29/11/2026 | Substituição do registro audiovisual ausente por nota formal da reunião extraordinária e nominalização dos créditos da Tabela 1 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 ---
 

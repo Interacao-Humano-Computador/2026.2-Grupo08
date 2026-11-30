@@ -12,7 +12,7 @@ A Tabela 0 apresenta a distribuição de responsabilidades e as ferramentas util
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Auditoria técnica de governança, repositório e metas de usabilidade; consolidação das métricas e apresentação em vídeo](https://youtu.be/lttsLbInYaM) | 10/10/2026 | Suporte na estruturação Markdown e tabelas sob supervisão dos discentes |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Coordenação geral da inspeção, auditoria de características, princípios e guia de estilo; redação do relatório e apresentação em vídeo](https://youtu.be/lttsLbInYaM) | 10/10/2026 | Suporte na estruturação Markdown e tabelas sob supervisão dos discentes |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
