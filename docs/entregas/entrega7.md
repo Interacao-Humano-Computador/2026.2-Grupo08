@@ -32,8 +32,10 @@ No **Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999)**, a En
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
     Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
 
-    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s).
-    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Protótipo de Alta Fidelidade (`Lista 14`: [43:02](https://youtu.be/AnF4fOPFRJw?t=43m02s)).
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [12:00](https://youtu.be/fhSPEVU0mYI?t=12m00s), [14:10](https://youtu.be/fhSPEVU0mYI?t=14m10s).
+    - **Inspeção do Grupo 01 — Geral + T1 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Protótipo de Alta Fidelidade (`Lista 14`: [43:02](https://youtu.be/AnF4fOPFRJw?t=43m02s)).
+    - **Inspeção do Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: Protótipo de Alta Fidelidade (`Lista 14`: [11:55](https://youtu.be/A43-3t5ugoc?t=11m55s)).
 
 ---
 

@@ -32,11 +32,16 @@ _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05
 *(Fundamentação teórica de inspeção formal em Fagan, 1976, Barbosa & Silva, 2021 e Mayhew, 1999).*
 
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
-    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes no vídeo de inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw)):
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes nos vídeos de inspeção do Grupo 01:
 
-    - **Storyboard (`Lista 01`)**: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)
-    - **Planejamento e Relato (`Lista 06`)**: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)
-    - **Protótipo de Papel (`Lista 12`)**: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)
+    - **Bloco Geral + T1 João Paulo — Vinicius ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**:
+      - **Storyboard (`Lista 01`)**: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)
+      - **Planejamento e Relato (`Lista 06`)**: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)
+      - **Protótipo de Papel (`Lista 12`)**: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)
+    - **T3 Lucas Sales — Edvaldo ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**:
+      - **Storyboard (`Lista 01`)**: [01:50](https://youtu.be/A43-3t5ugoc?t=1m50s)
+      - **Planejamento e Relato (`Lista 06`)**: [05:55](https://youtu.be/A43-3t5ugoc?t=5m55s)
+      - **Protótipo de Papel (`Lista 12`)**: [09:40](https://youtu.be/A43-3t5ugoc?t=9m40s)
 
 ---
 

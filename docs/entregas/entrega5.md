@@ -28,8 +28,10 @@ Conforme estabelecido pelo **Ciclo de Vida de Deborah Mayhew (1999)** e pelo Pla
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
     Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
 
-    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [34:32](https://youtu.be/bTO_ZKRyQnY?t=34m32s), [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s).
-    - **Inspeção do Grupo 01 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Storyboard (`Lista 01`: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)), Planejamento/Relato (`Lista 06`: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)) e Protótipo de Papel (`Lista 12`: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)).
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [34:32](https://youtu.be/bTO_ZKRyQnY?t=34m32s), [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [07:40](https://youtu.be/fhSPEVU0mYI?t=7m40s), [12:00](https://youtu.be/fhSPEVU0mYI?t=12m00s).
+    - **Inspeção do Grupo 01 — Geral + T1 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Storyboard (`Lista 01`: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)), Planejamento/Relato (`Lista 06`: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)) e Protótipo de Papel (`Lista 12`: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)).
+    - **Inspeção do Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: Storyboard (`Lista 01`: [01:50](https://youtu.be/A43-3t5ugoc?t=1m50s)), Planejamento/Relato (`Lista 06`: [05:55](https://youtu.be/A43-3t5ugoc?t=5m55s)) e Protótipo de Papel (`Lista 12`: [09:40](https://youtu.be/A43-3t5ugoc?t=9m40s)).
 
 ---
 

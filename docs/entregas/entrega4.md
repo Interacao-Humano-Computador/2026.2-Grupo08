@@ -23,8 +23,10 @@ O foco da avaliação recai sobre duas técnicas essenciais de IHC aplicadas ao 
 !!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
     Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
 
-    - **Artefatos do Grupo 08 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [12:04](https://youtu.be/bTO_ZKRyQnY?t=12m04s), [32:22](https://youtu.be/bTO_ZKRyQnY?t=32m22s).
-    - **Inspeção do Grupo 07 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Storyboard (`Lista 01`: [08:42](https://youtu.be/bZ7z7KnKq4E?t=8m42s)), Planejamento DECIDE (`Lista 04`: [27:11](https://youtu.be/bZ7z7KnKq4E?t=27m11s)), Planejamento/Relato (`Lista 06`: [32:01](https://youtu.be/bZ7z7KnKq4E?t=32m01s)) e Métodos (`Lista 07`: [33:31](https://youtu.be/bZ7z7KnKq4E?t=33m31s)).
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [12:04](https://youtu.be/bTO_ZKRyQnY?t=12m04s), [32:22](https://youtu.be/bTO_ZKRyQnY?t=32m22s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [01:30](https://youtu.be/fhSPEVU0mYI?t=1m30s), [05:40](https://youtu.be/fhSPEVU0mYI?t=5m40s), [08:50](https://youtu.be/fhSPEVU0mYI?t=8m50s).
+    - **Inspeção do Grupo 07 — Geral + T1 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Storyboard (`Lista 01`: [08:42](https://youtu.be/bZ7z7KnKq4E?t=8m42s)), Planejamento DECIDE (`Lista 04`: [27:11](https://youtu.be/bZ7z7KnKq4E?t=27m11s)), Planejamento/Relato (`Lista 06`: [32:01](https://youtu.be/bZ7z7KnKq4E?t=32m01s)) e Métodos (`Lista 07`: [33:31](https://youtu.be/bZ7z7KnKq4E?t=33m31s)).
+    - **Inspeção do Grupo 07 — T3 Leonardo ([`fPrKip7Ow2s`, 14:11](https://youtu.be/fPrKip7Ow2s))**: Storyboard (`Lista 01`: [01:35](https://youtu.be/fPrKip7Ow2s?t=1m35s)), Planejamento DECIDE (`Lista 04`: [04:40](https://youtu.be/fPrKip7Ow2s?t=4m40s)), Planejamento/Relato (`Lista 06`: [05:55](https://youtu.be/fPrKip7Ow2s?t=5m55s)) e Métodos (`Lista 07`: [06:50](https://youtu.be/fPrKip7Ow2s?t=6m50s)).
 
 ---
 
