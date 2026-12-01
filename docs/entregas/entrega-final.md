@@ -10,7 +10,7 @@ A **Tabela 0** sintetiza as atribuições dos integrantes do Grupo 08 na consoli
 | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Autor Principal e Consolidador**: Estruturação integral dos 14 tópicos exigidos no Plano de Ensino, geração auditada da Tabela 1 quantitativa por etapa/integrante, consolidação das tabelas de ferramentas (E1–E8), técnicas, avaliações de protótipos, vídeos e IA Generativa, além do relato individual de facilidades/dificuldades (Tópico 13) e saneamento de fontes nominais nos artefatos sob sua autoria. | 28/11/2026 | 16:00 - 19:30 | Google Gemini (LLM) | Apoio na varredura automatizada dos arquivos Markdown para contagem exata da Tabela 1, validação de links relativos e formatação sintática Markdown/ABNT. | [Tópicos 1–14](#1-site-selecionado-e-justificativa-topico-1) |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | **Revisor Metodológico e Coautor (v1.2)**: Revisão cruzada dos 14 tópicos, atualização da Tabela 6 (incluindo Etapa Final), sincronização das Tabelas 3, 8A, 8B e 9 (Etapa 8, Rework Fagan e critério da Issue `#133`), e redação do relato individual de facilidades/dificuldades (Tópico 13). | 30/11/2026 | 10:55 - 11:30 | Google Gemini (LLM) | Apoio na auditoria de contagem pós-PRs `#184`–`#186`, sincronização de links/vídeos e revisão sintática Markdown/ABNT. | [Tópico 13](#11-facilidades-e-dificuldades-por-integrante-topico-13) |
-| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Revisor de Conformidade e Coautor (`v1.4`)**: Revisão cruzada das matrizes consolidadas, alinhamento da Tarefa 3 (`CF03`), integração dos 3 vídeos da Fase 4 de Fagan (`fhSPEVU0mYI`, `fPrKip7Ow2s`, `A43-3t5ugoc`) e redação do relato individual de facilidades/dificuldades (Tópico 13). | 30/11/2026 | 16:30 - 17:30 | OpenAI ChatGPT / Codex e Google Gemini (LLM) | Apoio na revisão textual, atualização de hiperlinks e validação estrutural Markdown. | [Tópico 13](#11-facilidades-e-dificuldades-por-integrante-topico-13) |
+| [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Revisor de Conformidade e Coautor (`v1.5`)**: Revisão cruzada das matrizes consolidadas, alinhamento da Tarefa 3 (`CF03`), integração dos 3 vídeos da Fase 4 de Fagan (`fhSPEVU0mYI`, `fPrKip7Ow2s`, `A43-3t5ugoc`), redação do relato individual (Tópico 13) e gravação/vinculação da Apresentação Final da Tarefa 3 (`kOaBjrJ4Lrg`). | 30/11/2026 | 21:00 - 22:05 | OpenAI ChatGPT / Codex e Google Gemini (LLM) | Apoio na revisão textual, atualização de hiperlinks, estruturação de roteiro e validação estrutural Markdown. | [Tópico 13](#11-facilidades-e-dificuldades-por-integrante-topico-13) · [Vídeo Final](https://youtu.be/kOaBjrJ4Lrg) |
 
 _Legenda de siglas: `IA` (Inteligência Artificial), `ABNT` (Associação Brasileira de Normas Técnicas)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
@@ -278,7 +278,9 @@ Em atendimento aos **Tópicos 10 e 12** (*Sales, 2026, p. 7*), as **Tabelas 8A e
 ### 10.1 Vídeos das Apresentações de Cada Etapa (Tópico 12)
 
 !!! success "Apresentação Executiva do Projeto Final (YouTube — Não Listado)"
-    A gravação oficial da **Apresentação Final do Projeto (14 Tópicos)** está disponível em modo Não Listado no YouTube: [Assistir à Apresentação Final (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw).
+    As gravações oficiais da **Apresentação Final do Projeto (14 Tópicos)** estão disponíveis em modo Não Listado no YouTube:
+    - **Apresentação Geral e Tarefa 1 (`VSA`):** [Assistir à Apresentação Final (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw);
+    - **Apresentação Final / Tarefa 3 (`CF03` — `ESB`):** [Assistir à Apresentação da Tarefa 3 (`kOaBjrJ4Lrg`)](https://youtu.be/kOaBjrJ4Lrg).
 
 **Tabela 8A** — Síntese dos vídeos das apresentações de cada etapa (YouTube — Modo Não Listado)
 
@@ -292,9 +294,9 @@ Em atendimento aos **Tópicos 10 e 12** (*Sales, 2026, p. 7*), as **Tabelas 8A e
 | **Etapa 6** | Apresentação da Etapa 6 (Papel e Plan. Nível 3) | Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Vinicius Silva Araruna | ✅ Publicado | [YouTube (`5JwaiFc_dxs`)](https://youtu.be/5JwaiFc_dxs) — [Entrega 6](entrega6.md) |
 | **Etapa 7** | Apresentações da Etapa 7 (Alta Fidelidade T1 e T2) | Vinicius Silva Araruna (T1), Gustavo Antonio Rodrigues e Silva (T2), Edvaldo Soares Brasileiro Filho (PDF/T3) | ✅ Publicado | [T1 (`kZtajVn5fIQ`)](https://youtu.be/kZtajVn5fIQ) \| [T2 (`5bei648S9VE`)](https://youtu.be/5bei648S9VE) |
 | **Etapa 8** | Apresentação e Inspeções da Etapa 8 (Fase 4 Fagan — G08, G07 e G01) | Vinicius Silva Araruna (Fase 4 G08/G07/G01 e Verificação G01); Gustavo Antonio Rodrigues e Silva (Fase 4 T2 G08/G07/G01 — `#176`); Edvaldo Soares Brasileiro Filho (Fase 4 T3 G08/G07/G01 — `#178`) | ✅ Publicado | G08: [VSA (`bTO_ZKRyQnY`)](https://youtu.be/bTO_ZKRyQnY) · [GAR (`UOpPxWvsHzg`)](https://www.youtube.com/watch?v=UOpPxWvsHzg) · [ESB (`fhSPEVU0mYI`)](https://youtu.be/fhSPEVU0mYI) \| G07: [VSA (`bZ7z7KnKq4E`)](https://youtu.be/bZ7z7KnKq4E) · [GAR (`GcnM8DCuij4`)](https://youtu.be/GcnM8DCuij4) · [ESB (`fPrKip7Ow2s`)](https://youtu.be/fPrKip7Ow2s) \| G01: [VSA (`AnF4fOPFRJw`)](https://youtu.be/AnF4fOPFRJw) · [GAR (`1xgC2paaYSE`)](https://youtu.be/1xgC2paaYSE) · [ESB (`A43-3t5ugoc`)](https://youtu.be/A43-3t5ugoc) \| [Verif. G01 (`SqrczfjgLPU`)](https://youtu.be/SqrczfjgLPU) — [Entrega 8](entrega8.md) |
-| **Final** | Apresentação Executiva do Projeto Final (20–30 min) | Vinicius Silva Araruna (gravação solo) | ✅ Publicado | [YouTube (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw) |
+| **Final** | Apresentação Executiva do Projeto Final (20–30 min) | Vinicius Silva Araruna (Geral / T1); Edvaldo Soares Brasileiro Filho (Entrega Final / T3 `CF03`) | ✅ Publicado | [VSA (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw) \| [ESB (`kOaBjrJ4Lrg`)](https://youtu.be/kOaBjrJ4Lrg) |
 
-_Legenda de siglas: `PDF` (Portable Document Format), `VSA` (Vinicius Silva Araruna) e `ESB` (Edvaldo Soares Brasileiro Filho)._  
+_Legenda de siglas: `PDF` (Portable Document Format), `VSA` (Vinicius Silva Araruna), `GAR` (Gustavo Antonio Rodrigues e Silva), `ESB` (Edvaldo Soares Brasileiro Filho) e `CF03` (Caso/Fluxo Funcional 03)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base nos registros das páginas de entrega do Grupo 08, 2026._
 
 ### 10.2 Vídeos das Reuniões (Atas) e Verificações / Heteroavaliações (Tópico 10)
@@ -391,11 +393,11 @@ A **Tabela 10** valida a conformidade desta página de Entrega Final frente aos 
 | **DG-06** | Cronograma executado com responsáveis e datas reais? | ✅ **Sim** | **Tabela 1** e link direto para [Cronograma Executado](../planejamento/cronograma-executado.md). |
 | **DG-07** | Atas de reunião documentadas? | ✅ **Sim** | Vinculadas na **Tabela 8B** e em [Índice de Atas](../atas/index.md). |
 | **DG-08** | Gravações das reuniões e verificações consolidadas? | ✅ **Sim** | Consolidadas na **Tabela 8B** com links reais e transparência das pendências. |
-| **DG-09** | Vídeo da Apresentação Final (20–30 min, Não Listado)? | ✅ **Sim** | Vinculado na Seção 10.1 e **Tabela 8A**: [YouTube (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw). |
+| **DG-09** | Vídeo da Apresentação Final (20–30 min, Não Listado)? | ✅ **Sim** | Vinculado na Seção 10.1 e **Tabela 8A**: [VSA (`ssg8IN7LhFw`)](https://youtu.be/ssg8IN7LhFw) \| [ESB (`kOaBjrJ4Lrg`)](https://youtu.be/kOaBjrJ4Lrg). |
 | **DG-10** | Tabela de contribuição no início do artefato? | ✅ **Sim** | **Tabela 0** no topo desta página. |
 | **DG-11** | Seção de agradecimentos e declaração de IA Generativa? | ✅ **Sim** | **Tabela 9** (Tópico 14) e Seção 14 (Padrão SBC). |
 
-_Legenda de siglas: `DG-01..11` (Critérios de Desenvolvimento Geral do Plano de Ensino), `ABNT` (Associação Brasileira de Normas Técnicas), `IA` (Inteligência Artificial) e `SBC` (Sociedade Brasileira de Computação)._  
+_Legenda de siglas: `DG-01..11` (Critérios de Desenvolvimento Geral do Plano de Ensino), `ABNT` (Associação Brasileira de Normas Técnicas), `IA` (Inteligência Artificial), `SBC` (Sociedade Brasileira de Computação), `VSA` (Vinicius Silva Araruna) e `ESB` (Edvaldo Soares Brasileiro Filho)._  
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base no Plano de Ensino (Sales, 2026, pp. 8–9), 2026._
 
 ---
@@ -419,6 +421,7 @@ A **Tabela 11** documenta o histórico evolutivo deste artefato.
 | `1.2` | 30/11/2026 | Consolidação pré-gravação final: inserção do Tópico 13 de Vinicius Silva Araruna, inclusão do bloco Etapa Final e recontagem dos 119 arquivos na Tabela 6 (Modelo Tabela 1), sincronização das métricas Pós-Rework Fagan (Tabela 3), vinculação dos vídeos da Fase 4/Etapa 8 e encerramento de `DEF-02`/`DEF-03` (Tabelas 8A e 8B) e padronização de menção à IA conforme Issue `#133` (Tabelas 0, 4, 9 e Seção 14). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.3` | 30/11/2026 | Vinculação oficial do vídeo da Apresentação Executiva do Projeto Final ([YouTube `ssg8IN7LhFw`](https://youtu.be/ssg8IN7LhFw)) na Seção 10.1 e Tabela 8A, atualização de `DG-09` para `Sim` (Tabela 10) e fechamento do status da Entrega Final na Tabela 1. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `1.4` | 30/11/2026 | Alinhamento final da Tarefa 3 (`CF03`: Grade de Disponibilidade e Agendamento, técnica CTT, `prototipo-papel-tarefa3.md` e piloto `vgwUwZrKFH0`), integração dos 3 vídeos da Fase 4 de Fagan gravados por Edvaldo (`fhSPEVU0mYI`, `fPrKip7Ow2s`, `A43-3t5ugoc`) nas Tabelas 8A e 8B e inserção do relato individual na Seção 11.3 (Tópico 13). | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
+| `1.5` | 30/11/2026 | Vinculação oficial do vídeo da Apresentação Final da Tarefa 3 (`CF03`) gravado por Edvaldo Soares Brasileiro Filho ([YouTube `kOaBjrJ4Lrg`](https://youtu.be/kOaBjrJ4Lrg)) na Seção 10.1, Tabela 8A, Tabela 10 (`DG-09`) e Tabela 0, além da inclusão de `GAR` e `CF03` na legenda de siglas da Tabela 8A (`DG-04`). | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, 2026._
 
