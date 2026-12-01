@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Integração dos critérios individuais de Protótipo de Papel (`LV-PAPEL-01` a `04`, AC `19/10/2026`): coautoria em `PP-01`, `PP-09` e `PP-15` e inclusão do critério inédito `PP-G01` com recorte `Figura 18` | 22/11/2026 | 15:25 - 16:00 | Google Gemini | Suporte sintático Markdown e extração de recorte grifado de Barbosa et al. (2021, p. 305) |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -292,7 +292,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Revisão temática dedicada integralmente à Seção 12.2.3/12.2.4 em 17 critérios específicos de Protótipo de Papel com 17 recortes da 1ª ed. de 2021 (pp. 303–308), `Autor do Item`, `Versão, Data e Hora da Avaliação` e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Incremento cumulativo com `LV-PAPEL-01..04` (`LVGrupo8GustavoAntonioRodriguesESilvaPrototipoPapel01.pdf`, AC `19/10/2026`): atribuição de coautoria em `PP-01`, `PP-09` e `PP-15` e adição do critério complementar `PP-G01` (**Tabela 3** e **Figura 18**). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

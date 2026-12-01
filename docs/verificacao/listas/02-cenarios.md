@@ -291,7 +291,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Organização por artefato em `02-cenarios.md`, inclusão do item oficial do Prof. André (`PE-E2-09`), adição de `Autor do Item`, `Versão, Data e Hora da Avaliação` e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Incremento cumulativo com a lista individual aprovada (`AC`, `Grupo08GustavoAntonioRodriguesESilvaVerifacaçãoListaCenários.pdf`): atribuição de coautoria em `CN-01` a `CN-08` e adição dos 9 critérios novos `CN-G01` a `CN-G09` (**Tabela 4** e **Figuras 12–20**). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

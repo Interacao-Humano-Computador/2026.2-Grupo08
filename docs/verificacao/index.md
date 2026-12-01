@@ -52,7 +52,25 @@ flowchart LR
     class G07,G01 peer;
 ```
 
-<p style="font-size: 0.85rem; color: var(--dp-muted); text-align: center;"><strong>Figura 1</strong> — Diagrama de fluxo da sistemática cíclica de avaliação por pares na disciplina. <em>Fonte: Diagrama elaborado por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026.</em></p>
+<p style="font-size: 0.85rem; color: var(--dp-muted); text-align: center;"><strong>Figura 1:</strong> Diagrama de fluxo da sistemática cíclica de avaliação por pares na disciplina. <em>Fonte: Diagrama elaborado por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026.</em></p>
+
+### 2.1 Aplicação das 6 Fases da Inspeção de Fagan (1976)
+
+Toda atividade de auditoria neste portal (tanto a autoinspeção do Grupo 08 quanto as inspeções inter-grupos sobre o Grupo 07 e o Grupo 01) estrutura-se explicitamente nas **6 fases sequenciais de Michael E. Fagan (1976)**, conforme detalhado na **Tabela 2A**.
+
+**Tabela 2A:** Aplicação consolidada das 6 fases de Fagan (1976) no portal de verificação
+
+| # | Fase de Fagan | Como é aplicada na Autoinspeção (G08) | Como é aplicada nas Inspeções Inter-Grupos (G07 e G01) | Evidência Principal |
+| :-: | :--- | :--- | :--- | :--- |
+| **1** | **Planejamento (*Planning*)** | Definição dos 87 artefatos-alvo, congelamento das 16 listas (`v1.0` a `v2.2`, 414 itens) e partição por tarefa (`CF01` a `CF03`). | Seleção da branch `main` publicada de G07 (`12913da`) e G01 (`1d3c8f7`), alocação de inspetores por tarefa equivalente. | [Catálogo de Listas](listas/index.md) e [Cronograma](../planejamento/cronograma-planejado.md) |
+| **2** | **Visão Geral (*Overview*)** | Alinhamento da arquitetura modular do projeto e definição do protocolo de navegação no GitPages. | Mapeamento da estrutura de diretórios, tarefas e integrantes ativos de G07 e G01. | [Ata 8](../atas/ata8.md) e Seção 2 dos relatórios |
+| **3** | **Preparação (*Preparation*)** | Leitura individual prévia dos artefatos publicados no GitPages usando as 16 listas normativas, levantando versões e defeitos. | Leitura independente dos artefatos reais de G07 e G01 no GitPages, registrando versão semântica, link direto e status por item. | [Auditoria 414 Itens](grupo08/auditoria-414-itens.md), [G07 E8](grupo07/etapa8.md), [G01 E8](grupo01/etapa8.md) |
+| **4** | **Reunião de Inspeção (*Inspection Meeting*)** | Sessões individuais gravadas percorrendo os artefatos reais na versão *pré-rework*, registrando defeitos sem corrigi-los na hora. | Sessões individuais gravadas por tarefa percorrendo o GitPages real de G07 e G01, justificando cada veredito e `N/A`. | Vídeos individuais por integrante e grupo |
+| **5** | **Retrabalho (*Rework*)** | Correção dos defeitos pelos autores em branches dedicadas (`RW-01..12` e saneamentos subsequentes) com incremento de versão. | Emissão de Plano de Ação Corretiva em 7 Passos direcionado às equipes autoras de G07 e G01. | Seção 9 de [Entregas 1–8](grupo08/entregas-1-a-8.md) e Planos em 7 Passos |
+| **6** | **Acompanhamento (*Follow-up*)** | Conferência do fechamento dos defeitos, compilação `mkdocs build --strict` verde, métricas *Pré vs. Pós-Rework* e PDF atualizado. | Verificação evolutiva entre etapas (E2/E4/E6/E8 em G07 e E3/E5/E7/E8 em G01) e atualização dos PDFs. | Relatórios de etapa e [Entrega 8](../entregas/entrega8.md) |
+
+_Legenda de siglas: `G08` (Grupo 08), `G07` (Grupo 07), `G01` (Grupo 01), `CF01–CF03` (Casos/Fluxos Funcionais 01 a 03), `N/A` (Não Aplicável), `E8` (Etapa 8), `E2–E7` (Etapas 2 a 7), `RW` (Rework / Retrabalho) e `PDF` (Portable Document Format)._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna com base em Fagan (1976), 2026._
 
 ---
 
@@ -66,7 +84,7 @@ A Tabela 2 sintetiza os acessos diretos aos instrumentos de verificação, relat
 | :--- | :--- | :---: | :---: |
 | **Listas de Verificação por Artefato** | 16 listas temáticas (`v1.0` a `v2.2` — 414 itens e 325 recortes) com autoria nominal por item (Prof. André e equipe), citações diretas e mais de 200 recortes da literatura | Etapas 1 a 8 | [:material-folder-multiple: Acessar Listas por Artefato](listas/index.md) |
 | **Checklists Normativos (Por Entrega)** | Instrumentos em branco padronizados agrupados por entrega com perguntas objetivas, fontes canônicas e colunas de autoria e data/hora | Etapas 1 a 8 | [:material-format-list-checks: Acessar Checklists](lista-verificacao.md) |
-| **Auto-Avaliação (Grupo 08)** | Relatório conclusivo de conformidade e retrabalho dos artefatos desenvolvidos pelo Grupo 08 | Etapas 1 a 8 | [:material-check-decagram: Acessar Autoavaliação](grupo08.md) |
+| **Auto-Avaliação (Grupo 08)** | Relatório conclusivo de conformidade e retrabalho dos artefatos desenvolvidos pelo Grupo 08 | Etapas 1 a 8 | [:material-check-decagram: Acessar Autoavaliação](grupo08/index.md) |
 | **Avaliação do Grupo -1** | Auditoria técnica e pedagógica do Grupo 07 (Portal PCI Concursos) | Hub Central, Etapas 2, 4, 6 e 8 (Auditoria Global) | [:material-account-arrow-left: Acessar Auditoria Grupo 07](grupo07/index.md) |
 | **Avaliação do Grupo +1** | Auditoria técnica e pedagógica do Grupo 01 (Microsoft Teams) | Hub Central, Etapas 3, 5, 7 e 8 (Auditoria Global) | [:material-account-arrow-right: Acessar Auditoria Grupo 01](grupo01/index.md) |
 | **Entrega 8 (Consolidação)** | Síntese oficial da Entrega 8 e acesso unificado aos instrumentos normativos e auditorias | Etapa 8 | [:material-flag-checkered: Acessar Entrega 8](../entregas/entrega8.md) |
@@ -152,6 +170,7 @@ A **Tabela 4** documenta a evolução histórica deste Portal de Verificação.
 | `1.2` | 16/11/2026 | Atualização do fluxo cíclico, Tabela 2 e destaques com a inclusão da auditoria da Etapa 7 do Grupo +1 (Grupo 01 — Microsoft Teams). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.3` | 19/11/2026 | Atualização da cobertura dos módulos de Checklists Normativos e Auto-Avaliação do Grupo 08 para as Etapas 1 a 8 (Entrega 8 — Auditoria Global). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.0` | 20/11/2026 | Integração do Catálogo de Listas de Verificação por Artefato (15 módulos temáticos), vínculo com a Entrega 8 e inclusão da validação pela lista de governança `DG-01` a `DG-11` do Prof. André Barros de Sales. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `2.1` | 24/11/2026 | Inclusão da Seção 2.1 consolidando a aplicação explícita das 6 fases de Fagan (1976) na autoinspeção (G08) e nas inspeções inter-grupos (G07 e G01). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

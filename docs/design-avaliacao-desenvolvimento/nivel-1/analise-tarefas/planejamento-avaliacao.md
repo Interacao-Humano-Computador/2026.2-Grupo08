@@ -12,7 +12,7 @@ A distribuição de responsabilidades na concepção metodológica, desdobrament
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Perguntas investigativas da Tarefa 2 (Criação de Eventos Presenciais — CF02), planejamento de sessões e alinhamento metodológico (#104) | 22/10/2026 | 03:30 - 04:00 | Nenhuma | Auditoria humana cruzada dos critérios e adequação ao fluxo de criação e publicação de eventos. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Perguntas investigativas da Tarefa 3 (Busca Avançada e Filtros Facetados), matriz de discrepâncias de HTA e revisão ética | 12/10/2026 | 04:00 - 04:30 | Nenhuma | Verificação da rastreabilidade das questões de busca e conformidade do TCLE. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -76,7 +76,7 @@ graph TD
 ```
 
 **Figura 2** — Fluxo das etapas do Framework DECIDE aplicado à avaliação da Análise de Tarefas.  
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021), 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna com base em Barbosa e Silva (2021), 2026._
 
 ---
 
@@ -108,7 +108,7 @@ A Tabela 2 apresenta o desdobramento dos objetivos em perguntas investigativas e
 | **Tarefa 3: Busca Avançada e Filtros** | **PT07** | Se a busca retornar muitos resultados genéricos, você costuma refinar os termos ou utilizar filtros de categoria e distribuição? | Avaliar a decisão de transição entre o Método de Busca Direta e o Método de Filtros Facetados no modelo GOMS. |
 | **Geral / Modelo Mental** | **PT08** | Há alguma etapa no fluxo de realização dessas tarefas que parece desnecessária, confusa ou que está faltando? | Identificar operações atômicas ausentes na modelagem hierárquica ou passos que violam expectativas de usabilidade. |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021), 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna com base em Barbosa e Silva (2021), 2026._
 
 A Tabela 2 orienta a inquirição sobre a representação da HTA, permitindo confrontar a engenharia cognitiva da equipe com a realidade de campo.
 
@@ -161,7 +161,7 @@ A Tabela 3 apresenta a distribuição das sessões de avaliação da análise de
 | **ST03 (T03)** | 22/10/2026 | 16:20 - 16:40 | Tarefa 3 (Busca Avançada e Filtros) | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Participante 3 (P3 — Graduando UnB) | Presencial — FGA/UnB (Salas UAC) |
 | **ST04 (Reserva)** | 23/10/2026 | 10:00 - 10:40 | Tarefa Reserva / Validação Cruzada | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Participante 4 (P4 — Graduando UnB) | Presencial — FGA/UnB (Salas UAC) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ### 6.4 Papel do Teste-Piloto de Nível 1
 
@@ -209,7 +209,7 @@ A Tabela 4 apresenta o modelo formal que será utilizado no documento de consoli
 | **DISC-HTA-02** | Tarefa 2 (Criação de Eventos Presenciais) | Operação 3.2 (Ajuste no Mapa) | Exemplo: Participante teve dificuldade em posicionar o pin sem o campo de busca. | Médio | Tornar obrigatório o preenchimento prévio do endereço para centralizar o mapa. |
 | **DISC-HTA-03** | Tarefa 3 (Busca e Filtros) | Operação 2.2 (Filtros Avançados) | Exemplo: Usuário tenta digitar filtro de distro direto no campo simples. | Médio | Modelar suporte a operadores inline de busca (ex.: `distro:mint`). |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021), 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna com base em Barbosa e Silva (2021), 2026._
 
 ---
 
@@ -229,7 +229,7 @@ A Tabela 5 apresenta a autoavaliação da conformidade do planejamento da avalia
 | **CHK-AT-06** | O documento inclui o Script Oral Literal de leitura prévia do TCLE nos primeiros 60 segundos gravados? | Resolução CNS nº 510/2016; Diretrizes da Disciplina | ✅ Sim | A Seção 7 transcreve o texto literal em destaque com a solicitação obrigatória de consentimento gravado. |
 | **CHK-AT-07** | Todas as tabelas e figuras possuem numeração, legendas, fontes e chamadas formais no texto? | Padrão Editorial FGA/UnB | ✅ Sim | 100% das 5 tabelas e 2 figuras possuem chamadas nominais antecedentes no texto (zero tabelas/figuras órfãs). |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021) e Sales (2026), 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna com base em Barbosa e Silva (2021) e Sales (2026), 2026._
 
 ---
 
@@ -245,7 +245,7 @@ A Tabela 6 documenta o histórico evolutivo deste artefato.
 | `1.1` | 20/10/2026 | Adequação formal para modalidade presencial no campus da FGA/UnB em sessão única contínua com Storyboards (Issue #100): percurso procedural em notebook, condução autônoma individual em ambiente silencioso e gravação estável sobre a mesa, alinhamento do cronograma para 22/10 e realização do ensaio piloto em 21/10. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.2` | 22/10/2026 | Atualização das Tabelas 1, 2, 3 e 4 alinhando a Tarefa 2 à Criação de Eventos Presenciais (CF02), com reformulação das perguntas PT04 e PT05 (#104). | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva, Edvaldo Soares Brasileiro Filho e Vinicius Silva Araruna, 2026._
 
 ---
 

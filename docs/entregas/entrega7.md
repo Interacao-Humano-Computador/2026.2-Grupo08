@@ -9,7 +9,7 @@ A Tabela 1 apresenta a matriz de governança, divisão de atribuições e declar
 | Integrante | Atribuição no Artefato | Data | Horário | Ferramenta de IA Utilizada | Propósito do Uso de IA |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | **Tech Lead / PO / Autor da Tarefa 1**: Estruturação geral da síntese da Entrega 7, matriz de rastreabilidade de Nível 3, consolidação dos resultados empíricos da amostra de 3 participantes na Tarefa 1 (tempo médio de `91,3 s` vs. `135,3 s` KLM e escore SUS médio de `82,5 pontos`), autoavaliação de Fagan e incorporação dos registros audiovisuais no YouTube. | 12/11/2026 | 19:15 - 20:30 | Claude Design (Anthropic) e Claude (LLM) | Construção do protótipo computacional de alta fidelidade da Tarefa 1 no Claude Design, apoio na formatação sintática de tabelas Markdown e verificação de consistência terminológica. |
-| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Autor da Tarefa 2 / Coautor da Entrega 7**: Concepção e desenvolvimento frontend da aplicação web interativa em alta fidelidade da Tarefa 2 (`prototipo-tarefa2/`), documentação e galeria em `prototipo-alta-fidelidade-tarefa2.md`, execução do teste-piloto e das 3 sessões empíricas com usuários (`relato-resultados-tarefa2.md`), modelagem do cenário e perguntas investigativas (`PAF-T2-01` a `07`) e revisão por pares. | 11/11/2026 a 15/11/2026 | 14:00 - 18:30 | Google Gemini (LLM) e Antigravity | Apoio na codificação de componentes dinâmicos (relógio 24h, mapa FGA e QR Code SVG), formatação de tabelas Markdown e validação da matriz de rastreabilidade. |
+| [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Autor da Tarefa 2 / Coautor da Entrega 7**: Concepção e desenvolvimento frontend da aplicação web interativa em alta fidelidade da Tarefa 2 (`prototipo-tarefa2/`), documentação e galeria em `prototipo-alta-fidelidade-tarefa2.md`, execução do teste-piloto e das 3 sessões empíricas com usuários (`relato-resultados-tarefa2.md`), modelagem do cenário e perguntas investigativas (`PAF-T2-01` a `07`) e revisão por pares. | 11/11/2026 a 15/11/2026 | 14:00 - 18:30 | Google Gemini (LLM) | Apoio na codificação de componentes dinâmicos (relógio 24h, mapa FGA e QR Code SVG), formatação de tabelas Markdown e validação da matriz de rastreabilidade. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Coautor e Revisor Metodológico (Tarefa 3)**: Conferência de conformidade com os critérios de inspeção de Fagan, checagem da anonimização LGPD e auditoria dos links integrados. | 12/11/2026 | 20:50 - 21:10 | — | Revisão humana por pares e conferência normativa. |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho, 2026._
@@ -28,6 +28,14 @@ No **Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999)**, a En
    Condução empírica presencial de testes de usabilidade com **3 participantes voluntários anônimos (P1, P2 e P3)** aderentes ao perfil da persona primária **Lucas Mendonça** (alcançando cobertura teórica de **67,15%** dos problemas de interface), avaliando tempos cronometrados de execução frente ao baseline preditivo do **KLM (Keystroke-Level Model)** e mensurando a satisfação psicométrica padronizada através da **System Usability Scale (SUS — Brooke, 1996)**;
 3. **Direcionamento do Reprojeto Final:**  
    Catalogação das oportunidades de melhoria segundo a Escala de Severidade de Jakob Nielsen (1994), preparando a interface do [Fórum Diolinux Plus](https://plus.diolinux.com.br) para a consolidação final do projeto na Etapa 8.
+
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s), [40:07](https://youtu.be/bTO_ZKRyQnY?t=40m07s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [12:00](https://youtu.be/fhSPEVU0mYI?t=12m00s), [14:10](https://youtu.be/fhSPEVU0mYI?t=14m10s).
+    - **Inspeção do Grupo 01 — Geral + T1 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Protótipo de Alta Fidelidade (`Lista 14`: [43:02](https://youtu.be/AnF4fOPFRJw?t=43m02s)).
+    - **Inspeção do Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: Protótipo de Alta Fidelidade (`Lista 14`: [11:55](https://youtu.be/A43-3t5ugoc?t=11m55s)).
 
 ---
 

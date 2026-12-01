@@ -43,7 +43,7 @@ Em consonância com o modelo bioético de Beauchamp e Childress (2013) e com as 
 | **Princípio da Não-Maleficência** | Garantia explícita de que a pesquisa não acarretará danos físicos, morais, psicológicos ou sociais aos participantes (*Barbosa & Silva, 2021, p. 141*). | Anonimização total de identidades; não divulgação de e-mails, endereços IP ou nomes reais; realização das sessões em ambiente confortável; e suspensão imediata caso seja percebido qualquer sinal de cansaço ou constrangimento. |
 | **Princípio da Justiça e Equidade** | Distribuição justa e equitativa dos ônus e benefícios da pesquisa, evitando a exploração de populações vulneráveis (*Beauchamp & Childress, 2013*). | Recrutamento público, transparente e não discriminatório entre membros da comunidade de software livre e estudantes universitários, tratando todos os participantes com igual consideração e respeito. |
 
-_Fonte: Elaborada pelos autores com base em Barbosa e Silva (2021) e Beauchamp e Childress (2013), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base em Barbosa e Silva (2021) e Beauchamp e Childress (2013), 2026._
 
 Conforme evidenciado na Tabela 1, todos os métodos de elicitação empregados pelo grupo subordinam-se estritamente à integridade e ao bem-estar dos participantes. A Figura 1 apresenta o referencial teórico que embasa estes princípios.
 
@@ -112,7 +112,7 @@ A Tabela 2 apresenta o modelo oficial do TCLE adotado pelo Grupo 08 para aplica�
 | **Canais de Contato dos Pesquisadores** | Para dúvidas, esclarecimentos ou solicitação de exclusão de dados, os pesquisadores podem ser contatados via GitHub institucional do projeto: `https://github.com/Interacao-Humano-Computador/2026.2-Grupo08` ou pelo e-mail institucional da Universidade de Brasília. |
 | **Declaração de Consentimento** | De posse de todas as informações acima descritas, declaro que compreendi os objetivos e as garantias da pesquisa:<br><br>**( &nbsp; ) Dou meu consentimento livre e esclarecido para a realização da pesquisa e gravação.**<br>**( &nbsp; ) Não consinto com a realização da pesquisa.** |
 
-_Fonte: Elaborada pelos autores com base nas diretrizes de Barbosa e Silva (2021, Exemplo 7.1, p. 142), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base nas diretrizes de Barbosa e Silva (2021, Exemplo 7.1, p. 142), 2026._
 
 A Tabela 2 garante que nenhum usuário participe da investigação sem pleno conhecimento de seus direitos e garantias éticas. A exigência do consentimento prévio gravado e dos termos é respaldada pela literatura conforme ilustrado na Figura 2.
 
@@ -135,7 +135,7 @@ Nas atividades de elicitação empírica direta com usuários (Entrevistas Semie
 | **P1** | Estudante de Engenharia de Software (UnB Gama) — Usuário Aprendiz / Novato em Linux (Ubuntu 24.04 LTS) | 09/10/2026 | 12 min 45 s | 00:00 – 00:52 | Verbal explícito registrado em áudio e vídeo (*"Sim, compreendi e autorizo a participação e a gravação"*) | Gustavo Antonio Rodrigues e Silva | Sessão gravada no Google Meet sob custódia da equipe; dados pessoais preservados conforme LGPD; vídeo a ser indexado em modo Não Listado no YouTube. |
 | **P2** | Estudante de Ciência da Computação (UnB Darcy Ribeiro) — Usuário Aprendiz / Intermediário em Linux (Fedora 40) | 09/10/2026 | 14 min 10 s | 00:00 – 00:48 | Verbal explícito registrado em áudio e vídeo (*"Sim, autorizo a gravação e a participação na pesquisa"*) | Edvaldo Soares Brasileiro Filho | Sessão gravada no Google Meet sob custódia da equipe; dados pessoais preservados conforme LGPD; vídeo a ser indexado em modo Não Listado no YouTube. |
 
-_Fonte: Elaborada pelos autores com base nas sessões gravadas de entrevistas semiestruturadas, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base nas sessões gravadas de entrevistas semiestruturadas, 2026._
 
 Conforme demonstrado na Tabela 3, 100% dos participantes que interagiram diretamente com os pesquisadores tiveram seus direitos devidamente esclarecidos e manifestaram consentimento gravado antes de qualquer pergunta ou demonstração de interface, assegurando a validade ética e científica dos requisitos elicitados.
 
@@ -160,7 +160,7 @@ A Tabela 4 especifica as regras de implementação mandatória que devem ser con
 | **Direito de Desistência** | Informação explícita de que o fechamento da aba do navegador antes do envio cancela a submissão sem qualquer registro ou penalidade. | Texto informativo em destaque no rodapé da primeira seção. |
 | **Canal Institucional de Contato** | Disponibilização do link do repositório público do projeto no GitHub para solicitação de informações ou revogação de participação. | Link funcional informado no cabeçalho do formulário. |
 
-_Fonte: Elaborada pelos autores com base na Resolução CNS nº 510/2016 e Lei nº 13.709/2018 (LGPD), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base na Resolução CNS nº 510/2016 e Lei nº 13.709/2018 (LGPD), 2026._
 
 ---
 
@@ -180,7 +180,7 @@ A Tabela 5 apresenta a autoavaliação da conformidade metodológica do artefato
 | **ET-06** | São registradas evidências empíricas auditáveis de apresentação e consentimento dos participantes reais da pesquisa? | Issue #39; Apontamento da Banca de IHC | ✅ Sim | A Tabela 3 consolida o log formal dos participantes P1 e P2 com minutagem do script gravado e manifestação de consentimento. |
 | **ET-07** | O artefato define o protocolo de consentimento para instrumentos eletrônicos remotos (formulários digitais)? | Resolução CNS nº 510/2016, Art. 15, inciso IV | ✅ Sim | A Tabela 4 detalha as 5 salvaguardas técnicas e éticas para formulários assíncronos. |
 
-_Fonte: Elaborada pelos autores com base nas rubricas de IHC (Sales, 2026) e Barbosa e Silva (2021), 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna com base nas rubricas de IHC (Sales, 2026) e Barbosa e Silva (2021), 2026._
 
 ---
 
@@ -196,7 +196,7 @@ A Tabela 6 documenta o histórico de modificações deste artefato.
 | `1.1` | 09/10/2026 | Inclusão do roteiro textual padronizado de leitura prévia e consentimento verbal gravado do TCLE | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 11/10/2026 | Inclusão do log formal de consentimento dos participantes P1 e P2 (Tabela 3), protocolo para formulários eletrônicos (Tabela 4), lista de verificação com 7 itens (Tabela 5) e linha de autoria teórica (Issue #39) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 
 ---
 

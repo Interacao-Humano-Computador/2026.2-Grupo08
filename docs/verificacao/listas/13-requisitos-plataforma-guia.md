@@ -12,7 +12,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Revisão de conformidade estrutural, navegação e checagem de links | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e validação editorial |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -230,7 +230,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `1.0` | 07/10/2026 | Diagnóstico inicial em 18 itens da Entrega 3 (`Grupo08ViniciusSilvaArarunaInspecaoEntrega3.pdf`) e autoinspeção do Guia de Estilo (`guia-de-estilo.md`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.0` | 20/11/2026 | Separação em instrumento normativo por artefato reunindo os 13 itens do Prof. André (pp. 10–12), 18 critérios analíticos `IE3-01..18`, 10 critérios `GE-G01..10` do Guia de Estilo, colunas de autoria/avaliação e validação `DG-01` a `DG-11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

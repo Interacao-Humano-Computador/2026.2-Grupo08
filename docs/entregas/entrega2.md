@@ -20,6 +20,14 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 A **Entrega 2** inaugura a **Fase 1 (Análise de Requisitos)** do Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999) sobre o **Fórum Diolinux Plus**. O foco desta etapa consiste em compreender empiricamente quem são os usuários da comunidade (por meio de questionário e entrevistas), estabelecer as salvaguardas bioéticas e legais da pesquisa envolvendo seres humanos (Resolução CNS nº 510/2016, LGPD e TCLE), modelar o elenco de personas e cenários de interação e decompor formalmente as tarefas centrais utilizando **HTA (Análise Hierárquica de Tarefas)**, **CMN-GOMS** e **CTT (Árvores de Tarefas Concorrentes)**.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [18:02](https://youtu.be/bTO_ZKRyQnY?t=18m02s), [23:49](https://youtu.be/bTO_ZKRyQnY?t=23m49s), [35:27](https://youtu.be/bTO_ZKRyQnY?t=35m27s), [37:05](https://youtu.be/bTO_ZKRyQnY?t=37m05s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [03:00](https://youtu.be/fhSPEVU0mYI?t=3m00s), [04:13](https://youtu.be/fhSPEVU0mYI?t=4m13s), [09:20](https://youtu.be/fhSPEVU0mYI?t=9m20s), [10:50](https://youtu.be/fhSPEVU0mYI?t=10m50s), [11:15](https://youtu.be/fhSPEVU0mYI?t=11m15s).
+    - **Inspeção do Grupo 07 — Geral + T1 ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**: Cenários (`Lista 02`: [15:31](https://youtu.be/bZ7z7KnKq4E?t=15m31s)), Perfil/Coleta/Ética (`Lista 03`: [21:12](https://youtu.be/bZ7z7KnKq4E?t=21m12s)), Elenco/Personas (`Listas 08 e 09`: [35:28](https://youtu.be/bZ7z7KnKq4E?t=35m28s), [36:30](https://youtu.be/bZ7z7KnKq4E?t=36m30s)) e HTA/CTT (`Listas 10 e 11`: [38:11](https://youtu.be/bZ7z7KnKq4E?t=38m11s), [39:37](https://youtu.be/bZ7z7KnKq4E?t=39m37s)).
+    - **Inspeção do Grupo 07 — T3 Leonardo ([`fPrKip7Ow2s`, 14:11](https://youtu.be/fPrKip7Ow2s))**: Cenários (`Lista 02`: [02:30](https://youtu.be/fPrKip7Ow2s?t=2m30s)), Perfil/Coleta/Ética (`Lista 03`: [03:23](https://youtu.be/fPrKip7Ow2s?t=3m23s)), Elenco/Personas (`Listas 08 e 09`: [07:48](https://youtu.be/fPrKip7Ow2s?t=7m48s), [08:41](https://youtu.be/fPrKip7Ow2s?t=8m41s)) e HTA/CTT (`Listas 10 e 11`: [09:05](https://youtu.be/fPrKip7Ow2s?t=9m05s), [09:25](https://youtu.be/fPrKip7Ow2s?t=9m25s)).
+
 ---
 
 ## 2. Matriz de Rastreabilidade dos Artefatos da Entrega 2

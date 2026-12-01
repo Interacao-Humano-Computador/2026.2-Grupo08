@@ -12,7 +12,7 @@ A Tabela 1 apresenta a matriz de responsabilidades e atribuições na consolida�
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Coautor e Avaliador**: Consolidação dos resultados da avaliação da Tarefa 2 (Eventos Presenciais — CF02), integração do Storyboard 2, condução e gravação síncrona da apresentação da Entrega 5 (22:30 - 22:44), redação da Ata 7 e revisão metodológica da Entrega 5. | 25/10/2026 | Google Gemini (LLM) | Suporte na estruturação Markdown e checagem de hiperligações. |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Coautor e Avaliador**: Consolidação dos resultados da avaliação da Tarefa 3 (Grade de Disponibilidade e Agendamento), condução e gravação síncrona da apresentação da Entrega 5 (22:30 - 22:44), revisão dos instrumentos de observação e validação de consistência. | 25/10/2026 | — | Apresentação síncrona, elaboração e validação de conteúdo. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -24,6 +24,14 @@ Conforme estabelecido pelo **Ciclo de Vida de Deborah Mayhew (1999)** e pelo Pla
 
 1. **Conclusão Formativa do Nível 1 (Modelagem Conceitual e Baixa Fidelidade):** Consolidação dos dados empíricos colhidos nas sessões presenciais com discentes voluntários, formalizados no **Relato dos Resultados da Avaliação do Storyboard** e no **Relato dos Resultados da Avaliação da Análise de Tarefas**, com mapeamento minucioso dos problemas encontrados classificados pela escala de severidade de Nielsen (0 a 4);
 2. **Projeção e Planejamento do Nível 2 (Padrões de Design e Prototipação em Papel):** Formulação completa do **Planejamento da Avaliação do Protótipo de Papel** e do **Planejamento do Relato dos seus Resultados**, preparando a esteira de testes formativos para validar componentes, navegação e modais antes do desenvolvimento de protótipos de alta fidelidade.
+
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega e sobre a inspeção por pares correspondente:
+
+    - **Artefatos do Grupo 08 — Geral + T1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [34:32](https://youtu.be/bTO_ZKRyQnY?t=34m32s), [37:40](https://youtu.be/bTO_ZKRyQnY?t=37m40s).
+    - **Artefatos do Grupo 08 — T3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [07:40](https://youtu.be/fhSPEVU0mYI?t=7m40s), [12:00](https://youtu.be/fhSPEVU0mYI?t=12m00s).
+    - **Inspeção do Grupo 01 — Geral + T1 ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**: Storyboard (`Lista 01`: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)), Planejamento/Relato (`Lista 06`: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)) e Protótipo de Papel (`Lista 12`: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)).
+    - **Inspeção do Grupo 01 — T3 Lucas Sales ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**: Storyboard (`Lista 01`: [01:50](https://youtu.be/A43-3t5ugoc?t=1m50s)), Planejamento/Relato (`Lista 06`: [05:55](https://youtu.be/A43-3t5ugoc?t=5m55s)) e Protótipo de Papel (`Lista 12`: [09:40](https://youtu.be/A43-3t5ugoc?t=9m40s)).
 
 ---
 
@@ -47,7 +55,7 @@ A Tabela 2 relaciona todos os artefatos constitutivos da Entrega 5, com indicaç
 | **Nível 2 — Tarefa 3 (Agendamento)** | [Planejamento do Protótipo de Papel (Agendamento)](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao-agendamento.md) | Framework DECIDE para prototipação em papel da grade de horários, papéis, roteiro e checklist de 15 critérios | [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 | **Nível 2 — Tarefa 3 (Agendamento)** | [Relato dos Resultados do Protótipo de Papel (Agendamento)](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-agendamento.md) | Avaliação empírica com 3 participantes (G.C, L.P.A, O.M.T.P), vídeos de teste-piloto e avaliação, severidade de Nielsen e reprojeto | [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -72,13 +80,13 @@ A Tabela 3 apresenta os dados cadastrais da gravação da apresentação oficial
 | **Ambiente de Gravação** | Sessão síncrona remota via Google Meet com compartilhamento dos artefatos oficiais na Wiki |
 | **Ata de Reunião Vinculada** | [Ata 7 — Gravação da Apresentação da Entrega 5](../atas/ata7.md) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 #### Reprodução Audiovisual da Apresentação Oficial
 
 <div style="text-align: center; margin: 1.5rem 0;" markdown="1">
   <iframe width="100%" height="450" src="https://www.youtube-nocookie.com/embed/KO4E0UjvhOw" title="Apresentação Oficial da Entrega 5 - Grupo 08 - IHC 2026.2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 8px; max-width: 800px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);"></iframe>
-  <p style="font-size: 0.85rem; color: #64748B; margin-top: 0.5rem;"><strong>Vídeo 1</strong> — Gravação oficial da apresentação da Entrega 5 (Nível 1 e Nível 2). <em>Fonte: Autores (Grupo 08), 2026.</em></p>
+  <p style="font-size: 0.85rem; color: #64748B; margin-top: 0.5rem;"><strong>Vídeo 1</strong> — Gravação oficial da apresentação da Entrega 5 (Nível 1 e Nível 2). <em>Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026.</em></p>
   <p style="font-size: 0.9rem; margin-top: 0.25rem;"><a href="https://youtu.be/KO4E0UjvhOw" target="_blank" rel="noopener noreferrer">Assistir diretamente no YouTube (Não Listado): https://youtu.be/KO4E0UjvhOw</a></p>
 </div>
 
@@ -129,7 +137,7 @@ A Tabela 5 consolida o mapeamento dos registros audiovisuais de apresentação e
 | **Avaliação Protótipo de Papel — Tarefa 3 (P2: L.P.A)** | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Avaliação presencial do Protótipo de Papel com P2 (L.P.A) | 🟢 Concluído | [Assistir no YouTube (A2332bwnapc)](https://youtu.be/A2332bwnapc) |
 | **Avaliação Protótipo de Papel — Tarefa 3 (P3: O.M.T.P)** | [Edvaldo Soares](https://github.com/PajeMurici-dev) | Avaliação presencial do Protótipo de Papel com P3 (O.M.T.P) | 🟢 Concluído | [Assistir no YouTube (DVX80C-Fvlc)](https://youtu.be/DVX80C-Fvlc) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -138,7 +146,7 @@ _Fonte: Elaborada pelos autores, 2026._
 - **Storyboard 2 (Gustavo Antonio Rodrigues e Silva):** [Acessar Storyboard 2](../design-avaliacao-desenvolvimento/storyboards.md#2-storyboard-2-criacao-e-divulgacao-de-workshop-presencial-de-linux-gustavo-antonio) — Organização e divulgação de workshop presencial de Linux com mapa interativo e credenciamento.
 - **Storyboard 3 (Edvaldo Soares Brasileiro Filho):** [Acessar Storyboard 3](../design-avaliacao-desenvolvimento/storyboards.md#4-storyboard-3-grade-de-disponibilidade-e-agendamento-de-reunioes-no-forum-diolinux-edvaldo-soares) — Disponibilização e reserva de horários em grade interativa para mentoria e resolução de problemas de inicialização.
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -154,7 +162,7 @@ A Tabela 5 sintetiza a distribuição das funcionalidades prioritárias sob resp
 | **Gustavo Antonio Rodrigues e Silva** | Criação e Divulgação de Workshop Presencial (`CF02`) | [Storyboard 2 (8 quadros A4)](../design-avaliacao-desenvolvimento/storyboards.md#2-storyboard-2-criacao-e-divulgacao-de-workshop-presencial-de-linux-gustavo-antonio) e HTA de Eventos Presenciais | • [Teste-Piloto](../design-avaliacao-desenvolvimento/nivel-1/teste-piloto.md)<br>• [Relato do Storyboard](../design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados.md)<br>• Sessão S02 com L.C.F | • [Planejamento do Protótipo de Papel](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao.md)<br>• Roteiro de tarefas de eventos presenciais | • Dúvida transitória sobre ajuste fino de pin no mapa (Severidade 2)<br>• Falta de confirmação imediata de raio visual (Severidade 2) | • Adicionar autocompletar com geolocalização e raio visual no mapa interativo |
 | **Edvaldo Soares Brasileiro Filho** | Grade de Disponibilidade e Agendamento de Dúvidas / Mentorias (`CF03`) | [Storyboard 3 (8 quadros)](../design-avaliacao-desenvolvimento/storyboards.md#4-storyboard-3-grade-de-disponibilidade-e-agendamento-de-reunioes-no-forum-diolinux-edvaldo-soares) e Modelagem HTA/CTT de Agendamento | • [Teste-Piloto](../design-avaliacao-desenvolvimento/nivel-1/teste-piloto.md)<br>• [Relato do Storyboard](../design-avaliacao-desenvolvimento/nivel-1/storyboard/relato-resultados.md)<br>• [Relato de Tarefas](../design-avaliacao-desenvolvimento/nivel-1/analise-tarefas/relato-resultados.md)<br>• Sessão S03/T03 com G.H.R | • [Planejamento do Protótipo de Papel (Agendamento)](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/planejamento-avaliacao-agendamento.md)<br>• [Relato dos Resultados (Agendamento)](../design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-agendamento.md)<br>• Avaliação com 3 participantes (G.C, L.P.A, O.M.T.P) | • Falta de identificação explícita de fuso horário na grade (Severidade 1)<br>• Contraste entre slots livres e ocupados precisa de legenda (Severidade 2)<br>• Desejo de anexar logs no formulário (Severidade 2) | • Incluir rótulo explicativo de fuso (GMT-3) e legenda de status no topo da grade<br>• Adicionar campo opcional de anexo de log<br>• Inserir confirmação com feedback imediato de agendamento |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -183,7 +191,7 @@ A Tabela 6 documenta a evolução histórica desta página de consolidação.
 | `1.4` | 25/10/2026 | Estruturação dinâmica da Entrega 5 com integração da Apresentação Individual da Tarefa 1 (Vinicius Silva Araruna), consolidação da matriz de artefatos de Nível 1 e 2 por integrante e container de vídeo dedicado. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.5` | 25/10/2026 | Incorporação da gravação oficial da apresentação da Entrega 5 no YouTube (KO4E0UjvhOw), metadados da sessão realizada por Gustavo Antonio e Edvaldo Soares (22:30 às 22:44), vinculação da Ata 7 e inserção do player audiovisual. | [Gustavo Antonio](https://github.com/gus-ant) | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

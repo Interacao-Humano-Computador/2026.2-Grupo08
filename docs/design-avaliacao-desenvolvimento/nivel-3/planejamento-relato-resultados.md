@@ -48,15 +48,18 @@ Conforme preconizado pela literatura clássica de Engenharia de Usabilidade (*Ba
 
 ## 3. Modelos de Matrizes Tabulares Padronizadas para a Etapa 7
 
-### 3.1 Modelo de Consolidação de Métricas Quantitativas e Escore SUS (Tarefa 1)
+### 3.1 Modelo de Consolidação de Métricas Quantitativas e Escore SUS (Tarefa 1 — n = 3)
 
-A Tabela 2 apresenta o modelo tabular padronizado que será preenchido após a sessão empírica com o Participante 1 (P1) para registrar o desempenho objetivo e o índice psicométrico SUS da Tarefa 1 no Figma.
+Em alinhamento com o modelo binomial de **Nielsen e Landauer (1993)** (`67,15%` de cobertura esperada para `n = 3` com `L = 0,31`) e com o princípio de ciclos enxutos de **Steve Krug (2014)**, a **Tabela 2** apresenta o modelo tabular padronizado que será preenchido após as sessões empíricas com **`n = 3` participantes representativos na Tarefa 1 (`P1`, `P2` e `P3`)** para registrar o desempenho objetivo, a média global e o índice psicométrico SUS.
 
-**Tabela 2** — Modelo de Consolidação de Métricas Quantitativas e Escore SUS da Tarefa 1 *(Template para a Etapa 7)*
+**Tabela 2** — Modelo de Consolidação de Métricas Quantitativas e Escore SUS da Tarefa 1 *(Template para a Etapa 7 — n = 3)*
 
 | ID | Participante / Perfil | Tempo Total na Tarefa (s) | Meta de Tempo (≤ 90s) / Baseline KLM (135,3s) | Tempo no Modal de IA (s) | Taxa de Conclusão (%) | Uso Correto do Botão `</> Bash` | Escore SUS Global (0–100) | Classificação Adjetiva SUS (Bangor et al., 2009) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **P1** | Discente de Engenharia de Software (UnB) — Aprendiz Linux | *[A preencher]* | *[Meta Atingida?]* | *[A preencher]* | *[A preencher]* | *[Sim / Não]* | *[A preencher]* | *[Grau A / B / C / D / F]* |
+| **P1** | Discente de TI (UnB) — Aprendiz Linux (*Lucas Mendonça*) | *[A preencher]* | *[Meta Atingida?]* | *[A preencher]* | *[A preencher]* | *[Sim / Não]* | *[A preencher]* | *[Grau A / B / C / D / F]* |
+| **P2** | Discente de TI (UnB) — Aprendiz Linux (*Lucas Mendonça*) | *[A preencher]* | *[Meta Atingida?]* | *[A preencher]* | *[A preencher]* | *[Sim / Não]* | *[A preencher]* | *[Grau A / B / C / D / F]* |
+| **P3** | Discente de TI (UnB) — Aprendiz Linux (*Lucas Mendonça*) | *[A preencher]* | *[Meta Atingida?]* | *[A preencher]* | *[A preencher]* | *[Sim / Não]* | *[A preencher]* | *[Grau A / B / C / D / F]* |
+| **Média Global (`n = 3`)** | Consolidação da Amostra da Tarefa 1 | *[A calcular]* | *[Comparação KLM]* | *[A calcular]* | *[A calcular]* | *[Taxa %]* | *[A calcular]* | *[Grau Médio]* |
 
 _Fonte: Elaborada por Vinicius Silva Araruna com base em Brooke (1996) e Bangor, Kortum e Miller (2009), 2026._
 
@@ -92,18 +95,45 @@ _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base em Nielsen (199
 
 ### 3.4 Modelo Estruturado de Registro de Problemas de Usabilidade e Severidade (Nielsen - Tarefa 1)
 
-A Tabela 3 apresenta o modelo formal que receberá as evidências de dificuldades, hesitações e barreiras ergonômicas diagnosticadas nas telas do Figma durante os testes da Tarefa 1.
+A Tabela 3 apresenta o modelo formal que receberá as evidências de dificuldades, hesitações e barreiras ergonômicas diagnosticadas nas telas do protótipo durante os testes da Tarefa 1 (`n = 3`: `P1`, `P2` e `P3`).
 
-**Tabela 3** — Modelo de Registro de Problemas de Usabilidade de Alta Fidelidade *(Exemplos Parametrizados para Calibração)*
+**Tabela 3** — Modelo de Registro de Problemas de Usabilidade de Alta Fidelidade *(Exemplos Parametrizados para Calibração — n = 3)*
 
-| ID | Frame / Overlay do Figma Afetado | Descrição da Evidência Observada no Teste | Dimensão de IHC / Token Impactado | Severidade de Nielsen (0 a 4) | Diretriz Específica de Reprojeto no Figma (Etapa 7) |
-| :---: | :--- | :--- | :--- | :---: | :--- |
-| **`PROB-AF-01`** | *Frame 01 — Home* | Voluntário demorou mais de 5 segundos para identificar o botão `+ Novo Tópico` na barra superior. | Visibilidade do Status / Contraste | **1 (Cosmético)** | Ajustar o padding e a saturação da cor primária `--tertiary` (`#0084FF`) para elevar o contraste. |
-| **`PROB-AF-02`** | *Frame 02 — Composer* | Usuário clicou no editor de código mas hesitou em como fechar o painel de *split-view*. | Controle e Liberdade do Usuário | **2 (Menor)** | Adicionar botão explícito de minimizar/fechar com ícone chevron no canto superior do editor. |
-| **`PROB-AF-03`** | *Overlay 01 — Modal IA* | Dúvida se a opção de adicionar tags em lote substituiria as tags já escolhidas manualmente. | Prevenção de Erros / Rótulos | **2 (Menor)** | Ajustar o texto do botão para: *"Acrescentar tags sugeridas mantendo as atuais"*. |
-| **`PROB-AF-04`** | *Frame 03 — Confirmação* | Usuário não percebeu de imediato que seu post já estava visível na listagem principal. | Feedback do Sistema | **1 (Cosmético)** | Adicionar microinteração de rolagem automática (*auto-scroll*) centralizando o tópico recém-criado. |
+| ID | Frame / Overlay Afetado | Descrição da Evidência Observada no Teste | Ocorrência (`P1`–`P3`) | Dimensão de IHC / Token Impactado | Severidade de Nielsen (0 a 4) | Diretriz Específica de Reprojeto (Etapa 7) |
+| :---: | :--- | :--- | :---: | :--- | :---: | :--- |
+| **`PROB-AF-01`** | *Frame 01 — Home* | Voluntário demorou mais de 5 segundos para identificar o botão `+ Novo Tópico` na barra superior. | *[Ex.: P1]* | Visibilidade do Status / Contraste | **1 (Cosmético)** | Ajustar o padding e a saturação da cor primária `--tertiary` (`#0084FF`) para elevar o contraste. |
+| **`PROB-AF-02`** | *Frame 02 — Composer* | Usuário clicou no editor de código mas hesitou em como fechar o painel de *split-view*. | *[Ex.: P1, P2]* | Controle e Liberdade do Usuário | **2 (Menor)** | Adicionar botão explícito de minimizar/fechar com ícone chevron no canto superior do editor. |
+| **`PROB-AF-03`** | *Overlay 01 — Modal IA* | Dúvida se a opção de adicionar tags em lote substituiria as tags já escolhidas manualmente. | *[Ex.: P2, P3]* | Prevenção de Erros / Rótulos | **2 (Menor)** | Ajustar o texto do botão para: *"Acrescentar tags sugeridas mantendo as atuais"*. |
+| **`PROB-AF-04`** | *Frame 03 — Confirmação* | Usuário não percebeu de imediato que seu post já estava visível na listagem principal. | *[Ex.: P1]* | Feedback do Sistema | **1 (Cosmético)** | Adicionar microinteração de rolagem automática (*auto-scroll*) centralizando o tópico recém-criado. |
 
 _Fonte: Elaborada por Vinicius Silva Araruna com base em Nielsen (1994), 2026._
+
+### 3.5 Matriz Planejada de Status de Resposta das Perguntas Investigativas (`PAF01`–`PAF08`)
+
+Para assegurar rastreabilidade integral entre o planejamento e o relato definitivo, a **Tabela 3A** define o modelo de consolidação do status de resposta de cada pergunta investigativa (`PAF01` a `PAF08`) frente aos três participantes (`P1`, `P2` e `P3`).
+
+**Tabela 3A** — Modelo de Status de Resposta das Perguntas Investigativas (`PAF01`–`PAF08`)
+
+| Código | Dimensão Avaliada | Critério de Verificação na Etapa 7 | Status Previsto de Resposta (`n = 3`) |
+| :---: | :--- | :--- | :--- |
+| **`PAF01`** | Descoberta e *Affordance* (`+ Novo Tópico`) | Localização imediata e primeiro clique sem varredura perdida | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF02`** | Hierarquia e *Split-View* | Preenchimento ordenado e compreensão do *live preview* | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF03`** | Assistência de Código (`</> Bash`) | Acionamento voluntário e clareza do rótulo do botão | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF04`** | Transparência da IA (Duplicidade) | Reconhecimento dos tópicos similares resolvidos no modal | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF05`** | Eficiência em Lote (`+3 tags`) | Uso da ação em lote frente à seleção manual | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF06`** | Clareza de Rótulos e Controle na IA | Distinção entre aplicar sugestões e controle da publicação | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF07`** | Segurança e Persistência de Rascunho | Percepção de *Draft salvo* e validações de formulário | *[Confirmado / Parcial / Atrito — a preencher]* |
+| **`PAF08`** | Confirmação e Satisfação Final | Reconhecimento do tópico publicado e escore SUS | *[Confirmado / Parcial / Atrito — a preencher]* |
+
+_Fonte: Elaborada por Vinicius Silva Araruna, 2026._
+
+### 3.6 Protocolo de Triangulação (KLM × *Think-Aloud* × SUS), Ressalvas e Escopo Excluído
+
+O relato da Etapa 7 deverá obrigatoriamente articular três eixos analíticos e explicitar suas fronteiras de interpretação:
+
+- **Comparação e Triangulação (KLM × *Think-Aloud* × SUS):** O tempo cronometrado em vídeo frente ao baseline KLM (`135,3 s`) e à meta (`≤ 90,0 s`) não é interpretado isoladamente; eventuais desvios temporais são cruzados com as hesitações verbalizadas no protocolo *Think-Aloud* e com os itens diagnósticos do SUS (como Q4, Q5 e Q10) para distinguir sobrecarga verbal natural de atritos reais de interface;
+- **Ressalvas sobre o Alcance dos Resultados:** Os achados têm caráter **formativo** sobre amostra enxuta (`n = 3`), não devendo ser generalizados estatisticamente para toda a comunidade Diolinux Plus; além disso, a verbalização concorrente (*Think-Aloud*) e eventuais simulações estáticas do protótipo introduzem latência cognitiva adicional na cronometragem;
+- **O que Ficou Fora da Avaliação:** Permanecem fora do escopo empírico deste relato fluxos não contemplados no protótipo vertical, tais como autenticação real (login/OAuth), persistência em servidor Discourse, alternância dinâmica para *Light Mode* na Tarefa 1, moderação administrativa, edição avançada de perfil e busca global.
 
 ---
 
@@ -148,6 +178,7 @@ A Tabela 5 documenta o histórico de versões e atualizações deste artefato de
 
 | Versão | Data | Descrição da Alteração | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :--- | :--- |
+| `1.3` | 29/11/2026 | Atualização das matrizes da Tarefa 1 (`Tabela 2` e `Tabela 3`) para `n = 3` participantes (`P1`, `P2` e `P3`, Nielsen & Landauer, 1993; Krug, 2014), inclusão da matriz planejada de status para `PAF01`–`PAF08` (`Tabela 3A`) e formalização da triangulação KLM × *Think-Aloud* × SUS, ressalvas sobre o alcance dos resultados e escopo fora da avaliação. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.2` | 11/11/2026 | Adequação da esteira da Tarefa 2 ao modelo de Protótipo Interativo Web (HTML5/CSS3/JS Vanilla): atualização dos componentes avaliados na Tabela 3b (Views PB-01 a PB-03 e modais interativos) e diretrizes de reprojeto no código-fonte (#125). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.1` | 07/11/2026 | Integração dos modelos analíticos da Tarefa 2 (Criação de Eventos Presenciais): template de métricas de desempenho e escore SUS (Tabela 2b) e matriz estruturada de problemas na escala de severidade de Nielsen (Tabela 3b - PROB-AF-T2-01 a 05) (#125). | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.0` | 31/10/2026 | Estruturação inicial do Planejamento do Relato da Alta Fidelidade (Nível 3): consolidação dos 9 tópicos normativos de Barbosa & Silva (2021), template tabular de métricas e SUS (Brooke, 1996), matriz estruturada de problemas na escala de severidade de Nielsen (0 a 4), critérios de priorização de reprojeto no Figma e lista de verificação de 9 itens normativos. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
@@ -168,13 +199,17 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 [5] ERICSSON, K. Anders; SIMON, Herbert A. *Protocol Analysis: Verbal Reports as Data*. Cambridge: MIT Press, 1993.
 
-[6] MAYHEW, Deborah J. *The Usability Engineering Lifecycle: A Practitioner's Handbook for User Interface Design*. San Francisco: Morgan Kaufmann, 1999.
+[6] KRUG, Steve. *Não Me Faça Pensar, Atualizado: Uma Abordagem de Bom Senso à Usabilidade na Web e Mobile*. 3. ed. Rio de Janeiro: Alta Books, 2014.
 
-[7] NIELSEN, Jakob. *Usability Engineering*. San Francisco: Morgan Kaufmann, 1994.
+[7] MAYHEW, Deborah J. *The Usability Engineering Lifecycle: A Practitioner's Handbook for User Interface Design*. San Francisco: Morgan Kaufmann, 1999.
 
-[8] RUBIN, Jeffrey; CHISNELL, Dana. *Handbook of Usability Testing: How to Plan, Design, and Conduct Effective Tests*. 2. ed. Indianapolis: Wiley, 2008.
+[8] NIELSEN, Jakob; LANDAUER, Thomas K. A mathematical model of the finding of usability problems. In: *Proceedings of the INTERACT '93 and CHI '93 Conference on Human Factors in Computing Systems*. New York: ACM, 1993. p. 206–213.
 
-[9] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador*. Brasília: Universidade de Brasília, Faculdade UnB Gama, 2026.
+[9] NIELSEN, Jakob. *Usability Engineering*. San Francisco: Morgan Kaufmann, 1994.
+
+[10] RUBIN, Jeffrey; CHISNELL, Dana. *Handbook of Usability Testing: How to Plan, Design, and Conduct Effective Tests*. 2. ed. Indianapolis: Wiley, 2008.
+
+[11] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador*. Brasília: Universidade de Brasília, Faculdade UnB Gama, 2026.
 
 ---
 

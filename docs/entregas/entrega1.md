@@ -20,6 +20,12 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 A **Entrega 1** marca o início estrutural do projeto de Interação Humano-Computador (FGA0173 — Turma 01, 2026.2), sob docência do Prof. Dr. André Barros de Sales na Faculdade UnB Gama (FGA/FCTE — UnB). Esta etapa contempla a formação da equipe, a avaliação multicritério de domínios candidatos, a seleção do **Fórum Diolinux Plus** ([plus.diolinux.com.br](https://plus.diolinux.com.br)), o catálogo de ferramentas, a escolha justificada do **Ciclo de Vida da Engenharia de Usabilidade de Deborah Mayhew (1999)** e o planejamento cronológico de todas as 8 etapas do semestre.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega:
+
+    - **Grupo 08 — Bloco Geral + Tarefa 1 ([`bTO_ZKRyQnY`, 42:08](https://youtu.be/bTO_ZKRyQnY))**: [00:42](https://youtu.be/bTO_ZKRyQnY?t=0m42s).
+    - **Grupo 08 — Tarefa 3 (`CF03`, [`fhSPEVU0mYI`, 16:11](https://youtu.be/fhSPEVU0mYI))**: [00:30](https://youtu.be/fhSPEVU0mYI?t=0m30s).
+
 ---
 
 ## 2. Matriz de Rastreabilidade dos Artefatos da Entrega 1

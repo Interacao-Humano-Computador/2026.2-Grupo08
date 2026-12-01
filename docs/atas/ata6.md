@@ -72,7 +72,7 @@ Após o encerramento da inspeção conjunta e da gravação audiovisual, as tare
 | **D04** | Formalização da Ata 6 (`docs/atas/ata6.md`), atualização do índice de atas (`docs/atas/index.md`) e configuração do menu no `mkdocs.yml`. | Vinicius Araruna | Edvaldo Soares | 14/10/2026 |
 | **D05** | Validação determinística do build no MkDocs Material (`mkdocs build --strict`) e preparação de Pull Request para integração em `develop`. | Todos os Integrantes | Vinicius Araruna | 14/10/2026 |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -99,7 +99,7 @@ A Tabela 2 documenta o histórico de versões deste artefato.
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 14/10/2026 | Elaboração inicial da Ata 6 com pauta da inspeção da Etapa 4 do Grupo 07, deliberações e incorporação do vídeo gravado | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

@@ -12,7 +12,7 @@ A Tabela 1 apresenta a distribuição de responsabilidades, papéis e ferramenta
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | **Auditor Técnico**: Auditoria dos Relatos de Resultados de Nível 1 (Storyboard e HTA), validação de roteiros, análise das entrevistas empíricas e conferência dos dados tabulados | 26/10/2026 | 21:30 - 22:45 | Google Gemini (LLM) | Apoio na formatação visual de gráficos em HTML/CSS e checagem de links |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | **Auditor Técnico**: Auditoria dos artefatos de Nível 2 (Planejamento da Avaliação e do Relato do Protótipo de Papel), verificação da dinâmica do Computador Humano (Snyder, 2003) e revisão cruzada por pares | 26/10/2026 | 21:45 - 23:00 | — | Auditoria humana cruzada, validação de consistência e cálculo de métricas |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -30,6 +30,18 @@ O objetivo desta auditoria é apontar vulnerabilidades e inconsistências de for
 
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_  
 *(Fundamentação teórica de inspeção formal em Fagan, 1976, Barbosa & Silva, 2021 e Mayhew, 1999).*
+
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes nos vídeos de inspeção do Grupo 01:
+
+    - **Bloco Geral + T1 João Paulo — Vinicius ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**:
+      - **Storyboard (`Lista 01`)**: [05:48](https://youtu.be/AnF4fOPFRJw?t=5m48s)
+      - **Planejamento e Relato (`Lista 06`)**: [21:12](https://youtu.be/AnF4fOPFRJw?t=21m12s)
+      - **Protótipo de Papel (`Lista 12`)**: [32:12](https://youtu.be/AnF4fOPFRJw?t=32m12s)
+    - **T3 Lucas Sales — Edvaldo ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**:
+      - **Storyboard (`Lista 01`)**: [01:50](https://youtu.be/A43-3t5ugoc?t=1m50s)
+      - **Planejamento e Relato (`Lista 06`)**: [05:55](https://youtu.be/A43-3t5ugoc?t=5m55s)
+      - **Protótipo de Papel (`Lista 12`)**: [09:40](https://youtu.be/A43-3t5ugoc?t=9m40s)
 
 ---
 
@@ -53,7 +65,7 @@ A Tabela 2 sintetiza as informações cadastrais, o ambiente de versionamento e 
 | **Relatório Oficial em PDF (Grupo 01)** | ❌ **Não Disponibilizado (Falha Crítica)**: Nenhum arquivo em PDF denominado `PlajRelatoStoryBoarProtPapeldTeams.pdf` ou similar foi localizado no repositório público. |
 | **Vídeo da Avaliação Realizada pelo Grupo 08** | [Assistir Avaliação do Grupo 08 no YouTube (Gravação da Inspeção)](https://youtu.be/QjAnF0_ooT8) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 !!! info "Relatório em PDF Padronizado da Avaliação (Grupo 08)"
     Em estrito atendimento às exigências pedagógicas do Plano de Ensino da disciplina (*Sales, 2026*) e do enunciado oficial da tarefa no Teams (*"PlajRelatoStoryBoarProtPapeldNomedoSite.pdf"*), o relatório analítico consolidado desta inspeção formal — contendo cabeçalho institucional UnB/FGA, matriz tabular completa, percentuais e assinaturas — encontra-se disponível para download direto:
@@ -98,7 +110,7 @@ A conformidade técnica dos produtos de trabalho entregues pelo Grupo 01 foi aud
 | **14** | **Cronograma Executado da Etapa 5** | Plano de Ensino (*Sales, 2026*); Governança | ❌ **Não** | O arquivo `cronograma_executado.md` não foi atualizado para contemplar a Etapa 5 e mantém pendências em aberto desde a Etapa 3. | Falta de comprovação das datas reais de desenvolvimento, alocação de esforço e prazos de entrega dos artefatos de Nível 1 e 2. |
 | **15** | **Declaração Transparente de Uso de IA Generativa** | Diretrizes da SBC (2023); Plano de Ensino | ⚠️ **Incompleto** | Declaração pontual na Tabela 1 de `planejamento_prototipo_papel.md` citando o Claude, mas ausente nos demais artefatos da Etapa 5. | O grupo deve estender a declaração de transparência a todos os documentos da entrega, delimitando o escopo estritamente de formatação sintática. |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -132,7 +144,7 @@ A Tabela 4 e a Figura 1 sintetizam o panorama geral de atendimento aos critério
 | ❌ **Não Conforme (Omissão / Descumprimento)** | 7 | 46,7% | 01, 02, 09, 11, 12, 14, 15 |
 | **TOTAL GERAL** | **15** | **100,0%** | **Taxa Ponderada de Conformidade*: 30,0%** |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._  
 *\*Critério Ponderado: Conforme = 1,0 ponto; Incompleto = 0,5 ponto; Não Conforme = 0,0 ponto.*
 
 ### Distribuição Visual dos 15 Critérios da Etapa 5
@@ -196,7 +208,7 @@ A Tabela 5 documenta o histórico de versões e auditorias deste artefato técni
 | :---: | :---: | :--- | :--- | :--- |
 | `1.0` | 26/10/2026 | Elaboração inicial da auditoria formal da Etapa 5 do Grupo 01 (Microsoft Teams), matriz de 15 critérios objetivos, diagnóstico de falhas críticas, resumo gráfico e geração do PDF padronizado. | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

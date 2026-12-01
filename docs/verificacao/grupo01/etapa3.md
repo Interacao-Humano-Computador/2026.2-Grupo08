@@ -12,7 +12,7 @@ A Tabela 0 apresenta a distribuição de responsabilidades e as ferramentas util
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Auditoria técnica de governança, repositório e metas de usabilidade; consolidação das métricas e apresentação em vídeo](https://youtu.be/lttsLbInYaM) | 10/10/2026 | Suporte na estruturação Markdown e tabelas sob supervisão dos discentes |
 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Coordenação geral da inspeção, auditoria de características, princípios e guia de estilo; redação do relatório e apresentação em vídeo](https://youtu.be/lttsLbInYaM) | 10/10/2026 | Suporte na estruturação Markdown e tabelas sob supervisão dos discentes |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -24,6 +24,14 @@ A dinâmica de avaliação entre grupos da disciplina estabelece que a equipe au
 
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_
 *(Fundamentação teórica de inspeção formal em Fagan, 1976 e Barbosa et al., 2021).*
+
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes nos vídeos de inspeção do Grupo 01:
+
+    - **Bloco Geral + T1 João Paulo — Vinicius ([`AnF4fOPFRJw`, 47:06](https://youtu.be/AnF4fOPFRJw))**:
+      - **Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`)**: [36:51](https://youtu.be/AnF4fOPFRJw?t=36m51s)
+    - **T3 Lucas Sales — Edvaldo ([`A43-3t5ugoc`, 14:42](https://youtu.be/A43-3t5ugoc))**:
+      - **Requisitos, Plataforma, Princípios, Metas e Guia de Estilo (`Lista 13`)**: [10:50](https://youtu.be/A43-3t5ugoc?t=10m50s)
 
 ---
 

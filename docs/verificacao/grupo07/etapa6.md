@@ -32,6 +32,16 @@ O objetivo desta auditoria é fornecer um diagnóstico transparente, construtivo
 _Autor do Item Teórico: [Vinicius Silva Araruna](https://github.com/ViniciusA05)_  
 *(Fundamentação teórica de inspeção formal em Fagan, 1976, Barbosa & Silva, 2021, Mayhew, 1999 e Snyder, 2003).*
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes nos vídeos de inspeção do Grupo 07:
+
+    - **Bloco Geral + T1 Arthur — Vinicius ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**:
+      - **Protótipo de Papel (`Lista 12`)**: [40:24](https://youtu.be/bZ7z7KnKq4E?t=40m24s)
+      - **Protótipo de Alta Fidelidade (`Lista 14`)**: [48:04](https://youtu.be/bZ7z7KnKq4E?t=48m04s)
+    - **T3 Leonardo Lopes — Edvaldo ([`fPrKip7Ow2s`, 14:11](https://youtu.be/fPrKip7Ow2s))**:
+      - **Protótipo de Papel (`Lista 12`)**: [09:45](https://youtu.be/fPrKip7Ow2s?t=9m45s)
+      - **Protótipo de Alta Fidelidade (`Lista 14`)**: [11:45](https://youtu.be/fPrKip7Ow2s?t=11m45s)
+
 ---
 
 ## 2. Identificação do Projeto Avaliado

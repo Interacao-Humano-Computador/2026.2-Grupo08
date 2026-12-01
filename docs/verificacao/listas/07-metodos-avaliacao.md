@@ -13,7 +13,7 @@ A **Tabela 1** apresenta a distribuição de responsabilidades na elaboração, 
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | Saneamento das referências da avaliação heurística individual (alinhando capítulo/página para Barbosa et al., 2021, Cap. 12, pp. 269–270), coautoria em `MA-04` e `MA-05` e adição de **2 critérios novos** (`MA-G01` e `MA-G02`, Figuras 17–18) | 22/11/2026 | 15:40 - 16:00 | Google Gemini | Suporte sintático Markdown e geração dos recortes grifados em amarelo |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Auditoria de rastreabilidade frente ao Plano de Ensino (`DG-01` a `DG-11`) e referências ABNT | 20/11/2026 | 15:30 - 16:00 | — | Revisão por pares e conferência documental |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -276,7 +276,7 @@ A **Tabela 6** registra a evolução histórica e o controle de versionamento de
 | `2.0` | 20/11/2026 | Revisão completa com inclusão dos métodos de Investigação e critérios comparativos (Tabelas 12.10–12.12 em recorte 2 colunas), correção de citações e referências (De Souza, 2005; Goodman et al., 2012), integração dos critérios do Prof. André (`PE-E4-04`) e de Edvaldo Soares e validação `DG-01..11`. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 | `2.1` | 22/11/2026 | Saneamento das referências da Avaliação Heurística individual de Gustavo (`Barbosa et al., 2021, pp. 269–270`), atribuição de coautoria em `MA-04` e `MA-05` e adição dos critérios `MA-G01` (extensão Web / Maciel et al.) e `MA-G02` (escala de severidade 0–4) com **Figuras 17–18**. | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

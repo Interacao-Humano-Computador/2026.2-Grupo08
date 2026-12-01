@@ -151,7 +151,7 @@ _Fonte: Elaborada por Gustavo Antonio Rodrigues e Silva com base em Mayhew (1999
 
 ## 7. Agradecimentos e Declaração de Uso de IA Generativa
 
-Em cumprimento às diretrizes éticas da Sociedade Brasileira de Computação (SBC) e às normas do Plano de Ensino da disciplina (Sales, 2026), declara-se que durante a elaboração deste artefato foram utilizados recursos de Inteligência Artificial Generativa (Google Gemini / LLM e Antigravity) para apoio na estruturação sintática de componentes HTML5/CSS3/JS Vanilla, validação de tabelas em Markdown e adequação normativa. Todo o embasamento teórico, formulação conceitual, decisões ergonômicas e validações foram concebidos, auditados e validados integralmente pelos autores humanos listados no Histórico de Versão.
+Em cumprimento às diretrizes éticas da Sociedade Brasileira de Computação (SBC) e às normas do Plano de Ensino da disciplina (Sales, 2026), declara-se que durante a elaboração deste artefato foram utilizados recursos de Inteligência Artificial Generativa (Google Gemini / LLM) para apoio na estruturação sintática de componentes HTML5/CSS3/JS Vanilla, validação de tabelas em Markdown e adequação normativa. Todo o embasamento teórico, formulação conceitual, decisões ergonômicas e validações foram concebidos, auditados e validados integralmente pelos autores humanos listados no Histórico de Versão.
 
 ---
 

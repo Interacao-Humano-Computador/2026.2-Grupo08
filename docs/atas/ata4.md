@@ -69,7 +69,7 @@ A saída de dois estudantes exigiu que o grupo debatesse abertamente a alocaçã
 | **R03** | **Conflitos de Merge e PRs Monolíticos**. | Média | Alta | Adoção estrita do padrão MDS: criação de micro-branches para cada documento isolado, limitando o PR a no máximo 1 a 3 arquivos relacionados. |
 | **R04** | **Extrapolação da Janela de Gravação Audiovisual**. | Alta | Média | Agendamento síncrono com pauta pré-definida para 26/09/2026 às 20:00, gravando o alinhamento e a apresentação oficial de 25 minutos em bloco único. |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 Conforme evidenciado na Tabela 1, o grupo assume uma postura proativa, convertendo o desafio da equipe reduzida em uma oportunidade de demonstrar maturidade de engenharia de software e rigor acadêmico.
 
@@ -92,7 +92,7 @@ Após amplo debate técnico, as decisões tomadas consensualmente pelos discente
 | **D07** | Atualização dos cronogramas planejado e executado, saneando os apontamentos do monitor Diego Leite. | Edvaldo Soares | Vinicius Araruna | 26/09/2026 |
 | **D08** | Condução da sessão de gravação audiovisual da Reunião 4 e da Apresentação Oficial da Entrega 2. | Todos os integrantes | Todos os integrantes | 26/09/2026 (20:00) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 A Tabela 2 estabelece com clareza o encadeamento das atividades até o encerramento do prazo na plataforma Aprender 3.
 
@@ -117,7 +117,7 @@ A Tabela 3 documenta o histórico de versões deste artefato.
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 25/09/2026 | Elaboração inicial da Ata 4, formalizando a reestruturação da equipe, análise de sobrecarga e planejamento da Entrega 2 | [Vinicius Araruna](https://github.com/ViniciusA05) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 
-_Fonte: Elaborada pelos autores, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 

@@ -6,7 +6,9 @@
 | :--- | :--- | :---: | :---: | :--- |
 | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Autoria individual da Persona 2 (Carlos Eduardo) e preenchimento da ficha completa](#persona-2-carlos-eduardo-o-iniciante-em-migracao-persona-secundaria) | 20/10/2026 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Gemini: apoio na estruturação dos atributos e síntese das tabelas |
 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | [Autoria individual da Persona 3 (Mariana Ribeiro) e preenchimento da ficha completa](#persona-3-mariana-ribeiro-a-pesquisadora-autonoma-persona-secundaria) | 20/10/2026 | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | Gemini: apoio na formatação da ficha e alinhamento ao Perfil 3 |
-| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Estruturação metodológica, elenco consolidado e autoria individual da Persona 1 (Lucas Mendonça)](#persona-1-lucas-o-entusiasta-devops-persona-primaria) | 26/09/2026 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Suporte na estruturação Markdown e tabelas |
+| [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Estruturação metodológica, elenco consolidado, autoria individual da Persona 1 (Lucas Mendonça) e saneamento da v1.4](#persona-1-lucas-o-entusiasta-devops-persona-primaria) | 29/11/2026 | [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) | Suporte na estruturação Markdown, tabelas e geração de imagens ilustrativas das personas |
+
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -14,7 +16,7 @@
 
 Este artefato apresenta a definição do **Elenco de Personas** e a caracterização das **Personas** projetadas para o **Fórum Diolinux Plus**, desenvolvidas no âmbito da disciplina de Interação Humano-Computador (FGA0173), sob docência do Prof. Dr. André Barros de Sales (Faculdade UnB Gama — FGA/UnB).
 
-A técnica de personas, concebida originalmente por Cooper (1999) e consolidada na literatura de IHC por Barbosa e Silva (2021, p. 170-176) e Courage e Baxter (2005), consiste na criação de arquétipos fictícios, porém profundamente fundamentados em dados empíricos de usuários reais (levantados na etapa de Perfil do Usuário por meio de brainstorming, entrevistas e observação direta). As personas corporificam objetivos, motivações, frustrações e modelos mentais concretos, servindo de guia indispensável para orientar as decisões de design de interface e prevenir o fenômeno do "usuário elástico" (aquele cujas características mudam arbitrariamente ao sabor das conveniências dos desenvolvedores).
+A técnica de personas, concebida originalmente por Cooper (1999) e consolidada na literatura de IHC por Barbosa et al. (2021, p. 170-176), Pruitt e Adlin (2006) e Courage e Baxter (2005), consiste na criação de arquétipos fictícios, porém profundamente fundamentados em dados empíricos de usuários reais (levantados na etapa de Perfil do Usuário por meio de brainstorming, entrevistas e observação direta). As personas corporificam objetivos, motivações, frustrações e modelos mentais concretos, servindo de guia indispensável para orientar as decisões de design de interface e prevenir o fenômeno do "usuário elástico" (aquele cujas características mudam arbitrariamente ao sabor das conveniências dos desenvolvedores).
 
 ---
 
@@ -28,14 +30,16 @@ A Tabela 1 apresenta a síntese do elenco de personas do Fórum Diolinux Plus.
 
 | Papel de Usuário Mapeado | Nome / Identificador da Persona | Status de Design | Perfil de Usuário Vinculado | Autor Responsável |
 | :--- | :--- | :---: | :--- | :--- |
-| **Entusiasta / Desenvolvedor** | Lucas Mendonça | **Primária** | [Perfil 1: Entusiasta / Criador](perfil-usuario.md#perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
-| **Iniciante / Migração** | Carlos Eduardo | **Secundária** | [Perfil 2: Iniciante / Onboarding](perfil-usuario.md#perfil-2-usuario-iniciante-migracao-windowslinux) | [Gustavo Antonio](https://github.com/gus-ant) |
-| **Pesquisador / Técnico** | Mariana Ribeiro | **Secundária** | [Perfil 3: Pesquisador / Buscador](perfil-usuario.md#perfil-3-usuario-pesquisador-buscador-autonomo) | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| **Estudante / Entusiasta** | Lucas Mendonça | **Primária** | [Perfil 1 — Estudante / Usuário Comum em Busca de Suporte](perfil-usuario.md#perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| **Iniciante / Migração** | Carlos Eduardo | **Secundária** | [Perfil 1 — Estudante / Usuário Comum em Busca de Suporte](perfil-usuario.md#perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos) *(variação: iniciante em migração)* | [Gustavo Antonio](https://github.com/gus-ant) |
+| **Pesquisador / Técnico** | Mariana Ribeiro | **Secundária** | [Perfil 1 — Estudante / Usuário Comum em Busca de Suporte](perfil-usuario.md#perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos) *(variação: pesquisadora autônoma)* | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | **Antiusuário (Antipersona)** | Robô Spammer / Divulgador Malicioso | **Antipersona** | *Perfil fora do escopo de design legítimo* | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant), [Vinicius Araruna](https://github.com/ViniciusA05) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
-Conforme detalhado na Tabela 1, o elenco assegura a representação dos três papéis principais da comunidade, complementado pela antipersona para delimitar com precisão o que o sistema não deve incentivar (postagens automatizadas de propaganda e links suspeitos).
+> **Nota Metodológica sobre Cobertura de Perfis:** Os papéis institucionais mapeados em `perfil-usuario.md` como **Perfil 2 — Moderador (Guardião da Comunidade)** e **Perfil 3 — Administrador (Gestor do Sistema)** permanecem como **perfis documentais sem personas dedicadas** neste elenco. Essa decisão segue o princípio de foco de escopo de Cooper (1999) e Pruitt e Adlin (2006): os cenários de interação e protótipos do projeto concentram-se nos fluxos de usuário final (publicação técnica, onboarding e busca de soluções, que representam cerca de 85% do público do fórum dentro do Perfil 1), além de os perfis de moderação e administração terem sido levantados exclusivamente por análise documental do Discourse, sem entrevistas diretas com membros da equipe de gestão.
+
+Conforme detalhado na Tabela 1, o elenco assegura a representação das principais vertentes de usuários finais da comunidade, complementado pela antipersona para delimitar com precisão o que o sistema não deve incentivar (postagens automatizadas de propaganda e links suspeitos).
 
 ---
 
@@ -45,9 +49,20 @@ Conforme detalhado na Tabela 1, o elenco assegura a representação dos três pa
 - **Revisor**: [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant)
 - **Status**: **Persona Primária**
 
-Lucas representa o foco principal de design para o fluxo de composição de tópicos técnicos complexos e uso intensivo dos recursos de formatação da plataforma.
+Lucas representa o foco principal de design para o fluxo de composição de tópicos técnicos complexos e uso intensivo dos recursos de formatação da plataforma, consolidando os achados empíricos das entrevistas com os participantes **P1** (estudante de Engenharia de Software, 1 ano e 6 meses de uso de Linux, tecnófilo pragmático) e **P2** (estudante de Ciência da Computação, 3 anos de uso de Linux, familiarizado com Markdown), documentadas em [Entrevistas](entrevistas.md).
 
-A Tabela 2 apresenta o detalhamento completo dos atributos da Persona 1, estruturados segundo o modelo canônico de Barbosa e Silva (2021).
+A Figura 1 ilustra a caracterização visual de Lucas Mendonça.
+
+<div style="text-align: center; margin: 1.5rem 0;" markdown="1">
+
+![Retrato ilustrativo da Persona 1: Lucas Mendonça](../assets/personas/persona-1-lucas.jpg){ style="max-width: 240px; border-radius: 12px;" }
+
+**Figura 1** — Caracterização visual da Persona 1: Lucas Mendonça.  
+_Fonte: Imagem ilustrativa gerada por IA para caracterização da persona (Cooper, 1999), 2026._
+
+</div>
+
+A Tabela 2 apresenta o detalhamento completo dos atributos da Persona 1, estruturados segundo o modelo canônico de Barbosa et al. (2021) e alinhados ao [Perfil 1](perfil-usuario.md#perfil-1-usuario-entusiasta-criador-de-topicos-tecnicos).
 
 **Tabela 2** — Detalhamento da Persona 1: Lucas Mendonça
 
@@ -56,14 +71,17 @@ A Tabela 2 apresenta o detalhamento completo dos atributos da Persona 1, estrutu
 | **Identificação** | **Nome**: Lucas Mendonça |
 | | **Idade / Ocupação**: 23 anos, Estudante de Engenharia de Software e Estagiário de DevOps. |
 | | **Escolaridade / Local**: Ensino superior em andamento (7º semestre), reside em Brasília/DF. |
-| **Demografia e Contexto** | Utiliza distribuições Linux (Fedora e Arch Linux) como sistema operacional principal de trabalho há 4 anos; utiliza o computador mais de 10 horas por dia para programar, estudar e gerenciar contêineres Docker/Podman. |
-| **Habilidades Técnicas** | Avançadas em terminal (Bash, scripts, Git); domina conceitos de redes, kernel e permissões de diretórios; alta proficiência com formatação Markdown e atalhos de produtividade. |
-| **Objetivos no Fórum** | • **Objetivo Pessoal (Visceral)**: Ser reconhecido na comunidade como um usuário técnico colaborativo e competente.<br>• **Objetivo Prático (Comportamental)**: Publicar dúvidas sobre bugs complexos de configuração contendo logs e blocos de código legíveis, e encontrar discussões profundas sobre arquitetura de sistemas.<br>• **Objetivo Corporativo/Comunitário**: Contribuir para a base de conhecimento de software livre em língua portuguesa. |
-| **Frustrações e Dores** | • Editores de texto que removem a indentação de código-fonte colado.<br>• Falta de suporte a atalhos de teclado ágeis para formatação rápida.<br>• Categorização confusa que dificulta a indexação de dúvidas avançadas por especialistas. |
+| **Demografia e Contexto** | Utiliza distribuições Linux (Ubuntu e Fedora) como sistema operacional principal de estudo e trabalho há 1 a 2 anos (alinhado ao Perfil 1 e ao relato empírico de P1 em `entrevistas.md`); utiliza o computador mais de 8 horas por dia para programar, estudar e gerenciar contêineres Docker/Podman em laboratório universitário e em casa. |
+| **Habilidades Técnicas** | Intermediárias em terminal (Bash, scripts rotineiros, Git); noções de redes e permissões de diretórios; familiaridade prática com formatação Markdown e barra de ferramentas do editor, embora ainda erre a sintaxe de blocos extensos quando copia logs rapidamente (evidência de P1/P2 em `entrevistas.md`). |
+| **Objetivos no Fórum** | • **Objetivo Pessoal (Visceral)**: Ser reconhecido na comunidade como um usuário técnico colaborativo e competente.<br>• **Objetivo Prático (Comportamental)**: Obter respostas rápidas e reproduzíveis para falhas de configuração e dependências, mantendo seus blocos de código e logs legíveis.<br>• **Objetivo Corporativo/Comunitário**: Contribuir para a base de conhecimento de software livre em língua portuguesa sem gerar tópicos duplicados. |
+| **Tarefas Principais (Frequência e Importância)** | • **Pesquisar soluções existentes** (diária — alta importância): buscar mensagens de erro antes de abrir novos tópicos para evitar redundância.<br>• **Publicar dúvida técnica formatada** (semanal — importância crítica): redigir título descritivo, selecionar categoria/tags e isolar saídas de terminal em blocos Markdown.<br>• **Validar resposta e marcar solução** (semanal — alta importância): testar comandos sugeridos e assinalar a resposta eficaz como solução oficial. |
+| **Frustrações e Dores** | • Editores que perdem a quebra de linha ou indentação de código-fonte colado quando o usuário esquece as crases triplas (relatado por P1).<br>• Logs extensos que poluem a leitura vertical do tópico por falta de blocos recolhíveis (relatado por P2).<br>• Categorização confusa com muitas opções semelhantes, gerando insegurança na escolha da categoria e tags adequadas (relatado por P1). |
+| **Relacionamentos Interpessoais** | Interage cotidianamente com **colegas de graduação** na UnB Gama (com quem compartilha dúvidas de laboratório), reporta-se ao **orientador de estágio** em tarefas de infraestrutura e dialoga com **membros experientes e moderadores do fórum** ao buscar validação técnica. |
+| **Expectativas e Modelo Mental** | Espera que o editor do Discourse funcione de forma semelhante a ambientes de código modernos (como VS Code e GitHub), oferecendo pré-visualização fiel ao lado do texto, detecção intuitiva de blocos de código colados e sugestão clara de categorias/tags com base no título digitado. |
 | **Citação Representativa** | *"Se um tópico não estiver bem formatado com blocos de código e logs limpos, ninguém vai perder tempo tentando adivinhar qual é o seu problema."* |
-| **Relação com o Fórum** | Acessa o Fórum Diolinux Plus diariamente; navega preferencialmente via atalhos de teclado do Discourse (`j/k` para rolagem, `/` para busca); acompanha a categoria de Desenvolvimento e Hardware. |
+| **Relação com o Fórum** | Acessa o Fórum Diolinux Plus frequentemente (3 a 5 vezes por semana) via navegador desktop; utiliza a busca antes de postar e acompanha categorias de Desenvolvimento, Hardware e Linux. |
 
-_Fonte: Elaborada por [Vinicius Silva Araruna](https://github.com/ViniciusA05), 2026._
+_Fonte: Elaborada por [Vinicius Silva Araruna](https://github.com/ViniciusA05), 2026. Fundamentada nas entrevistas P1 e P2 (`entrevistas.md`) e no Perfil 1 (`perfil-usuario.md`)._
 
 Conforme detalhado na Tabela 2, Lucas necessita de aceleradores de interface, realce de sintaxe em blocos de código e precisão taxonômica de tags para publicar e localizar discussões técnicas densas.
 
@@ -77,7 +95,18 @@ Conforme detalhado na Tabela 2, Lucas necessita de aceleradores de interface, re
 
 Carlos representa o público em fase de transição de sistemas operacionais proprietários (Windows) para distribuições amigáveis de Linux (Linux Mint), dependendo de orientação clara, vocabulário acessível e processos de onboarding simples.
 
-A Tabela 3 apresenta o detalhamento completo dos atributos da Persona 2, estruturados segundo o modelo de Barbosa e Silva (2021).
+A Figura 2 ilustra a caracterização visual de Carlos Eduardo.
+
+<div style="text-align: center; margin: 1.5rem 0;" markdown="1">
+
+![Retrato ilustrativo da Persona 2: Carlos Eduardo](../assets/personas/persona-2-carlos.jpg){ style="max-width: 240px; border-radius: 12px;" }
+
+**Figura 2** — Caracterização visual da Persona 2: Carlos Eduardo.  
+_Fonte: Imagem ilustrativa gerada por IA para caracterização da persona (Cooper, 1999), 2026._
+
+</div>
+
+A Tabela 3 apresenta o detalhamento completo dos atributos da Persona 2, estruturados segundo o modelo de Barbosa et al. (2021).
 
 **Tabela 3** — Detalhamento da Persona 2: Carlos Eduardo
 
@@ -107,7 +136,18 @@ Conforme detalhado na Tabela 3, Carlos valoriza fluxos de cadastro sem atrito, f
 
 Mariana personifica o usuário analítico que utiliza intensamente a pesquisa interna da plataforma para solucionar gargalos técnicos de forma independente, evitando a redundância de postagens.
 
-A Tabela 4 apresenta o detalhamento completo dos atributos da Persona 3, estruturados segundo Barbosa e Silva (2021).
+A Figura 3 ilustra a caracterização visual de Mariana Ribeiro.
+
+<div style="text-align: center; margin: 1.5rem 0;" markdown="1">
+
+![Retrato ilustrativo da Persona 3: Mariana Ribeiro](../assets/personas/persona-3-mariana.jpg){ style="max-width: 240px; border-radius: 12px;" }
+
+**Figura 3** — Caracterização visual da Persona 3: Mariana Ribeiro.  
+_Fonte: Imagem ilustrativa gerada por IA para caracterização da persona (Cooper, 1999), 2026._
+
+</div>
+
+A Tabela 4 apresenta o detalhamento completo dos atributos da Persona 3, estruturados segundo Barbosa et al. (2021).
 
 **Tabela 4** — Detalhamento da Persona 3: Mariana Ribeiro
 
@@ -141,8 +181,11 @@ A Tabela 5 documenta o histórico de versões deste artefato.
 | `1.1` | 20/10/2026 | Preenchimento completo das fichas da Persona 2 (Carlos Eduardo por Gustavo Antonio) e Persona 3 (Mariana Ribeiro por Edvaldo Soares), remoção de todos os placeholders e alinhamento aos Perfis de Usuário | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.2` | 21/10/2026 | Harmonização da declaração de uso de IA Generativa contemplando as Personas 2 e 3 em atendimento à revisão por pares do PR #95 | [Gustavo Antonio](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
 | `1.3` | 19/11/2026 | Sanitização documental da Entrega 8: substituição de créditos genéricos pelos nomes completos dos autores ativos | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) |
+| `1.4` | 29/11/2026 | Incorporação dos retratos ilustrativos das 3 personas (Figuras 1 a 3), alinhamento da Tabela 1 aos nomes exatos de `perfil-usuario.md` com nota metodológica sobre perfis documentais, alinhamento empírico de Lucas Mendonça ao Perfil 1 e às entrevistas P1/P2, e completude da ficha (Tarefas Principais, Relacionamentos Interpessoais e Expectativas/Modelo Mental) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
+
+_Legenda de siglas:_ FGA — Faculdade UnB Gama; IA — Inteligência Artificial; IHC — Interação Humano-Computador; LLM — *Large Language Model* (Modelo de Linguagem Grande); PR — *Pull Request*; UnB — Universidade de Brasília.
 
 ---
 
@@ -156,10 +199,12 @@ _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues
 
 [4] COURAGE, Catherine; BAXTER, Kathy. *Understanding your users: A practical guide to user requirements methods, tools, and techniques*. San Francisco: Morgan Kaufmann Publishers, 2005.
 
-[5] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador*. Brasília: Universidade de Brasília, Faculdade UnB Gama, 2026.
+[5] PRUITT, John; ADLIN, Tamara. *The Persona Lifecycle: Keeping People in Mind Throughout Product Design*. San Francisco: Morgan Kaufmann, 2006.
+
+[6] SALES, André Barros de. *Plano de Ensino da Disciplina de Interação Humano Computador*. Brasília: Universidade de Brasília, Faculdade UnB Gama, 2026.
 
 ---
 
 ## Agradecimentos e Uso de Inteligência Artificial (IA) Generativa
 
-Durante a organização do layout em Markdown e estruturação das tabelas deste artefato, foi utilizado suporte supervisionado de Inteligência Artificial Generativa (LLM). Toda a concepção arquetípica da Persona 1, delimitação do elenco e fundamentação metodológica foram concebidas, redigidas e validadas por Vinicius Silva Araruna. Para a estruturação dos atributos, síntese de dados e formatação em Markdown das fichas completas da Persona 2 (Carlos Eduardo) e da Persona 3 (Mariana Ribeiro), os autores Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho contaram com o suporte computacional supervisionado do Google Gemini, mantendo o rigor analítico, empírico e a responsabilidade autoral humana integral sobre o conteúdo final.
+Durante a organização do layout em Markdown e estruturação das tabelas deste artefato, foi utilizado suporte supervisionado de Inteligência Artificial Generativa (LLM). Toda a concepção arquetípica da Persona 1, delimitação do elenco, alinhamento empírico às entrevistas P1/P2 e fundamentação metodológica foram concebidas, redigidas e validadas por Vinicius Silva Araruna. Para a estruturação dos atributos, síntese de dados e formatação em Markdown das fichas completas da Persona 2 (Carlos Eduardo) e da Persona 3 (Mariana Ribeiro), os autores Gustavo Antonio Rodrigues e Silva e Edvaldo Soares Brasileiro Filho contaram com o suporte computacional supervisionado do Google Gemini, mantendo o rigor analítico, empírico e a responsabilidade autoral humana integral sobre o conteúdo final. As imagens ilustrativas das três personas (Figuras 1 a 3) foram geradas por Inteligência Artificial exclusivamente para caracterização visual dos arquétipos (Cooper, 1999).

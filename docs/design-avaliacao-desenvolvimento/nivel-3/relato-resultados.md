@@ -40,8 +40,11 @@ A condução empírica combinou quatro instrumentos metodológicos complementare
 - **Entrevista Semiestruturada Pós-Teste:** Aplicação imediata de 6 perguntas investigativas abertas após o término da tarefa para aprofundar a compreensão sobre contrastes visuais, *split-view*, botão de terminal e percepção de controle na janela da IA;
 - **Avaliação Psicométrica SUS (Brooke, 1996):** Preenchimento dos 10 enunciados padronizados em escala Likert de 1 a 5 imediatamente ao encerramento da entrevista.
 
-### 2.1 Setup Tecnológico e Resguardo Bioético (LGPD e CNS nº 510/2016)
+### 2.1 Setup Tecnológico, Facilitação Solo, Ambientação Inicial e Resguardo Bioético (LGPD e CNS nº 510/2016)
 As sessões individuais foram realizadas em notebook com tela Full HD (`1920×1080`) exibindo o protótipo interativo do Claude Design em tela cheia, com captura audiovisual contínua de tela e áudio de voz.
+
+> **Nota Metodológica — Facilitação Solo e Ambientação Inicial:**  
+> Em razão da partição operacional por tarefa no Grupo 08, as três sessões da Tarefa 1 foram conduzidas em regime de **facilitação solo** (1 único avaliador — Vinicius Silva Araruna — atuando simultaneamente na condução neutra e no controle da gravação em OBS Studio). Para evitar interferência técnica durante o teste, a captura audiovisual foi iniciada e conferida previamente à tarefa, e os tempos exatos foram auditados *post-hoc* diretamente nos vídeos. Antes do início da cronometragem, realizou-se uma **ambientação inicial** breve com cada participante: explicação da dinâmica do protocolo *Think-Aloud*, reforço de que o objeto avaliado era exclusivamente a interface (e não o usuário) e verificação de conforto visual e sonoro.
 
 Em total observância aos **quatro princípios bioéticos de Beauchamp e Childress (2013)** (Autonomia, Beneficência, Não-Maleficência e Justiça/Equidade), à **Resolução CNS nº 510/2016** e à **Lei Geral de Proteção de Dados (Lei nº 13.709/2018)**:
 - Nos primeiros 60 segundos gravados de cada vídeo, o facilitador realizou a leitura oral literal do **Termo de Consentimento Livre e Esclarecido (TCLE)**, registrando a concordância verbal expressa e voluntária de cada participante antes de qualquer interação;
@@ -62,8 +65,8 @@ A decisão de conduzir o ciclo empírico com **3 participantes voluntários anô
 2. **Modelo Binomial de Descoberta de Problemas de Nielsen e Landauer (1993):** A proporção esperada de problemas revelados em função do número `n` de avaliadores é dada pela curva assintótica `1 − (1 − L)ⁿ`. Adotando a taxa empírica média `L = 0,31` (31% dos problemas identificados por usuário único), uma amostra de `n = 3` participantes alcança:
    `1 − (1 − 0,31)³ = 1 − (0,69)³ = 1 − 0,3285 = 67,15%` de cobertura dos problemas de usabilidade existentes na interface avaliada.
 
-### 3.2 Perfil Anonimizado dos Participantes
-A Tabela 2 sintetiza a caracterização demográfica dos três voluntários recrutados para a avaliação da Tarefa 1, todos aderentes à faixa etária universitária e ao perfil da persona primária **Lucas Mendonça** (Estudante / Usuário Aprendiz em Linux).
+### 3.2 Perfil Anonimizado dos Participantes (Questionário Pré-Teste)
+A **Tabela 2** sintetiza a caracterização demográfica e técnica dos três voluntários recrutados para a avaliação da Tarefa 1 — dados coletados previamente à execução da tarefa por meio de **questionário pré-teste** —, todos aderentes à faixa etária universitária e ao perfil da persona primária **Lucas Mendonça** (Estudante / Usuário Aprendiz em Linux).
 
 **Tabela 2** — Caracterização Anonimizada dos Participantes da Avaliação (LGPD)
 
@@ -110,7 +113,7 @@ _Fonte: Elaborada por Vinicius Silva Araruna com base nos registros cronometrado
 
 ### Análise dos Indicadores Temporais
 1. **Comprovação do Ganho Ergonômico frente ao KLM (`-32,5%`):** Todos os três participantes completaram a jornada significativamente abaixo dos **`135,3 segundos`** previstos pelo modelo KLM tradicional da interface original, registrando uma **economia média de 44 segundos por postagem**;
-2. **Impacto Metodológico do *Think-Aloud* sobre a Meta de 90s:** Conforme documentado por Ericsson e Simon (1993) e Rubin e Chisnell (2008), a verbalização concorrente em voz alta durante a leitura do modal da IA e conferência do editor adiciona latência cognitiva verbal natural à ação motora. Mesmo com essa sobrecarga experimental e com a mediação pontual exigida em P1 (no botão Bash) e P3 (no funcionamento inicial do protótipo), a média global ficou a apenas **1,3 segundo** da meta ideal de 90s, com P3 concluindo o fluxo completo em **73 segundos**;
+2. **Impacto Metodológico do *Think-Aloud* e Mediação como Evidência Empírica de Descobribilidade (`PROB-AF-03`):** Conforme documentado por Ericsson e Simon (1993) e Rubin e Chisnell (2008), a verbalização concorrente em voz alta durante a leitura do modal da IA e conferência do editor adiciona latência cognitiva verbal natural à ação motora. Adicionalmente, a **mediação pontual** ocorrida em `P1` (orientação verbal para localizar/compreender o botão `</> Bash`) e em `P3` (esclarecimento inicial sobre o comportamento simulado do protótipo) não foi tratada como ruído procedural, mas sim **enquadrada explicitamente como evidência empírica direta de baixa descobribilidade e *affordance*** — fundamentando a catalogação de `PROB-AF-03` (Severidade 2) e `PROB-AF-04` (Severidade 1). Mesmo com essa sobrecarga experimental, a média global ficou a apenas **1,3 segundo** da meta ideal de 90s, com `P3` concluindo o fluxo completo em **73 segundos**;
 3. **Eficácia Total (100%):** Todos os participantes atingiram o estado final de tópico publicado sem falhas fatais nem abandono da tarefa.
 
 ---
@@ -310,6 +313,7 @@ A Tabela 10 registra o histórico evolutivo deste artefato no repositório.
 | `1.0` | 09/11/2026 | Estruturação formal preliminar do relato de alta fidelidade da Tarefa 1 com as 9 seções canônicas de Barbosa & Silva e nota metodológica de agendamento em campo. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.1` | 10/11/2026 | Atualização da contextualização tecnológica para o protótipo de alta fidelidade desenvolvido no Claude Design e alinhamento da declaração ética de uso de IA. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `2.0` | 12/11/2026 | Retirada da quarentena e consolidação empírica definitiva com amostra de 3 participantes anônimos (P1, P2 e P3 — Krug & Nielsen), tabulação dos tempos reais frente ao KLM (média `91,3 s` vs `135,3 s`), apuração matemática da escala SUS (média `82,5`), análise das perguntas `PAF01`–`PAF08`, catálogo de severidade (`PROB-AF-01` a `05`) e incorporação dos 3 vídeos gravados no YouTube. | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
+| `2.1` | 29/11/2026 | Inclusão de nota metodológica transparente sobre facilitação solo (1 avaliador conduzindo e gravando), registro da ambientação inicial com os participantes, explicitação de que a `Tabela 2` provém de questionário pré-teste e enquadramento da mediação pontual em `P1`/`P3` como evidência empírica de descobribilidade (`PROB-AF-03`). | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio](https://github.com/gus-ant), [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Vinicius Silva Araruna, 2026._
 

@@ -33,7 +33,7 @@ A Tabela 1 lista as atas de reuniões realizadas pelo grupo ao longo do semestre
 | [Ata 5 — Planejamento da Entrega 3](ata5.md) | 05/10/2026 | Reunião de planejamento da Entrega 3, divisão de tarefas para Metas de Usabilidade, Princípios Gerais e Guia de Estilo. | Reunião Presencial (sem gravação) |
 | [Ata 6 — Avaliação do Grupo -1 (Etapa 4)](ata6.md) | 14/10/2026 | Reunião de inspeção e avaliação formal da Etapa 4 do Grupo 07 (PCI Concursos: Planejamento e Storyboard). | [Assistir no YouTube](https://youtu.be/f6q9lgPUmVA) |
 | [Ata 7 — Apresentação da Entrega 5](ata7.md) | 25/10/2026 | Gravação da reunião de apresentação oficial da Entrega 5 (Nível 1 e Nível 2) por Gustavo e Edvaldo. | [Assistir no YouTube](https://youtu.be/KO4E0UjvhOw) |
-| [Ata 8 — Inspeção Formal e Consolidação da Entrega 8](ata8.md) | 19/11/2026 | Reunião de Inspeção Formal (Fagan, 1976), auditoria global das Entregas 1 a 8, execução do retrabalho (*Rework*) e fechamento da Entrega 8. | Reunião de Inspeção |
+| [Ata 8 — Inspeção Formal e Consolidação da Entrega 8](ata8.md) | 19/11/2026 | Reunião de Inspeção Formal (Fagan, 1976), auditoria global das Entregas 1 a 8, execução do retrabalho (*Rework*) e fechamento da Entrega 8. | [Vídeos na Entrega 8](../entregas/entrega8.md) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
@@ -56,6 +56,7 @@ A Tabela 2 documenta o histórico de versões deste artefato.
 | `1.6` | 14/10/2026 | Inclusão da Ata 6 (inspeção e avaliação da Etapa 4 do Grupo 07 e link da gravação) | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Edvaldo Soares](https://github.com/PajeMurici-dev), [Gustavo Antonio](https://github.com/gus-ant) |
 | `1.7` | 25/10/2026 | Inclusão da Ata 7 (gravação da apresentação oficial da Entrega 5 por Gustavo Antonio e Edvaldo Soares e link no YouTube) | [Gustavo Antonio](https://github.com/gus-ant) | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 | `1.8` | 19/11/2026 | Inclusão da Ata 8 (reunião de inspeção formal e retrabalho da Entrega 8) e padronização de fontes nominais explícitas | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant) | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
+| `1.9` | 30/11/2026 | Adição de hiperlink direto da Ata 8 para a página da Entrega 8 com todos os vídeos de inspeção dos participantes | [Vinicius Silva Araruna](https://github.com/ViniciusA05) | [Gustavo Antonio Rodrigues e Silva](https://github.com/gus-ant), [Edvaldo Soares Brasileiro Filho](https://github.com/PajeMurici-dev) |
 
 _Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 

@@ -77,7 +77,7 @@ O Grupo 01 implementou a estrutura básica no MkDocs com suporte a contraste e f
 | 8 | Os artefatos: Planejamento, equipe, sites avaliados, site selecionado, ferramentas, processo de design e cronograma? | ⚠️ Incompleto | Os artefatos constam no menu, contudo o cronograma cobre apenas 4 etapas, o cronograma executado inexiste e a avaliação do Oppia está sem conteúdo. |
 | 9 | Uma página com as atas de reunião com o acesso à gravação (vídeo), quando houver? | ❌ Não | Na página de reuniões, os links apontam para a raiz do Google Drive (`drive.google.com`) e as datas estão incompletas ("-/09/2026"). O link da apresentação aponta para a raiz do YouTube. |
 
-_Fonte: Grupo 08, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Jonathan Lourenço Carpaneda, Pedro Paulo Almeida Araujo e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -99,7 +99,7 @@ _Fonte: Grupo 08, 2026._
 | 10 | Tabela de contribuição no início do artefato com o nome de todos os integrantes com a contribuição de cada um com hiperligação? | ❌ Não | Os artefatos não contêm a tabela de contribuição no topo. O grupo agrupou em uma página isolada (`contribuicao.md`), não atendendo à regra de inserção no início de cada documento. |
 | 11 | A seção de agradecimentos apresentando o uso de Inteligência Artificial (IA) Generativa no artefato? | ✅ Sim | Presente na página inicial e em ferramentas, baseada no Código de Conduta da Sociedade Brasileira de Computação (SBC). |
 
-_Fonte: Grupo 08, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Jonathan Lourenço Carpaneda, Pedro Paulo Almeida Araujo e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -112,7 +112,7 @@ _Fonte: Grupo 08, 2026._
 | Justificativa da escolha do Processo de Design? (referência bibliográfica, foto do texto e autor) | ⚠️ Incompleto | O grupo selecionou a Engenharia de Usabilidade de Mayhew em `processo_de_design.md`. Contudo: (1) não adicionaram a fotografia do texto da referência; (2) não informaram o número da página citada; (3) não elaboraram comparação analítica com os demais ciclos de design para justificar a escolha. |
 | Todos os integrantes elaboram itens de conteúdo da disciplina com referência bibliográfica, foto do texto e nome do autor? | ❌ Não | Nenhum integrante elaborou tópicos de conteúdo teórico. No arquivo `contribuicao.md` (linhas 23-30), a seção foi deixada comentada em HTML (`<!-- ... -->`), sem nenhuma página ou seção publicada sobre o assunto. |
 
-_Fonte: Grupo 08, 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva, Jonathan Lourenço Carpaneda, Pedro Paulo Almeida Araujo e Vinicius Silva Araruna, 2026._
 
 ---
 

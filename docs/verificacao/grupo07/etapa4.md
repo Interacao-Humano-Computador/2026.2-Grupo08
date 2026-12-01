@@ -18,6 +18,20 @@ No ciclo de vida da Engenharia de Usabilidade de Deborah Mayhew (1999) adotado n
 
 Conforme preceitua a literatura canônica (Barbosa et al., 2021; Preece et al., 2002), o planejamento deve preceder a execução da avaliação e fundamentar-se no framework **DECIDE**, garantindo que questões práticas, éticas, metodológicas e critérios de severidade estejam previamente definidos, prevenindo a acomodação ou viés retrospectivo dos dados. A inspeção adotou o método formal de Inspeção por Lista de Verificação (*Checklist* Normativo) baseado em Fagan (1976), confrontando as exigências do Plano de Ensino da disciplina (*Sales, 2026*) com os artefatos publicados pelo Grupo 07.
 
+!!! info "Reavaliação Global na Etapa 8 (Fase 4 de Fagan: Registro em Vídeo)"
+    Uma nova auditoria global da Fase 4 de Fagan foi conduzida na Etapa 8 sobre os artefatos desta entrega. Consulte o [Relatório Etapa 8](etapa8.md) e os trechos correspondentes nos vídeos de inspeção do Grupo 07:
+
+    - **Bloco Geral + T1 Arthur — Vinicius ([`bZ7z7KnKq4E`, 52:03](https://youtu.be/bZ7z7KnKq4E))**:
+      - **Storyboard (`Lista 01`)**: [08:42](https://youtu.be/bZ7z7KnKq4E?t=8m42s)
+      - **Planejamento DECIDE (`Lista 04`)**: [27:11](https://youtu.be/bZ7z7KnKq4E?t=27m11s)
+      - **Planejamento e Relato (`Lista 06`)**: [32:01](https://youtu.be/bZ7z7KnKq4E?t=32m01s)
+      - **Métodos de Avaliação (`Lista 07`)**: [33:31](https://youtu.be/bZ7z7KnKq4E?t=33m31s)
+    - **T3 Leonardo Lopes — Edvaldo ([`fPrKip7Ow2s`, 14:11](https://youtu.be/fPrKip7Ow2s))**:
+      - **Storyboard (`Lista 01`)**: [01:35](https://youtu.be/fPrKip7Ow2s?t=1m35s)
+      - **Planejamento DECIDE (`Lista 04`)**: [04:40](https://youtu.be/fPrKip7Ow2s?t=4m40s)
+      - **Planejamento e Relato (`Lista 06`)**: [05:55](https://youtu.be/fPrKip7Ow2s?t=5m55s)
+      - **Métodos de Avaliação (`Lista 07`)**: [06:50](https://youtu.be/fPrKip7Ow2s?t=6m50s)
+
 ---
 
 ## Identificação do Projeto Avaliado
@@ -40,7 +54,7 @@ A Tabela 1 sintetiza as informações cadastrais, o ambiente de versionamento e 
 | **Vídeo da Apresentação da Etapa 4 (Grupo 07)** | [Assistir no YouTube (DLNMnw_i4qg)](https://youtu.be/DLNMnw_i4qg) *(Duração: 15m 29s — Descumpre o tempo mínimo regulamentar de 20 min)* |
 | **Vídeo da Inspeção Realizada pelo Grupo 08** | [Assistir no YouTube (f6q9lgPUmVA)](https://youtu.be/f6q9lgPUmVA) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 !!! info "Relatório em PDF Padronizado para Entrega Acadêmica"
     Em consonância com as exigências de documentação formal da disciplina, o relatório consolidado de inspeção com cabeçalho institucional UnB/FGA, paginação dinâmica e quadro analítico completo está disponível para download:  
@@ -82,7 +96,7 @@ A conformidade com os requisitos de padronização, rastreabilidade e governanç
 | **D-10** | Tabela de contribuição no início do artefato com o nome de todos os integrantes com a contribuição de cada integrante com hiperligação da atividade e da gravação, se houver? | ⚠️ Incompleto | v1.4 — 14/10/2026 | Início de todos os documentos da Etapa 4 | Todos os artefatos possuem a Tabela de Contribuição no topo com os 4 integrantes e a indicação textual de suas atribuições. Porém, os textos são completamente estáticos: NÃO HÁ HIPERLIGAÇÕES para as respectivas seções ou commits, nem links para gravações individuais. |
 | **D-11** | A seção de agradecimentos apresentando o uso de Inteligência Artificial (IA) Generativa no artefato? | ❌ Não Conforme | v1.4 — 14/10/2026 | `docs/avaliacao/` e `docs/design-avaliacao-desenvolvimento/` | Nenhum dos artefatos da Etapa 4 possui a seção formal de 'Agradecimentos' exigida pelo plano de ensino. O grupo limitou-se a inserir uma linha na tabela de contribuição informando o uso de Claude ou Gemini, sem redigir a seção de agradecimentos dedicada ao escopo do uso da IA. |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -108,7 +122,7 @@ A conformidade técnica dos artefatos da Etapa 4 foi examinada frente aos 13 cri
 | **C-13** | Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? | ✅ Conforme | v1.4 — 14/10/2026 | Seção 6.9 dos planejamentos e Seções 3.5 e 4 dos relatos | Instruções explícitas de postura do entrevistador (não induzir respostas, registrar hesitações e termos originais). No planejamento do relato, prevê categorização sistemática de problemas por severidade (alta, média, baixa) e priorização objetiva (severidade alta é bloqueante para a prototipação). |
 | **C-IMP** | [REQUISITO OBRIGATÓRIO] Cada integrante da equipe deve elaborar ao menos 1 item de conteúdo da disciplina com referência bibliográfica da fonte e foto do texto da referência? | ❌ Não Conforme | v1.4 — 14/10/2026 | Repositório do Grupo 07 | O grupo não estruturou os itens teóricos com a sistemática exigida pelo professor (recorte fotográfico da página do livro com cabeçalho 'Autor: [Nome do Integrante]'). Foram inseridos apenas 3 prints de Barbosa et al., com legenda creditada aos autores do livro, sem a autoria individual de cada estudante da equipe. |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
@@ -125,7 +139,7 @@ A Tabela 4 consolida o panorama quantitativo dos 25 critérios auditados na Etap
 | ❌ **Não Conforme (Omissão / Descumprimento)** | 7 | 28,0% | D-06, D-07, D-08, D-TEMP, D-11, C-09, C-IMP |
 | **TOTAL GERAL** | **25** | **100,0%** | **Taxa Ponderada de Conformidade*: 58,0%** |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._  
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._  
 *\*Critério Ponderado: Conforme = 1,0 ponto; Incompleto = 0,5 ponto; Não Conforme = 0,0 ponto.*
 
 ---
@@ -196,7 +210,7 @@ A Tabela 5 documenta o histórico de versões e modificações deste relatório 
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 14/10/2026 | Elaboração do relatório formal de inspeção da Etapa 4 do Grupo 07 com base no checklist normativo, consolidação analítica e incorporação do vídeo gravado | [Vinicius Silva Araruna](https://github.com/ViniciusA05), [Gustavo Antonio](https://github.com/gus-ant) | [Edvaldo Soares](https://github.com/PajeMurici-dev) |
 
-_Fonte: Elaborada pelos autores (Grupo 08), 2026._
+_Fonte: Elaborada por Edvaldo Soares Brasileiro Filho, Gustavo Antonio Rodrigues e Silva e Vinicius Silva Araruna, 2026._
 
 ---
 
